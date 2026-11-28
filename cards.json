@@ -1,0 +1,1661 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "russell",
+    "repo_name": "russell",
+    "title": "Walter & Lao Russell",
+    "base_url": "https://geometor.github.io/russell",
+    "github_url": "https://github.com/geometor/russell",
+    "emblem": "https://geometor.github.io/russell/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/russell/about/",
+      "description": "The GEOMETOR edition of Walter Russell and Lao Russell establishes a comprehensive digital critical edition and parametric visual laboratory uniting the 12 Units and 48 Lessons of their Home Study Course in Universal Law, Natural Science…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "About",
+      "labels": [
+        "about",
+        "about-index",
+        "about-russell"
+      ]
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/russell/bibliography.html",
+      "description": "Russell, Walter (1926). The Universal One: An Exact Science of the One Visible and Invisible Universe of Mind and the Registration of All Idea of Thinking Mind in Light, Which Is Matter and Also Energy. New York: Brieger Press.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-russell-1926",
+        "cite-russell-1926-chart",
+        "cite-russell-1930",
+        "cite-russell-1947",
+        "cite-russell-1948",
+        "cite-russell-1950",
+        "cite-russell-1953",
+        "cite-russell-1957",
+        "cite-kepler-1619",
+        "cite-mendeleev-1904",
+        "cite-duncan-1905"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/russell/changelog.html",
+      "description": "Ensure canonical GEOMETOR logo.png and favicon.ico brand assets are provisioned in docsrc/_static/ and rendered in site headers and browser tabs.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/russell/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "cosmogony/01_mind_and_motion": {
+      "id": "cosmogony/01_mind_and_motion",
+      "docname": "cosmogony/01_mind_and_motion",
+      "type": "section",
+      "title": "Chapter I: The Undivided Light of Mind & The Divided Electric Wave-Lever",
+      "url": "https://geometor.github.io/russell/cosmogony/01_mind_and_motion.html",
+      "description": "At the foundation of Walter Russell’s cosmogony stands a radical inversion of materialist physics: Mind is the sole reality, and its substance is Still Magnetic Light—an undivided, motionless, zero-point equilibrium of omnipotent Knowing.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/svg/01_mind_fulcrum_lever.svg",
+      "image_alt": "Chapter I: The Undivided Light of Mind & The Divided Electric Wave-Lever",
+      "labels": [
+        "cosmogony-ch1"
+      ]
+    },
+    "cosmogony/02_conical_vortices": {
+      "id": "cosmogony/02_conical_vortices",
+      "docname": "cosmogony/02_conical_vortices",
+      "type": "section",
+      "title": "Chapter II: The Double-Cone Vortex — Centripetal Generation & Centrifugal Radiation",
+      "url": "https://geometor.github.io/russell/cosmogony/02_conical_vortices.html",
+      "description": "In Russell’s wave mechanics, there are no straight lines in the moving electric universe, nor do cylindrical bar magnets exist in Nature. Every cubic wave-field is wound and unwound in three dimensions by six centripetal spiral cones…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/svg/02_vitality_cycle_cones.svg",
+      "image_alt": "Chapter II: The Double-Cone Vortex — Centripetal Generation & Centrifugal Radiation",
+      "labels": [
+        "cosmogony-ch2"
+      ]
+    },
+    "cosmogony/03_cube_sphere_wave_field": {
+      "id": "cosmogony/03_cube_sphere_wave_field",
+      "docname": "cosmogony/03_cube_sphere_wave_field",
+      "type": "section",
+      "title": "Chapter III: The Cube-Sphere Wave-Field & The Nine Equators of Zero Curvature",
+      "url": "https://geometor.github.io/russell/cosmogony/03_cube_sphere_wave_field.html",
+      "description": "The crown jewel of Russell’s geometric cosmogony is the Cube-Sphere Wave-Field (Figs. 105–124). Space is not an unstructured void; it is a crystalline lattice of bounding cubes of Still Magnetic Light whose flat faces and internal…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/svg/04_cube_sphere_nine_equators.svg",
+      "image_alt": "Chapter III: The Cube-Sphere Wave-Field & The Nine Equators of Zero Curvature",
+      "labels": [
+        "cosmogony-ch3"
+      ]
+    },
+    "cosmogony/04_spherical_light_lenses": {
+      "id": "cosmogony/04_spherical_light_lenses",
+      "docname": "cosmogony/04_spherical_light_lenses",
+      "type": "section",
+      "title": "Chapter IV: Spherical Light-Lenses, Octant Curvature Reversal & Gravity",
+      "url": "https://geometor.github.io/russell/cosmogony/04_spherical_light_lenses.html",
+      "description": "In Lesson 46 (Figs. 170–172), Russell demonstrates that every spherical wave-field acts as an optical Light-Sphere Lens divided into eight sections by the three orthogonal equators of zero curvature:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/svg/05_light_sphere_lens.svg",
+      "image_alt": "Chapter IV: Spherical Light-Lenses, Octant Curvature Reversal & Gravity",
+      "labels": [
+        "cosmogony-ch4"
+      ]
+    },
+    "cosmogony/05_gyroscopic_systems": {
+      "id": "cosmogony/05_gyroscopic_systems",
+      "docname": "cosmogony/05_gyroscopic_systems",
+      "type": "section",
+      "title": "Chapter V: Gyroscopic Precession & The Evolution of Atomic and Stellar Systems",
+      "url": "https://geometor.github.io/russell/cosmogony/05_gyroscopic_systems.html",
+      "description": "Both atomic systems and stellar/planetary systems evolve along the same gyroscopic wave path from stillness (0) to wave amplitude (4±) and back to stillness (0):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/svg/06_nebula_gyroscopic_oblateness.svg",
+      "image_alt": "Chapter V: Gyroscopic Precession & The Evolution of Atomic and Stellar Systems",
+      "labels": [
+        "cosmogony-ch5"
+      ]
+    },
+    "cosmogony/06_making_of_matter": {
+      "id": "cosmogony/06_making_of_matter",
+      "docname": "cosmogony/06_making_of_matter",
+      "type": "section",
+      "title": "Chapter VI: The Making of Matter — The Nine-Octave Periodic Wave of the Elements",
+      "url": "https://geometor.github.io/russell/cosmogony/06_making_of_matter.html",
+      "description": "In Lesson 47 (We Now Consider the Making of Matter), Russell applies the Cube-Sphere wave-field directly to chemistry and atomic structure, contrasting the traditional Mendeleev table (Fig. 175) with two seemingly distinct visual forms…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/svg/07_octave_matter_wave_locks.svg",
+      "image_alt": "Chapter VI: The Making of Matter — The Nine-Octave Periodic Wave of the Elements",
+      "labels": [
+        "cosmogony-ch6"
+      ]
+    },
+    "cosmogony/07_figure_concordance": {
+      "id": "cosmogony/07_figure_concordance",
+      "docname": "cosmogony/07_figure_concordance",
+      "type": "section",
+      "title": "Chapter VII: Concordance of the 102 Plates & 180 Figures",
+      "url": "https://geometor.github.io/russell/cosmogony/07_figure_concordance.html",
+      "description": "Every diagram plate from the 1950–1952 Home Study Course is indexed below with direct links to its lesson in the Home Study Course Codex:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Chapter VII: Concordance of the 102 Plates & 180 Figures",
+      "labels": [
+        "cosmogony-ch7"
+      ]
+    },
+    "cosmogony/bibliography": {
+      "id": "cosmogony/bibliography",
+      "docname": "cosmogony/bibliography",
+      "type": "section",
+      "title": "Bibliography of Works by Walter and Lao Russell",
+      "url": "https://geometor.github.io/russell/cosmogony/bibliography.html",
+      "description": "1926 — Walter Russell, The Universal One: An Exact Science of the One Visible and Invisible Universe of Mind and the Registration of All Idea of Thinking Mind in Light, Which Is Matter and Also Energy. New York: Brieger Press.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Bibliography of Works by Walter and Lao Russell",
+      "labels": [
+        "cosmogony-bibliography"
+      ]
+    },
+    "cosmogony/glossary": {
+      "id": "cosmogony/glossary",
+      "docname": "cosmogony/glossary",
+      "type": "section",
+      "title": "Technical Glossary of Russell’s Wave-Field Cosmogony",
+      "url": "https://geometor.github.io/russell/cosmogony/glossary.html",
+      "description": "Cube-Sphere Wave-Field: The fundamental geometric unit of creation consisting of an outer bounding Cube of Still Magnetic Light (zero curvature) and an inscribed Sphere of curved electric motion divided into eight octants by nine planes…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Technical Glossary of Russell’s Wave-Field Cosmogony",
+      "labels": [
+        "glossary"
+      ]
+    },
+    "cosmogony/index": {
+      "id": "cosmogony/index",
+      "docname": "cosmogony/index",
+      "type": "book",
+      "title": "The Wave-Field Cosmogony of Walter Russell",
+      "url": "https://geometor.github.io/russell/cosmogony/",
+      "subtitle": "From Still Magnetic Light to the Cube-Sphere and Nine-Octave Periodic Universe",
+      "description": "A geometric and 3D visual treatise synthesizing Walter Russell’s wave mechanics, cube-sphere wave-fields, and nine-octave periodic table of elements.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/svg/04_cube_sphere_nine_equators.svg",
+      "image_alt": "The Wave-Field Cosmogony of Walter Russell",
+      "facets": {
+        "author": "Walter & Lao Russell • Reconstructed by GEOMETOR",
+        "year": "2026",
+        "year_sort": 2026,
+        "year_display": "2026"
+      },
+      "bib": {
+        "publisher": "GEOMETOR Digital Scriptorium"
+      },
+      "labels": [
+        "cosmogony-index"
+      ]
+    },
+    "cosmogony/people/dmitri_ivanovich_mendeleev": {
+      "id": "cosmogony/people/dmitri_ivanovich_mendeleev",
+      "docname": "cosmogony/people/dmitri_ivanovich_mendeleev",
+      "type": "person",
+      "title": "Dmitri Ivanovich Mendeleev (1834–1907)",
+      "url": "https://geometor.github.io/russell/cosmogony/people/dmitri_ivanovich_mendeleev.html",
+      "description": "Russian chemist whose 1904 periodic table is critiqued and contrasted with Russell’s 9-octave spiral chart in Lesson 47 (Figs. 175–177).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Dmitri Ivanovich Mendeleev (1834–1907)",
+      "facets": {
+        "death_year": "1907",
+        "death_year_sort": 1907,
+        "death_label": "1907",
+        "lifespan": "1834–1907"
+      },
+      "labels": [
+        "person-dmitri_ivanovich_mendeleev"
+      ]
+    },
+    "cosmogony/people/index": {
+      "id": "cosmogony/people/index",
+      "docname": "cosmogony/people/index",
+      "type": "section",
+      "title": "Biographical Register",
+      "url": "https://geometor.github.io/russell/cosmogony/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Biographical Register",
+      "labels": [
+        "cosmogony-persons"
+      ]
+    },
+    "cosmogony/people/lao_russell": {
+      "id": "cosmogony/people/lao_russell",
+      "docname": "cosmogony/people/lao_russell",
+      "type": "person",
+      "title": "Lao Russell (1904–1988)",
+      "url": "https://geometor.github.io/russell/cosmogony/people/lao_russell.html",
+      "description": "Philosopher, author, and co-founder with Walter Russell of the University of Science and Philosophy at Swannanoa Palace, Waynesboro, Virginia.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lao Russell (1904–1988)",
+      "facets": {
+        "death_year": "1988",
+        "death_year_sort": 1988,
+        "death_label": "1988",
+        "lifespan": "1904–1988"
+      },
+      "labels": [
+        "person-lao_russell"
+      ]
+    },
+    "cosmogony/people/nikola_tesla": {
+      "id": "cosmogony/people/nikola_tesla",
+      "docname": "cosmogony/people/nikola_tesla",
+      "type": "person",
+      "title": "Nikola Tesla (1856–1943)",
+      "url": "https://geometor.github.io/russell/cosmogony/people/nikola_tesla.html",
+      "description": "Electrical pioneer and contemporary admirer of Walter Russell’s wave-field cosmology.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Nikola Tesla (1856–1943)",
+      "facets": {
+        "death_year": "1943",
+        "death_year_sort": 1943,
+        "death_label": "1943",
+        "lifespan": "1856–1943"
+      },
+      "labels": [
+        "person-nikola_tesla"
+      ]
+    },
+    "cosmogony/people/robert_kennedy_duncan": {
+      "id": "cosmogony/people/robert_kennedy_duncan",
+      "docname": "cosmogony/people/robert_kennedy_duncan",
+      "type": "person",
+      "title": "Robert Kennedy Duncan (1868–1914)",
+      "url": "https://geometor.github.io/russell/cosmogony/people/robert_kennedy_duncan.html",
+      "description": "Author of The New Knowledge (1905), cited by Russell in Fig. 175 on the Periodic Law as “God’s alphabet of the universe.”",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Robert Kennedy Duncan (1868–1914)",
+      "facets": {
+        "death_year": "1914",
+        "death_year_sort": 1914,
+        "death_label": "1914",
+        "lifespan": "1868–1914"
+      },
+      "labels": [
+        "person-robert_kennedy_duncan"
+      ]
+    },
+    "cosmogony/people/walter_russell": {
+      "id": "cosmogony/people/walter_russell",
+      "docname": "cosmogony/people/walter_russell",
+      "type": "person",
+      "title": "Walter Russell (1871–1963)",
+      "url": "https://geometor.github.io/russell/cosmogony/people/walter_russell.html",
+      "description": "American polymath, sculptor, painter, architect, musician, and natural philosopher; author of The Universal One (1926), The Secret of Light (1947), and co-author with Lao Russell of the Home Study Course (1950–1952).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Walter Russell (1871–1963)",
+      "facets": {
+        "death_year": "1963",
+        "death_year_sort": 1963,
+        "death_label": "1963",
+        "lifespan": "1871–1963"
+      },
+      "labels": [
+        "person-walter_russell"
+      ]
+    },
+    "home_study_course/index": {
+      "id": "home_study_course/index",
+      "docname": "home_study_course/index",
+      "type": "book",
+      "title": "Home Study Course",
+      "url": "https://geometor.github.io/russell/home_study_course/",
+      "subtitle": "Universal Law, Natural Science and Philosophy (Lessons 1–48)",
+      "description": "Walter and Lao Russell’s comprehensive 12-Unit, 48-Lesson course on universal law, natural science, rhythmic balanced interchange, and wave-field mechanics.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/0002.g1_300w_adacaf7a.webp",
+      "image_alt": "Cosmic Clock emblem from Title and Copyright leaf",
+      "facets": {
+        "author": "Walter and Lao Russell",
+        "year": "1950",
+        "year_sort": 1950,
+        "year_label": "1950–1952",
+        "year_display": "1950–1952"
+      },
+      "bib": {
+        "publisher": "Walter Russell Foundation • Swannanoa, Waynesboro, Virginia"
+      },
+      "labels": [
+        "home-study-course-index"
+      ]
+    },
+    "home_study_course/part_01/index": {
+      "id": "home_study_course/part_01/index",
+      "docname": "home_study_course/part_01/index",
+      "type": "section",
+      "title": "Part I (Lessons 1–4): Meditation Scientifically Explained",
+      "url": "https://geometor.github.io/russell/home_study_course/part_01/",
+      "description": "Lessons 1–4: Meditation Scientifically Explained.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_01/0040.g1_300w_644e8df9.webp",
+      "image_alt": "Figure 5 — Concentration and Decentration",
+      "labels": [
+        "hsc-part-01",
+        "hsc-unit-01"
+      ]
+    },
+    "home_study_course/part_01/lesson_01": {
+      "id": "home_study_course/part_01/lesson_01",
+      "docname": "home_study_course/part_01/lesson_01",
+      "type": "section",
+      "title": "Lesson 1: Meditation Scientifically Explained",
+      "url": "https://geometor.github.io/russell/home_study_course/part_01/lesson_01.html",
+      "description": "Meditation is the most important of all the functions of human life which further human progress. So little is known of it, even by the greatest of the world’s geniuses who constantly practice it knowingly but could not explain it, that…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 1: Meditation Scientifically Explained",
+      "labels": [
+        "hsc-lesson-01"
+      ]
+    },
+    "home_study_course/part_01/lesson_02": {
+      "id": "home_study_course/part_01/lesson_02",
+      "docname": "home_study_course/part_01/lesson_02",
+      "type": "section",
+      "title": "Lesson 2: Meditation Technique & Creative Consciousness",
+      "url": "https://geometor.github.io/russell/home_study_course/part_01/lesson_02.html",
+      "description": "There is much confusion regarding the relation of an inspired idea to the technique of its expression. Thousands of times I have heard people say, “I could never be an artist for I could not even draw a straight line”. For this reason I…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 2: Meditation Technique & Creative Consciousness",
+      "labels": [
+        "hsc-lesson-02"
+      ]
+    },
+    "home_study_course/part_01/lesson_03": {
+      "id": "home_study_course/part_01/lesson_03",
+      "docname": "home_study_course/part_01/lesson_03",
+      "type": "section",
+      "title": "Lesson 3: Meditation Scientifically Explained (Continued)",
+      "url": "https://geometor.github.io/russell/home_study_course/part_01/lesson_03.html",
+      "description": "God’s communion within His own Being is a sequential transition from the still, unconditioned Light of His knowing and the moving, conditioned lights of His thinking.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 3: Meditation Scientifically Explained (Continued)",
+      "labels": [
+        "hsc-lesson-03"
+      ]
+    },
+    "home_study_course/part_01/lesson_04": {
+      "id": "home_study_course/part_01/lesson_04",
+      "docname": "home_study_course/part_01/lesson_04",
+      "type": "section",
+      "title": "Lesson 4: How to Meditate — Questions & Answers",
+      "url": "https://geometor.github.io/russell/home_study_course/part_01/lesson_04.html",
+      "description": "Meditation is the key that will open the door to your inner Self wherein lies all the true power for material manifestation for as sound springs from the silences so does positive action come from inner KNOWING.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_01/0040.g1_300w_644e8df9.webp",
+      "image_alt": "Figure 5 — Concentration and Decentration",
+      "labels": [
+        "hsc-lesson-04"
+      ]
+    },
+    "home_study_course/part_02/index": {
+      "id": "home_study_course/part_02/index",
+      "docname": "home_study_course/part_02/index",
+      "type": "section",
+      "title": "Part II (Lessons 5–8): Prayer & The Story of My Illumining",
+      "url": "https://geometor.github.io/russell/home_study_course/part_02/",
+      "description": "Lessons 5–8: Prayer & The Story of My Illumining.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_02/0064.g1_300w_2aceaa2c.webp",
+      "image_alt": "Figure 6 — The Heartbeat of the Universe",
+      "labels": [
+        "hsc-part-02",
+        "hsc-unit-02"
+      ]
+    },
+    "home_study_course/part_02/lesson_05": {
+      "id": "home_study_course/part_02/lesson_05",
+      "docname": "home_study_course/part_02/lesson_05",
+      "type": "section",
+      "title": "Lesson 5: Prayer Scientifically Explained & The Power of Prayer",
+      "url": "https://geometor.github.io/russell/home_study_course/part_02/lesson_05.html",
+      "description": "Today I wish to supplement everything I have told you about meditation, or communion with God, and talk to you about prayer which is the basis of meditation and out of which meditation grew.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 5: Prayer Scientifically Explained & The Power of Prayer",
+      "labels": [
+        "hsc-lesson-05"
+      ]
+    },
+    "home_study_course/part_02/lesson_06": {
+      "id": "home_study_course/part_02/lesson_06",
+      "docname": "home_study_course/part_02/lesson_06",
+      "type": "section",
+      "title": "Lesson 6: Prayer and Its Relationship to Meditation",
+      "url": "https://geometor.github.io/russell/home_study_course/part_02/lesson_06.html",
+      "description": "“Let us unite in prayer.” How familiar these words are on every religious occasion, and upon hearing them the congregation automatically bows its head, bends its knee and words come from the pulpit in earnest tones which may be…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 6: Prayer and Its Relationship to Meditation",
+      "labels": [
+        "hsc-lesson-06"
+      ]
+    },
+    "home_study_course/part_02/lesson_07": {
+      "id": "home_study_course/part_02/lesson_07",
+      "docname": "home_study_course/part_02/lesson_07",
+      "type": "section",
+      "title": "Lesson 7: The Story of My Illumining",
+      "url": "https://geometor.github.io/russell/home_study_course/part_02/lesson_07.html",
+      "description": "And now the time has come when I shall try to tell you of the greatest thing that can happen to any man in all the world as it happened to me–the Illumination into the God-Light of Cosmic Consciousness–the ultimate goal of all unfolding…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_02/0064.g1_300w_2aceaa2c.webp",
+      "image_alt": "Figure 6 — The Heartbeat of the Universe",
+      "labels": [
+        "hsc-lesson-07"
+      ]
+    },
+    "home_study_course/part_02/lesson_08": {
+      "id": "home_study_course/part_02/lesson_08",
+      "docname": "home_study_course/part_02/lesson_08",
+      "type": "section",
+      "title": "Lesson 8: Questions on Meditation, Prayer & Cosmic Consciousness",
+      "url": "https://geometor.github.io/russell/home_study_course/part_02/lesson_08.html",
+      "description": "How often I have told you that the greatest miracle which can happen to you is the discovery of your immortal Self. I would say that again and again for a thousand times.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 8: Questions on Meditation, Prayer & Cosmic Consciousness",
+      "labels": [
+        "hsc-lesson-08"
+      ]
+    },
+    "home_study_course/part_03/index": {
+      "id": "home_study_course/part_03/index",
+      "docname": "home_study_course/part_03/index",
+      "type": "section",
+      "title": "Part III (Lessons 9–12): First Principles & This Sexed Electric Universe",
+      "url": "https://geometor.github.io/russell/home_study_course/part_03/",
+      "description": "Lessons 9–12: First Principles & This Sexed Electric Universe.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/svg/01_mind_fulcrum_lever.svg",
+      "image_alt": "Part III (Lessons 9–12): First Principles & This Sexed Electric Universe",
+      "labels": [
+        "hsc-part-03",
+        "hsc-unit-03"
+      ]
+    },
+    "home_study_course/part_03/lesson_09": {
+      "id": "home_study_course/part_03/lesson_09",
+      "docname": "home_study_course/part_03/lesson_09",
+      "type": "section",
+      "title": "Lesson 9: First Principles",
+      "url": "https://geometor.github.io/russell/home_study_course/part_03/lesson_09.html",
+      "description": "In the first eight lessons I have purposely laid the foundations for a better understanding of God–the nature of God–the relationship of God to man and to His universe–the structure of the material universe and God’s processes of creation.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/svg/01_mind_fulcrum_lever.svg",
+      "image_alt": "Lesson 9: First Principles",
+      "labels": [
+        "hsc-lesson-09"
+      ]
+    },
+    "home_study_course/part_03/lesson_10": {
+      "id": "home_study_course/part_03/lesson_10",
+      "docname": "home_study_course/part_03/lesson_10",
+      "type": "section",
+      "title": "Lesson 10: This Sexed Electric Universe",
+      "url": "https://geometor.github.io/russell/home_study_course/part_03/lesson_10.html",
+      "description": "The time has now come when we must utterly transform our primitive world thinking in respect to practically every one of the great elements which constitute the basis of our human relations, our sciences, philosophies and religions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_images/image014.gif",
+      "image_alt": "Lesson 10: This Sexed Electric Universe",
+      "labels": [
+        "hsc-lesson-10"
+      ]
+    },
+    "home_study_course/part_03/lesson_11": {
+      "id": "home_study_course/part_03/lesson_11",
+      "docname": "home_study_course/part_03/lesson_11",
+      "type": "section",
+      "title": "Lesson 11: How to Think — Thinking Scientifically Explained",
+      "url": "https://geometor.github.io/russell/home_study_course/part_03/lesson_11.html",
+      "description": "As a prelude to the following lessons I would like to impress upon you the fact that this is a thought-wave universe. All matter and masses of matter are the bodies of thought.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_03/0101.g1_300w_6c522180.webp",
+      "image_alt": "Equator — The Undivided Thinking and Knowing",
+      "labels": [
+        "hsc-lesson-11"
+      ]
+    },
+    "home_study_course/part_03/lesson_12": {
+      "id": "home_study_course/part_03/lesson_12",
+      "docname": "home_study_course/part_03/lesson_12",
+      "type": "section",
+      "title": "Lesson 12: Answers to Students’ Questions (Part III)",
+      "url": "https://geometor.github.io/russell/home_study_course/part_03/lesson_12.html",
+      "description": "“ALL QUESTIONS ARE ANSWERABLE IN LIGHT. THOU ART LIGHT, THOU CAN’ST ANSWER THEM.”",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 12: Answers to Students’ Questions (Part III)",
+      "labels": [
+        "hsc-lesson-12"
+      ]
+    },
+    "home_study_course/part_04/index": {
+      "id": "home_study_course/part_04/index",
+      "docname": "home_study_course/part_04/index",
+      "type": "section",
+      "title": "Part IV (Lessons 13–16): Mind, Motion & Man Must Know Man",
+      "url": "https://geometor.github.io/russell/home_study_course/part_04/",
+      "description": "Lessons 13–16: Mind, Motion & Man Must Know Man.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_04/0130.g1_300w_eee099d7.webp",
+      "image_alt": "Figure 17 — Divided and Undivided Divine Trinity",
+      "labels": [
+        "hsc-part-04",
+        "hsc-unit-04"
+      ]
+    },
+    "home_study_course/part_04/lesson_13": {
+      "id": "home_study_course/part_04/lesson_13",
+      "docname": "home_study_course/part_04/lesson_13",
+      "type": "section",
+      "title": "Lesson 13: Prelude to Mind, Motion & Balance",
+      "url": "https://geometor.github.io/russell/home_study_course/part_04/lesson_13.html",
+      "description": "Life itself is a transcendent adventure. At its best it is tremendously difficult. It is a huge mountain of unknown height whose top is hidden in an impenetrable veil which every man must climb. From that upward journey of life there is…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 13: Prelude to Mind, Motion & Balance",
+      "labels": [
+        "hsc-lesson-13"
+      ]
+    },
+    "home_study_course/part_04/lesson_14": {
+      "id": "home_study_course/part_04/lesson_14",
+      "docname": "home_study_course/part_04/lesson_14",
+      "type": "section",
+      "title": "Lesson 14: How Bodies Are Made and Balanced",
+      "url": "https://geometor.github.io/russell/home_study_course/part_04/lesson_14.html",
+      "description": "Once again I must talk to you as simply as though you were small children, for any thinking which is new MUST be presented simply.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_04/0130.g1_300w_eee099d7.webp",
+      "image_alt": "Figure 17 — Divided and Undivided Divine Trinity",
+      "labels": [
+        "hsc-lesson-14"
+      ]
+    },
+    "home_study_course/part_04/lesson_15": {
+      "id": "home_study_course/part_04/lesson_15",
+      "docname": "home_study_course/part_04/lesson_15",
+      "type": "section",
+      "title": "Lesson 15: Man Must Know Man",
+      "url": "https://geometor.github.io/russell/home_study_course/part_04/lesson_15.html",
+      "description": "There are many things which are not yet known about your Mind, your thinking and your body, which you should know. You have to live in a creative world as co-creator of it, and the more you know of how you create bodies with your thinking…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_04/0146.g1_300w_f5996deb.webp",
+      "image_alt": "Figure 25 — Pull of Gravitation and Thrust of Radiation",
+      "labels": [
+        "hsc-lesson-15"
+      ]
+    },
+    "home_study_course/part_04/lesson_16": {
+      "id": "home_study_course/part_04/lesson_16",
+      "docname": "home_study_course/part_04/lesson_16",
+      "type": "section",
+      "title": "Lesson 16: Answers to Students’ Questions (Part IV)",
+      "url": "https://geometor.github.io/russell/home_study_course/part_04/lesson_16.html",
+      "description": "Lesson No. 12 began with these words from The Divine Iliad: “All questions are answerable in Light. Thou art Light. Thou canst answer them.”",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 16: Answers to Students’ Questions (Part IV)",
+      "labels": [
+        "hsc-lesson-16"
+      ]
+    },
+    "home_study_course/part_05/index": {
+      "id": "home_study_course/part_05/index",
+      "docname": "home_study_course/part_05/index",
+      "type": "section",
+      "title": "Part V (Lessons 17–20): The Fulcrum, The Lever & The Mystery of Life and Death",
+      "url": "https://geometor.github.io/russell/home_study_course/part_05/",
+      "description": "Lessons 17–20: The Fulcrum, The Lever & The Mystery of Life and Death.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_05/0162.g1_300w_11cb53ea.webp",
+      "image_alt": "Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity",
+      "labels": [
+        "hsc-part-05",
+        "hsc-unit-05"
+      ]
+    },
+    "home_study_course/part_05/lesson_17": {
+      "id": "home_study_course/part_05/lesson_17",
+      "docname": "home_study_course/part_05/lesson_17",
+      "type": "section",
+      "title": "Lesson 17: The Fulcrum and the Lever",
+      "url": "https://geometor.github.io/russell/home_study_course/part_05/lesson_17.html",
+      "description": "Before continuing our long journey from matter of earth to its Source “behind the scenes” in the invisible universe, I cannot restrain myself from telling you the great satisfaction it is giving us to hear how gloriously you are even now…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_05/0162.g1_300w_11cb53ea.webp",
+      "image_alt": "Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity",
+      "labels": [
+        "hsc-lesson-17"
+      ]
+    },
+    "home_study_course/part_05/lesson_18": {
+      "id": "home_study_course/part_05/lesson_18",
+      "docname": "home_study_course/part_05/lesson_18",
+      "type": "section",
+      "title": "Lesson 18: First Steps Toward the Mystery of Life and Death",
+      "url": "https://geometor.github.io/russell/home_study_course/part_05/lesson_18.html",
+      "description": "The supreme mystery of life–growth–decay and death is the, as yet, greatest of all unanswered questions of the ages.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_05/0174.g1_300w_987a5815.webp",
+      "image_alt": "Spiral Nebula Illustrating Polarity and Radiation",
+      "labels": [
+        "hsc-lesson-18"
+      ]
+    },
+    "home_study_course/part_05/lesson_19": {
+      "id": "home_study_course/part_05/lesson_19",
+      "docname": "home_study_course/part_05/lesson_19",
+      "type": "section",
+      "title": "Lesson 19: Continuing the Mystery of Life and Death",
+      "url": "https://geometor.github.io/russell/home_study_course/part_05/lesson_19.html",
+      "description": "During the whole course of these lessons we have endeavored to accentuate the underlying simplicity of Nature and Natural law and constantly repeat and exemplify the fact that every expression of motion in every creating thing is identical.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 19: Continuing the Mystery of Life and Death",
+      "labels": [
+        "hsc-lesson-19"
+      ]
+    },
+    "home_study_course/part_05/lesson_20": {
+      "id": "home_study_course/part_05/lesson_20",
+      "docname": "home_study_course/part_05/lesson_20",
+      "type": "section",
+      "title": "Lesson 20: Students’ Deeper Questions Answered",
+      "url": "https://geometor.github.io/russell/home_study_course/part_05/lesson_20.html",
+      "description": "It is deeply gratifying to us that more and more students are finding that the answers to all situations in which they find themselves are within themselves. When you realize that going outside of your Consciousness in the direction of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 20: Students’ Deeper Questions Answered",
+      "labels": [
+        "hsc-lesson-20"
+      ]
+    },
+    "home_study_course/part_06/index": {
+      "id": "home_study_course/part_06/index",
+      "docname": "home_study_course/part_06/index",
+      "type": "section",
+      "title": "Part VI (Lessons 21–24): Deeper Thoughts of Life, Death & Spiritual-Physical Unity",
+      "url": "https://geometor.github.io/russell/home_study_course/part_06/",
+      "description": "Lessons 21–24: Deeper Thoughts of Life, Death & Spiritual-Physical Unity.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_06/0204.g1_300w_fa3e35ab.webp",
+      "image_alt": "Figures 48–51 — Polarization Multiplies Life and Growth",
+      "labels": [
+        "hsc-part-06",
+        "hsc-unit-06"
+      ]
+    },
+    "home_study_course/part_06/lesson_21": {
+      "id": "home_study_course/part_06/lesson_21",
+      "docname": "home_study_course/part_06/lesson_21",
+      "type": "section",
+      "title": "Lesson 21: Deeper Thoughts of Life and Death",
+      "url": "https://geometor.github.io/russell/home_study_course/part_06/lesson_21.html",
+      "description": "“Take thou man’s death away from him in this new day of man. Give him eternal Life in Me by knowing Me in him.”",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_06/0204.g1_300w_fa3e35ab.webp",
+      "image_alt": "Figures 48–51 — Polarization Multiplies Life and Growth",
+      "labels": [
+        "hsc-lesson-21"
+      ]
+    },
+    "home_study_course/part_06/lesson_22": {
+      "id": "home_study_course/part_06/lesson_22",
+      "docname": "home_study_course/part_06/lesson_22",
+      "type": "section",
+      "title": "Lesson 22: Knowledge Makes You the Master of Matter",
+      "url": "https://geometor.github.io/russell/home_study_course/part_06/lesson_22.html",
+      "description": "“The fact that our physical bodies are but moving extensions of our spiritual Selves has but begun to enter human Consciousness.”",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 22: Knowledge Makes You the Master of Matter",
+      "labels": [
+        "hsc-lesson-22"
+      ]
+    },
+    "home_study_course/part_06/lesson_23": {
+      "id": "home_study_course/part_06/lesson_23",
+      "docname": "home_study_course/part_06/lesson_23",
+      "type": "section",
+      "title": "Lesson 23: Confusion Regarding Spiritual and Physical",
+      "url": "https://geometor.github.io/russell/home_study_course/part_06/lesson_23.html",
+      "description": "Before entering the second six months of clarification of the relations between the Light of the undivided magnetic universe of MIND-KNOWING and the divided universe of MIND-THINKING it is well to summarize and review the preparations for…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 23: Confusion Regarding Spiritual and Physical",
+      "labels": [
+        "hsc-lesson-23"
+      ]
+    },
+    "home_study_course/part_06/lesson_24": {
+      "id": "home_study_course/part_06/lesson_24",
+      "docname": "home_study_course/part_06/lesson_24",
+      "type": "section",
+      "title": "Lesson 24: Questions from Students (Part VI)",
+      "url": "https://geometor.github.io/russell/home_study_course/part_06/lesson_24.html",
+      "description": "The few questions that filter in from the many students are proof that so many of you are finding that “All questions are answerable in the Light”. Further proof that substantiates this is to be found in quotations from glorious letters…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 24: Questions from Students (Part VI)",
+      "labels": [
+        "hsc-lesson-24"
+      ]
+    },
+    "home_study_course/part_07/index": {
+      "id": "home_study_course/part_07/index",
+      "docname": "home_study_course/part_07/index",
+      "type": "section",
+      "title": "Part VII (Lessons 25–28): Simplicity, Sound, Silence & Wave-Vibrations",
+      "url": "https://geometor.github.io/russell/home_study_course/part_07/",
+      "description": "Lessons 25–28: Simplicity, Sound, Silence & Wave-Vibrations.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_images/image049.gif",
+      "image_alt": "Part VII (Lessons 25–28): Simplicity, Sound, Silence & Wave-Vibrations",
+      "labels": [
+        "hsc-part-07",
+        "hsc-unit-07"
+      ]
+    },
+    "home_study_course/part_07/lesson_25": {
+      "id": "home_study_course/part_07/lesson_25",
+      "docname": "home_study_course/part_07/lesson_25",
+      "type": "section",
+      "title": "Lesson 25: We Still Search for Simplicity",
+      "url": "https://geometor.github.io/russell/home_study_course/part_07/lesson_25.html",
+      "description": "We live in a bewildering world which confuses us only because we do not know it. A primate would be similarly confused about a watch. To him its wheels would have no meaning because both the mechanics and purpose of the watch would be…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 25: We Still Search for Simplicity",
+      "labels": [
+        "hsc-lesson-25"
+      ]
+    },
+    "home_study_course/part_07/lesson_26": {
+      "id": "home_study_course/part_07/lesson_26",
+      "docname": "home_study_course/part_07/lesson_26",
+      "type": "section",
+      "title": "Lesson 26: Sound, Silence and Wave-Vibrations",
+      "url": "https://geometor.github.io/russell/home_study_course/part_07/lesson_26.html",
+      "description": "We will again consider the making of bodies which appear and disappear to LIVE and DIE from another point of view. Let me recall, as heretofore stated, that all that God does is to make bodies to manifest His all-knowing. Also I stated…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_images/image049.gif",
+      "image_alt": "Lesson 26: Sound, Silence and Wave-Vibrations",
+      "labels": [
+        "hsc-lesson-26"
+      ]
+    },
+    "home_study_course/part_07/lesson_27": {
+      "id": "home_study_course/part_07/lesson_27",
+      "docname": "home_study_course/part_07/lesson_27",
+      "type": "section",
+      "title": "Lesson 27: Preface to Vibration, Nebulae & Faith",
+      "url": "https://geometor.github.io/russell/home_study_course/part_07/lesson_27.html",
+      "description": "We have now reached the stage where the new idea given in Lesson 11 can be enlarged upon to vastly aid you in removing all limitations from your life by making you KNOW how you can build it to any heights of power you desire without being…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_07/0249.g1_300w_078e3ff4.webp",
+      "image_alt": "Spiral Nebula — Nature's Gyroscopic Principle",
+      "labels": [
+        "hsc-lesson-27"
+      ]
+    },
+    "home_study_course/part_07/lesson_28": {
+      "id": "home_study_course/part_07/lesson_28",
+      "docname": "home_study_course/part_07/lesson_28",
+      "type": "section",
+      "title": "Lesson 28: Questions on Faith, Belief and Faith Healing",
+      "url": "https://geometor.github.io/russell/home_study_course/part_07/lesson_28.html",
+      "description": "So many questions have come to us from various sources which are so unlike the workings of Natural Law and God’s ways of working that they might appropriately belong to the Middle Ages.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 28: Questions on Faith, Belief and Faith Healing",
+      "labels": [
+        "hsc-lesson-28"
+      ]
+    },
+    "home_study_course/part_08/index": {
+      "id": "home_study_course/part_08/index",
+      "docname": "home_study_course/part_08/index",
+      "type": "section",
+      "title": "Part VIII (Lessons 29–32): Electric Polarity & Reincarnation",
+      "url": "https://geometor.github.io/russell/home_study_course/part_08/",
+      "description": "Lessons 29–32: Electric Polarity & Reincarnation.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_08/0272.g1_300w_7082469e.webp",
+      "image_alt": "Figure 62 — The Universal Pulse",
+      "labels": [
+        "hsc-part-08",
+        "hsc-unit-08"
+      ]
+    },
+    "home_study_course/part_08/lesson_29": {
+      "id": "home_study_course/part_08/lesson_29",
+      "docname": "home_study_course/part_08/lesson_29",
+      "type": "section",
+      "title": "Lesson 29: The Spiritual Significance of Electric Polarity",
+      "url": "https://geometor.github.io/russell/home_study_course/part_08/lesson_29.html",
+      "description": "We have progressed to a point where you can now comprehend why God divided His thinking into pairs of opposite electrical mates to make two polarized units of every creating thing, whether mineral, vegetable or animal. What was God’s…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_08/0272.g1_300w_7082469e.webp",
+      "image_alt": "Figure 62 — The Universal Pulse",
+      "labels": [
+        "hsc-lesson-29"
+      ]
+    },
+    "home_study_course/part_08/lesson_30": {
+      "id": "home_study_course/part_08/lesson_30",
+      "docname": "home_study_course/part_08/lesson_30",
+      "type": "section",
+      "title": "Lesson 30: Reincarnation",
+      "url": "https://geometor.github.io/russell/home_study_course/part_08/lesson_30.html",
+      "description": "We now approach the most difficult of all subjects, the idea of reincarnation. Reincarnation is difficult to explain to people of this age because the concepts of this age in the unfolding of man are still too primitive for anyone to…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 30: Reincarnation",
+      "labels": [
+        "hsc-lesson-30"
+      ]
+    },
+    "home_study_course/part_08/lesson_31": {
+      "id": "home_study_course/part_08/lesson_31",
+      "docname": "home_study_course/part_08/lesson_31",
+      "type": "section",
+      "title": "Lesson 31: The Supreme Mystery of the Ages (Reincarnation)",
+      "url": "https://geometor.github.io/russell/home_study_course/part_08/lesson_31.html",
+      "description": "To rebuild new concepts of Nature’s workings is not easy for you, nor is it easy for me to explain it simply. For you it requires great concentration, followed by much decentration. For me it needs the power to make simple for you that…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_images/image056.gif",
+      "image_alt": "Lesson 31: The Supreme Mystery of the Ages (Reincarnation)",
+      "labels": [
+        "hsc-lesson-31"
+      ]
+    },
+    "home_study_course/part_08/lesson_32": {
+      "id": "home_study_course/part_08/lesson_32",
+      "docname": "home_study_course/part_08/lesson_32",
+      "type": "section",
+      "title": "Lesson 32: Answers to Students’ Questions (Part VIII)",
+      "url": "https://geometor.github.io/russell/home_study_course/part_08/lesson_32.html",
+      "description": "At long last we are now enabled to answer the heretofore unanswerable questions concerning life, death, and what happens after, both as to body and person. Many such questions have been in our files for a long time–not because they could…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 32: Answers to Students’ Questions (Part VIII)",
+      "labels": [
+        "hsc-lesson-32"
+      ]
+    },
+    "home_study_course/part_09/index": {
+      "id": "home_study_course/part_09/index",
+      "docname": "home_study_course/part_09/index",
+      "type": "section",
+      "title": "Part IX (Lessons 33–36): Cosmic Knowledge & The Rise and Fall of Man",
+      "url": "https://geometor.github.io/russell/home_study_course/part_09/",
+      "description": "Lessons 33–36: Cosmic Knowledge & The Rise and Fall of Man.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Part IX (Lessons 33–36): Cosmic Knowledge & The Rise and Fall of Man",
+      "labels": [
+        "hsc-part-09",
+        "hsc-unit-09"
+      ]
+    },
+    "home_study_course/part_09/lesson_33": {
+      "id": "home_study_course/part_09/lesson_33",
+      "docname": "home_study_course/part_09/lesson_33",
+      "type": "section",
+      "title": "Lesson 33: Knowledge Alone Can Save the Human Race",
+      "url": "https://geometor.github.io/russell/home_study_course/part_09/lesson_33.html",
+      "description": "All of these lessons, past and future, have but one dominant purpose. That purpose is to give you the knowledge you need to live gloriously and abundantly as an individual unit of Creation, and to live collectively, in peace and happiness…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 33: Knowledge Alone Can Save the Human Race",
+      "labels": [
+        "hsc-lesson-33"
+      ]
+    },
+    "home_study_course/part_09/lesson_34": {
+      "id": "home_study_course/part_09/lesson_34",
+      "docname": "home_study_course/part_09/lesson_34",
+      "type": "section",
+      "title": "Lesson 34: The Rise and Fall of Man",
+      "url": "https://geometor.github.io/russell/home_study_course/part_09/lesson_34.html",
+      "description": "These three[four] lessons are especially devoted to making you fully comprehend the cause of the periodic rise and fall of man, as an individual, a nation, or a whole civilization. They are also devoted to giving you the knowledge needed…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 34: The Rise and Fall of Man",
+      "labels": [
+        "hsc-lesson-34"
+      ]
+    },
+    "home_study_course/part_09/lesson_35": {
+      "id": "home_study_course/part_09/lesson_35",
+      "docname": "home_study_course/part_09/lesson_35",
+      "type": "section",
+      "title": "Lesson 35: Hard Facts Man Must Face or Perish",
+      "url": "https://geometor.github.io/russell/home_study_course/part_09/lesson_35.html",
+      "description": "UNITY is the one great unlearned lesson of the ages.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 35: Hard Facts Man Must Face or Perish",
+      "labels": [
+        "hsc-lesson-35"
+      ]
+    },
+    "home_study_course/part_09/lesson_36": {
+      "id": "home_study_course/part_09/lesson_36",
+      "docname": "home_study_course/part_09/lesson_36",
+      "type": "section",
+      "title": "Lesson 36: Remedy for World Destruction & Dawn of a New Day",
+      "url": "https://geometor.github.io/russell/home_study_course/part_09/lesson_36.html",
+      "description": "“Despair is not thy lot, O man. Thy lot is happiness, which is even now in thee when thou knowest Me.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 36: Remedy for World Destruction & Dawn of a New Day",
+      "labels": [
+        "hsc-lesson-36"
+      ]
+    },
+    "home_study_course/part_10/index": {
+      "id": "home_study_course/part_10/index",
+      "docname": "home_study_course/part_10/index",
+      "type": "section",
+      "title": "Part X (Lessons 37–40): Reincarnation Continued & Multiplication into Transcendent Beings",
+      "url": "https://geometor.github.io/russell/home_study_course/part_10/",
+      "description": "Lessons 37–40: Reincarnation Continued & Multiplication into Transcendent Beings.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_10/0361.g1_300w_8f1f77c9.webp",
+      "image_alt": "Figures 79–83 — Wave-Field Division Between Two Suns",
+      "labels": [
+        "hsc-part-10",
+        "hsc-unit-10"
+      ]
+    },
+    "home_study_course/part_10/lesson_37": {
+      "id": "home_study_course/part_10/lesson_37",
+      "docname": "home_study_course/part_10/lesson_37",
+      "type": "section",
+      "title": "Lesson 37: Reincarnation Continued — Unlawful Beliefs",
+      "url": "https://geometor.github.io/russell/home_study_course/part_10/lesson_37.html",
+      "description": "Legend tells us that we die and go up to heaven. There is an assumption, or vague understanding that our bodies take on some other body form, a more etheric, or spiritual condition of matter that is quite different from the matter of our…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 37: Reincarnation Continued — Unlawful Beliefs",
+      "labels": [
+        "hsc-lesson-37"
+      ]
+    },
+    "home_study_course/part_10/lesson_38": {
+      "id": "home_study_course/part_10/lesson_38",
+      "docname": "home_study_course/part_10/lesson_38",
+      "type": "section",
+      "title": "Lesson 38: Spiritual Relations of Man, Woman and Nature",
+      "url": "https://geometor.github.io/russell/home_study_course/part_10/lesson_38.html",
+      "description": "We have talked of many things–many fundamental elements which constitute God’s creating universe. The only purpose for writing even one line of these lessons is to give men and women a greater knowledge of:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 38: Spiritual Relations of Man, Woman and Nature",
+      "labels": [
+        "hsc-lesson-38"
+      ]
+    },
+    "home_study_course/part_10/lesson_39": {
+      "id": "home_study_course/part_10/lesson_39",
+      "docname": "home_study_course/part_10/lesson_39",
+      "type": "section",
+      "title": "Lesson 39: Multiplication into Transcendent Beings",
+      "url": "https://geometor.github.io/russell/home_study_course/part_10/lesson_39.html",
+      "description": "The human race is slowly unfolding from a primitive, physical existence to a divine spiritual one. The stages of our unfolding begin with a limited range of body sensing, and end with an unlimited range of Mind-knowing.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_10/0361.g1_300w_8f1f77c9.webp",
+      "image_alt": "Figures 79–83 — Wave-Field Division Between Two Suns",
+      "labels": [
+        "hsc-lesson-39"
+      ]
+    },
+    "home_study_course/part_10/lesson_40": {
+      "id": "home_study_course/part_10/lesson_40",
+      "docname": "home_study_course/part_10/lesson_40",
+      "type": "section",
+      "title": "Lesson 40: Answers to Students’ Questions (Part X)",
+      "url": "https://geometor.github.io/russell/home_study_course/part_10/lesson_40.html",
+      "description": "It is indeed gratifying to receive more and more letters such as the following: “I have written down four questions to ask you but have obeyed your instructions to withhold them to see if I could not myself answer them. What you say about…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lesson 40: Answers to Students’ Questions (Part X)",
+      "labels": [
+        "hsc-lesson-40"
+      ]
+    },
+    "home_study_course/part_11/index": {
+      "id": "home_study_course/part_11/index",
+      "docname": "home_study_course/part_11/index",
+      "type": "section",
+      "title": "Part XI (Lessons 41–44): Building the Cube-Sphere Wave-Field of Curved Motion",
+      "url": "https://geometor.github.io/russell/home_study_course/part_11/",
+      "description": "Lessons 41–44: Building the Cube-Sphere Wave-Field of Curved Motion.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_images/image065.gif",
+      "image_alt": "Part XI (Lessons 41–44): Building the Cube-Sphere Wave-Field of Curved Motion",
+      "labels": [
+        "hsc-part-11",
+        "hsc-unit-11"
+      ]
+    },
+    "home_study_course/part_11/lesson_41": {
+      "id": "home_study_course/part_11/lesson_41",
+      "docname": "home_study_course/part_11/lesson_41",
+      "type": "section",
+      "title": "Lesson 41: Prelude to the Cube-Sphere Wave-Field",
+      "url": "https://geometor.github.io/russell/home_study_course/part_11/lesson_41.html",
+      "description": "The goal of man is Cosmic Conscious Self-awareness–which is God-awareness.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_images/image065.gif",
+      "image_alt": "Lesson 41: Prelude to the Cube-Sphere Wave-Field",
+      "labels": [
+        "hsc-lesson-41"
+      ]
+    },
+    "home_study_course/part_11/lesson_42": {
+      "id": "home_study_course/part_11/lesson_42",
+      "docname": "home_study_course/part_11/lesson_42",
+      "type": "section",
+      "title": "Lesson 42: Building the Cube-Sphere Wave-Field",
+      "url": "https://geometor.github.io/russell/home_study_course/part_11/lesson_42.html",
+      "description": "In the progress of these lessons the time has now come to clear up much confusion regarding what is so commonly called the “curvature of space”, and sometimes referred to as “this curved universe”.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_11/0399.g1_300w_c2791384.webp",
+      "image_alt": "Figures 101–102 — Gyroscopic Spin and Wave Amplitude",
+      "labels": [
+        "hsc-lesson-42"
+      ]
+    },
+    "home_study_course/part_11/lesson_43": {
+      "id": "home_study_course/part_11/lesson_43",
+      "docname": "home_study_course/part_11/lesson_43",
+      "type": "section",
+      "title": "Lesson 43: The Four-Dimensional Cube-Sphere of Curved Motion",
+      "url": "https://geometor.github.io/russell/home_study_course/part_11/lesson_43.html",
+      "description": "The basic underlying principle of God’s CREATING universe of two-way motion is the equilibrium of absolute stillness. It is the stillness of the magnetic Light of God’s knowing. The entirety of God’s Still Light of knowing is a fulcrum…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_11/0412.g1_300w_3cdae67f.webp",
+      "image_alt": "Figure 114 — Cube-Sphere Wave-Field of Nine Equators",
+      "labels": [
+        "hsc-lesson-43"
+      ]
+    },
+    "home_study_course/part_11/lesson_44": {
+      "id": "home_study_course/part_11/lesson_44",
+      "docname": "home_study_course/part_11/lesson_44",
+      "type": "section",
+      "title": "Lesson 44: Answers to Students’ Questions (Part XI)",
+      "url": "https://geometor.github.io/russell/home_study_course/part_11/lesson_44.html",
+      "description": "We find it very surprising, as well as gratifying, to find that the questions which students are asking are becoming fewer as their knowledge increases, and are becoming more and more scientific and philosophical rather than metaphysical…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_images/image076.gif",
+      "image_alt": "Lesson 44: Answers to Students’ Questions (Part XI)",
+      "labels": [
+        "hsc-lesson-44"
+      ]
+    },
+    "home_study_course/part_12/index": {
+      "id": "home_study_course/part_12/index",
+      "docname": "home_study_course/part_12/index",
+      "type": "section",
+      "title": "Part XII (Lessons 45–48): As on Earth So in Heaven & The Making of Matter",
+      "url": "https://geometor.github.io/russell/home_study_course/part_12/",
+      "description": "Lessons 45–48: As on Earth So in Heaven & The Making of Matter.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_12/0434.g1_300w_a15ceb66.webp",
+      "image_alt": "Figures 124–125 — Wave-Shaft and Radial Pool of Motion",
+      "labels": [
+        "hsc-part-12",
+        "hsc-unit-12"
+      ]
+    },
+    "home_study_course/part_12/lesson_45": {
+      "id": "home_study_course/part_12/lesson_45",
+      "docname": "home_study_course/part_12/lesson_45",
+      "type": "section",
+      "title": "Lesson 45: Prelude to the Last Four Lessons",
+      "url": "https://geometor.github.io/russell/home_study_course/part_12/lesson_45.html",
+      "description": "Not one word of science, philosophy or law has been written in these lessons simply because they were science, philosophy or law, but because they are God’s ways which you must know in order to make God’s ways YOUR ways.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_12/0434.g1_300w_a15ceb66.webp",
+      "image_alt": "Figures 124–125 — Wave-Shaft and Radial Pool of Motion",
+      "labels": [
+        "hsc-lesson-45"
+      ]
+    },
+    "home_study_course/part_12/lesson_46": {
+      "id": "home_study_course/part_12/lesson_46",
+      "docname": "home_study_course/part_12/lesson_46",
+      "type": "section",
+      "title": "Lesson 46: As on Earth So Is It in Heaven",
+      "url": "https://geometor.github.io/russell/home_study_course/part_12/lesson_46.html",
+      "description": "When you walk through the forest it never occurs to you that all the trees are dying for you see forest growth at all stages at all times. You see new trees sprouting from invisibility to visibility. You see young saplings growing strong…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_12/0457.g1_300w_dd3d31d1.webp",
+      "image_alt": "Figure 149 — Gyroscopic System of Atom and Solar System",
+      "labels": [
+        "hsc-lesson-46"
+      ]
+    },
+    "home_study_course/part_12/lesson_47": {
+      "id": "home_study_course/part_12/lesson_47",
+      "docname": "home_study_course/part_12/lesson_47",
+      "type": "section",
+      "title": "Lesson 47: We Now Consider the Making of Matter",
+      "url": "https://geometor.github.io/russell/home_study_course/part_12/lesson_47.html",
+      "description": "The time has now come when we must very briefly sum up all which has heretofore been written into a climaxing picture which the many brush strokes of the past lessons have made possible.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/home_study_course/part_12/0494.g1_300w_1e9dcc5c.webp",
+      "image_alt": "Figure 177 — Russell Periodic Chart of the Elements, No. 2",
+      "labels": [
+        "hsc-lesson-47"
+      ]
+    },
+    "home_study_course/part_12/lesson_48": {
+      "id": "home_study_course/part_12/lesson_48",
+      "docname": "home_study_course/part_12/lesson_48",
+      "type": "section",
+      "title": "Lesson 48: The Supreme Question and Mystery of Creation",
+      "url": "https://geometor.github.io/russell/home_study_course/part_12/lesson_48.html",
+      "description": "From whence and what cometh energy for the initial impulse of power and speed which is given to any creating body and multiplies it for a time before withdrawing all of it for another period between eternal cycles of beginnings and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_images/image102.gif",
+      "image_alt": "Lesson 48: The Supreme Question and Mystery of Creation",
+      "labels": [
+        "hsc-lesson-48"
+      ]
+    },
+    "home_study_course/prelude": {
+      "id": "home_study_course/prelude",
+      "docname": "home_study_course/prelude",
+      "type": "section",
+      "title": "Prelude: Intimate Home Study Course",
+      "url": "https://geometor.github.io/russell/home_study_course/prelude.html",
+      "description": "These lessons are for the purpose of revealing the nature of God and verifying His Presence as the One Universal Being, through the gradual unfolding of the secret processes of Creation which have until now been unknown to man.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Prelude: Intimate Home Study Course",
+      "labels": [
+        "hsc-prelude"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Walter & Lao Russell",
+      "url": "https://geometor.github.io/russell/",
+      "description": "Walter Russell (1871–1963) and Lao Russell (1904–1988) envisioned nature as a rhythmic, balanced interchange of two-way light waves—a living geometry of cubic wave-fields, spherical light-lenses, and nine-octave periodic motion. This…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Walter & Lao Russell Medallion"
+    },
+    "modules/api/geometor/russell/cli/index": {
+      "id": "modules/api/geometor/russell/cli/index",
+      "docname": "modules/api/geometor/russell/cli/index",
+      "type": "article",
+      "title": "geometor.russell.cli",
+      "url": "https://geometor.github.io/russell/modules/api/geometor/russell/cli/",
+      "description": "CLI entry point for geometor.russell.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "geometor.russell.cli"
+    },
+    "modules/api/geometor/russell/elements_data/index": {
+      "id": "modules/api/geometor/russell/elements_data/index",
+      "docname": "modules/api/geometor/russell/elements_data/index",
+      "type": "article",
+      "title": "geometor.russell.elements_data",
+      "url": "https://geometor.github.io/russell/modules/api/geometor/russell/elements_data/",
+      "description": "Structured 9-Octave Periodic Element data for Walter Russell’s Cosmogony.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "geometor.russell.elements_data"
+    },
+    "modules/api/geometor/russell/export/index": {
+      "id": "modules/api/geometor/russell/export/index",
+      "docname": "modules/api/geometor/russell/export/index",
+      "type": "article",
+      "title": "geometor.russell.export",
+      "url": "https://geometor.github.io/russell/modules/api/geometor/russell/export/",
+      "description": "Exporters for GEOMETOR Russell 3D Cosmogony scenes (.obj, .json, .svg).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "geometor.russell.export"
+    },
+    "modules/api/geometor/russell/models3d/index": {
+      "id": "modules/api/geometor/russell/models3d/index",
+      "docname": "modules/api/geometor/russell/models3d/index",
+      "type": "article",
+      "title": "geometor.russell.models3d",
+      "url": "https://geometor.github.io/russell/modules/api/geometor/russell/models3d/",
+      "description": "Parametric 3D geometry generators for Walter Russell’s Wave-Field Cosmogony.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "geometor.russell.models3d"
+    },
+    "people/duncan": {
+      "id": "people/duncan",
+      "docname": "people/duncan",
+      "type": "person",
+      "title": "Duncan",
+      "url": "https://geometor.github.io/russell/people/duncan.html",
+      "description": "Robert Kennedy Duncan (1868–1914)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Duncan",
+      "facets": {
+        "death_year": "1914",
+        "death_year_sort": 1914,
+        "death_label": "1914",
+        "lifespan": "1868–1914"
+      },
+      "labels": [
+        "person-duncan"
+      ]
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/russell/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/kepler": {
+      "id": "people/kepler",
+      "docname": "people/kepler",
+      "type": "person",
+      "title": "Kepler",
+      "url": "https://geometor.github.io/russell/people/kepler.html",
+      "description": "Johannes Kepler (1571–1630)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Kepler",
+      "facets": {
+        "death_year": "1630",
+        "death_year_sort": 1630,
+        "death_label": "1630",
+        "lifespan": "1571–1630",
+        "site_url": "https://geometor.github.io/kepler/",
+        "github_url": "https://github.com/geometor/kepler"
+      },
+      "labels": [
+        "person-kepler"
+      ]
+    },
+    "people/lao-russell": {
+      "id": "people/lao-russell",
+      "docname": "people/lao-russell",
+      "type": "person",
+      "title": "Lao Russell",
+      "url": "https://geometor.github.io/russell/people/lao-russell.html",
+      "description": "Lao Russell (1904–1988)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Lao Russell",
+      "facets": {
+        "death_year": "1988",
+        "death_year_sort": 1988,
+        "death_label": "1988",
+        "lifespan": "1904–1988"
+      },
+      "labels": [
+        "person-lao-russell"
+      ]
+    },
+    "people/mendeleev": {
+      "id": "people/mendeleev",
+      "docname": "people/mendeleev",
+      "type": "person",
+      "title": "Mendeleev",
+      "url": "https://geometor.github.io/russell/people/mendeleev.html",
+      "description": "Dmitri Ivanovich Mendeleev (1834–1907)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Mendeleev",
+      "facets": {
+        "death_year": "1907",
+        "death_year_sort": 1907,
+        "death_label": "1907",
+        "lifespan": "1834–1907"
+      },
+      "labels": [
+        "person-mendeleev"
+      ]
+    },
+    "people/newton": {
+      "id": "people/newton",
+      "docname": "people/newton",
+      "type": "person",
+      "title": "Newton",
+      "url": "https://geometor.github.io/russell/people/newton.html",
+      "description": "Sir Isaac Newton (1642–1727)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Newton",
+      "facets": {
+        "death_year": "1727",
+        "death_year_sort": 1727,
+        "death_label": "1727",
+        "lifespan": "1642–1727"
+      },
+      "labels": [
+        "person-newton"
+      ]
+    },
+    "people/russell": {
+      "id": "people/russell",
+      "docname": "people/russell",
+      "type": "person",
+      "title": "Russell",
+      "url": "https://geometor.github.io/russell/people/russell.html",
+      "description": "Walter Russell (1871–1963)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Russell",
+      "facets": {
+        "death_year": "1963",
+        "death_year_sort": 1963,
+        "death_label": "1963",
+        "lifespan": "1871–1963",
+        "site_url": "https://geometor.github.io/bertrand-russell/",
+        "github_url": "https://github.com/geometor/bertrand-russell"
+      },
+      "labels": [
+        "person-russell"
+      ]
+    },
+    "people/tesla": {
+      "id": "people/tesla",
+      "docname": "people/tesla",
+      "type": "person",
+      "title": "Tesla",
+      "url": "https://geometor.github.io/russell/people/tesla.html",
+      "description": "Nikola Tesla (1856–1943)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Tesla",
+      "facets": {
+        "death_year": "1943",
+        "death_year_sort": 1943,
+        "death_label": "1943",
+        "lifespan": "1856–1943"
+      },
+      "labels": [
+        "person-tesla"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/russell/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/russell-1950-home-study": {
+      "id": "sources/russell-1950-home-study",
+      "docname": "sources/russell-1950-home-study",
+      "type": "source_record",
+      "title": "Universal Law, Natural Science and Philosophy — Home Study Course (1950–1952)",
+      "url": "https://geometor.github.io/russell/sources/russell-1950-home-study.html",
+      "description": "519-page compiled digital transcription (Parts 1–12) used for parametric wave-field modeling.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Universal Law, Natural Science and Philosophy — Home Study Course (1950–1952)",
+      "facets": {
+        "author": "Walter Russell & Lao Russell",
+        "year": "1950",
+        "year_sort": 1950,
+        "year_display": "1950",
+        "era": "Digital Transcription PDF",
+        "site_url": "https://geometor.github.io/walter-russell/",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "source-russell-1950-home-study"
+      ]
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/russell/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "about": "about/index",
+    "about-index": "about/index",
+    "about-russell": "about/index",
+    "bibliography": "bibliography",
+    "cite-russell-1926": "bibliography",
+    "cite-russell-1926-chart": "bibliography",
+    "cite-russell-1930": "bibliography",
+    "cite-russell-1947": "bibliography",
+    "cite-russell-1948": "bibliography",
+    "cite-russell-1950": "bibliography",
+    "cite-russell-1953": "bibliography",
+    "cite-russell-1957": "bibliography",
+    "cite-kepler-1619": "bibliography",
+    "cite-mendeleev-1904": "bibliography",
+    "cite-duncan-1905": "bibliography",
+    "connect": "connect",
+    "cosmogony-ch1": "cosmogony/01_mind_and_motion",
+    "cosmogony-ch2": "cosmogony/02_conical_vortices",
+    "cosmogony-ch3": "cosmogony/03_cube_sphere_wave_field",
+    "cosmogony-ch4": "cosmogony/04_spherical_light_lenses",
+    "cosmogony-ch5": "cosmogony/05_gyroscopic_systems",
+    "cosmogony-ch6": "cosmogony/06_making_of_matter",
+    "cosmogony-ch7": "cosmogony/07_figure_concordance",
+    "cosmogony-bibliography": "cosmogony/bibliography",
+    "glossary": "cosmogony/glossary",
+    "cosmogony-index": "cosmogony/index",
+    "person-dmitri_ivanovich_mendeleev": "cosmogony/people/dmitri_ivanovich_mendeleev",
+    "cosmogony-persons": "cosmogony/people/index",
+    "person-lao_russell": "cosmogony/people/lao_russell",
+    "person-nikola_tesla": "cosmogony/people/nikola_tesla",
+    "person-robert_kennedy_duncan": "cosmogony/people/robert_kennedy_duncan",
+    "person-walter_russell": "cosmogony/people/walter_russell",
+    "home-study-course-index": "home_study_course/index",
+    "hsc-part-01": "home_study_course/part_01/index",
+    "hsc-unit-01": "home_study_course/part_01/index",
+    "hsc-lesson-01": "home_study_course/part_01/lesson_01",
+    "hsc-lesson-02": "home_study_course/part_01/lesson_02",
+    "hsc-lesson-03": "home_study_course/part_01/lesson_03",
+    "hsc-lesson-04": "home_study_course/part_01/lesson_04",
+    "hsc-part-02": "home_study_course/part_02/index",
+    "hsc-unit-02": "home_study_course/part_02/index",
+    "hsc-lesson-05": "home_study_course/part_02/lesson_05",
+    "hsc-lesson-06": "home_study_course/part_02/lesson_06",
+    "hsc-lesson-07": "home_study_course/part_02/lesson_07",
+    "hsc-lesson-08": "home_study_course/part_02/lesson_08",
+    "hsc-part-03": "home_study_course/part_03/index",
+    "hsc-unit-03": "home_study_course/part_03/index",
+    "hsc-lesson-09": "home_study_course/part_03/lesson_09",
+    "hsc-lesson-10": "home_study_course/part_03/lesson_10",
+    "hsc-lesson-11": "home_study_course/part_03/lesson_11",
+    "hsc-lesson-12": "home_study_course/part_03/lesson_12",
+    "hsc-part-04": "home_study_course/part_04/index",
+    "hsc-unit-04": "home_study_course/part_04/index",
+    "hsc-lesson-13": "home_study_course/part_04/lesson_13",
+    "hsc-lesson-14": "home_study_course/part_04/lesson_14",
+    "hsc-lesson-15": "home_study_course/part_04/lesson_15",
+    "hsc-lesson-16": "home_study_course/part_04/lesson_16",
+    "hsc-part-05": "home_study_course/part_05/index",
+    "hsc-unit-05": "home_study_course/part_05/index",
+    "hsc-lesson-17": "home_study_course/part_05/lesson_17",
+    "hsc-lesson-18": "home_study_course/part_05/lesson_18",
+    "hsc-lesson-19": "home_study_course/part_05/lesson_19",
+    "hsc-lesson-20": "home_study_course/part_05/lesson_20",
+    "hsc-part-06": "home_study_course/part_06/index",
+    "hsc-unit-06": "home_study_course/part_06/index",
+    "hsc-lesson-21": "home_study_course/part_06/lesson_21",
+    "hsc-lesson-22": "home_study_course/part_06/lesson_22",
+    "hsc-lesson-23": "home_study_course/part_06/lesson_23",
+    "hsc-lesson-24": "home_study_course/part_06/lesson_24",
+    "hsc-part-07": "home_study_course/part_07/index",
+    "hsc-unit-07": "home_study_course/part_07/index",
+    "hsc-lesson-25": "home_study_course/part_07/lesson_25",
+    "hsc-lesson-26": "home_study_course/part_07/lesson_26",
+    "hsc-lesson-27": "home_study_course/part_07/lesson_27",
+    "hsc-lesson-28": "home_study_course/part_07/lesson_28",
+    "hsc-part-08": "home_study_course/part_08/index",
+    "hsc-unit-08": "home_study_course/part_08/index",
+    "hsc-lesson-29": "home_study_course/part_08/lesson_29",
+    "hsc-lesson-30": "home_study_course/part_08/lesson_30",
+    "hsc-lesson-31": "home_study_course/part_08/lesson_31",
+    "hsc-lesson-32": "home_study_course/part_08/lesson_32",
+    "hsc-part-09": "home_study_course/part_09/index",
+    "hsc-unit-09": "home_study_course/part_09/index",
+    "hsc-lesson-33": "home_study_course/part_09/lesson_33",
+    "hsc-lesson-34": "home_study_course/part_09/lesson_34",
+    "hsc-lesson-35": "home_study_course/part_09/lesson_35",
+    "hsc-lesson-36": "home_study_course/part_09/lesson_36",
+    "hsc-part-10": "home_study_course/part_10/index",
+    "hsc-unit-10": "home_study_course/part_10/index",
+    "hsc-lesson-37": "home_study_course/part_10/lesson_37",
+    "hsc-lesson-38": "home_study_course/part_10/lesson_38",
+    "hsc-lesson-39": "home_study_course/part_10/lesson_39",
+    "hsc-lesson-40": "home_study_course/part_10/lesson_40",
+    "hsc-part-11": "home_study_course/part_11/index",
+    "hsc-unit-11": "home_study_course/part_11/index",
+    "hsc-lesson-41": "home_study_course/part_11/lesson_41",
+    "hsc-lesson-42": "home_study_course/part_11/lesson_42",
+    "hsc-lesson-43": "home_study_course/part_11/lesson_43",
+    "hsc-lesson-44": "home_study_course/part_11/lesson_44",
+    "hsc-part-12": "home_study_course/part_12/index",
+    "hsc-unit-12": "home_study_course/part_12/index",
+    "hsc-lesson-45": "home_study_course/part_12/lesson_45",
+    "hsc-lesson-46": "home_study_course/part_12/lesson_46",
+    "hsc-lesson-47": "home_study_course/part_12/lesson_47",
+    "hsc-lesson-48": "home_study_course/part_12/lesson_48",
+    "hsc-prelude": "home_study_course/prelude",
+    "person-duncan": "people/duncan",
+    "persons": "people/index",
+    "person-kepler": "people/kepler",
+    "person-lao-russell": "people/lao-russell",
+    "person-mendeleev": "people/mendeleev",
+    "person-newton": "people/newton",
+    "person-russell": "people/russell",
+    "person-tesla": "people/tesla",
+    "sources": "sources/index",
+    "source-russell-1950-home-study": "sources/russell-1950-home-study",
+    "usage": "usage/index"
+  }
+}
