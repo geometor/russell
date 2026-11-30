@@ -28,30 +28,285 @@
         "about-russell"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/duncan-1905": {
+      "id": "bibliography/duncan-1905",
+      "docname": "bibliography/duncan-1905",
+      "type": "reference",
+      "title": "The New Knowledge: A Popular Endeavor to Set Forth the New Physics and the New Chemistry",
+      "url": "https://geometor.github.io/russell/bibliography/duncan-1905.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Duncan, Robert Kennedy (1905). The New Knowledge: A Popular Endeavor to Set Forth the New Physics and the New Chemistry. New York: A. S. Barnes & Co.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "The New Knowledge: A Popular Endeavor to Set Forth the New Physics and the New Chemistry",
+      "facets": {
+        "author": "Duncan, Robert Kennedy (1905).",
+        "year": "1905",
+        "year_sort": 1905,
+        "year_display": "1905"
+      },
+      "bib": {
+        "citation_key": "duncan_1905"
+      },
+      "labels": [
+        "cite-duncan-1905"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/russell/bibliography.html",
+      "url": "https://geometor.github.io/russell/bibliography/",
       "kicker": "GEOMETOR • russell",
-      "description": "Russell, Walter (1926). The Universal One: An Exact Science of the One Visible and Invisible Universe of Mind and the Registration of All Idea of Thinking Mind in Light, Which Is Matter and Also Energy. New York: Brieger Press.",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1963).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-russell-1926",
-        "cite-russell-1926-chart",
-        "cite-russell-1930",
-        "cite-russell-1947",
-        "cite-russell-1948",
-        "cite-russell-1950",
-        "cite-russell-1953",
-        "cite-russell-1957",
-        "cite-kepler-1619",
-        "cite-mendeleev-1904",
-        "cite-duncan-1905"
+        "bibliography"
+      ]
+    },
+    "bibliography/kepler-1619": {
+      "id": "bibliography/kepler-1619",
+      "docname": "bibliography/kepler-1619",
+      "type": "reference",
+      "title": "Harmonices Mundi (The Harmony of the World)",
+      "url": "https://geometor.github.io/russell/bibliography/kepler-1619.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Kepler, Johannes (1619). Harmonices Mundi (The Harmony of the World). Linz: Gottfried Tampach.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Harmonices Mundi (The Harmony of the World)",
+      "facets": {
+        "author": "Kepler, Johannes (1619).",
+        "year": "1619",
+        "year_sort": 1619,
+        "year_display": "1619"
+      },
+      "bib": {
+        "citation_key": "kepler_1619"
+      },
+      "labels": [
+        "cite-kepler-1619"
+      ]
+    },
+    "bibliography/mendeleev-1904": {
+      "id": "bibliography/mendeleev-1904",
+      "docname": "bibliography/mendeleev-1904",
+      "type": "reference",
+      "title": "An Attempt Towards a Chemical Conception of the Ether",
+      "url": "https://geometor.github.io/russell/bibliography/mendeleev-1904.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Mendeleev, Dmitri Ivanovich (1904). An Attempt Towards a Chemical Conception of the Ether. Trans. George Kamensky. London: Longmans, Green, and Co.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "An Attempt Towards a Chemical Conception of the Ether",
+      "facets": {
+        "author": "Mendeleev, Dmitri Ivanovich (1904).",
+        "year": "1904",
+        "year_sort": 1904,
+        "year_display": "1904"
+      },
+      "bib": {
+        "citation_key": "mendeleev_1904"
+      },
+      "labels": [
+        "cite-mendeleev-1904"
+      ]
+    },
+    "bibliography/russell-1926": {
+      "id": "bibliography/russell-1926",
+      "docname": "bibliography/russell-1926",
+      "type": "reference",
+      "title": "The Universal One: An Exact Science of the One Visible and Invisible Universe of Mind and the Registration of All Idea of",
+      "url": "https://geometor.github.io/russell/bibliography/russell-1926.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Russell, Walter (1926). The Universal One: An Exact Science of the One Visible and Invisible Universe of Mind and the Registration of All Idea of Thinking Mind in Light, Which Is Matter and Also Energy. New…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "The Universal One: An Exact Science of the One Visible and Invisible Universe of Mind and the Registration of All Idea of",
+      "facets": {
+        "author": "Russell, Walter (1926).",
+        "year": "1926",
+        "year_sort": 1926,
+        "year_display": "1926"
+      },
+      "bib": {
+        "citation_key": "russell_1926"
+      },
+      "labels": [
+        "cite-russell-1926"
+      ]
+    },
+    "bibliography/russell-1926-chart": {
+      "id": "bibliography/russell-1926-chart",
+      "docname": "bibliography/russell-1926-chart",
+      "type": "reference",
+      "title": "The Russell Periodic Chart of the Elements, No. 1 & No. 2",
+      "url": "https://geometor.github.io/russell/bibliography/russell-1926-chart.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Russell, Walter (1926). The Russell Periodic Chart of the Elements, No. 1 & No. 2 (reproduced in Fig. 177 of Lesson 47).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "The Russell Periodic Chart of the Elements, No. 1 & No. 2",
+      "facets": {
+        "author": "Russell, Walter (1926).",
+        "year": "1926",
+        "year_sort": 1926,
+        "year_display": "1926"
+      },
+      "bib": {
+        "citation_key": "russell_1926_chart"
+      },
+      "labels": [
+        "cite-russell-1926-chart"
+      ]
+    },
+    "bibliography/russell-1930": {
+      "id": "bibliography/russell-1930",
+      "docname": "bibliography/russell-1930",
+      "type": "reference",
+      "title": "The Russell Genero-Radiative Concept, or The Cyclic Theory of Continuous Motion",
+      "url": "https://geometor.github.io/russell/bibliography/russell-1930.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Russell, Walter (1930). The Russell Genero-Radiative Concept, or The Cyclic Theory of Continuous Motion. New York: L. Middleditch Co.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "The Russell Genero-Radiative Concept, or The Cyclic Theory of Continuous Motion",
+      "facets": {
+        "author": "Russell, Walter (1930).",
+        "year": "1930",
+        "year_sort": 1930,
+        "year_display": "1930"
+      },
+      "bib": {
+        "citation_key": "russell_1930"
+      },
+      "labels": [
+        "cite-russell-1930"
+      ]
+    },
+    "bibliography/russell-1947": {
+      "id": "bibliography/russell-1947",
+      "docname": "bibliography/russell-1947",
+      "type": "reference",
+      "title": "The Secret of Light",
+      "url": "https://geometor.github.io/russell/bibliography/russell-1947.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Russell, Walter (1947). The Secret of Light. Waynesboro, VA: University of Science and Philosophy.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "The Secret of Light",
+      "facets": {
+        "author": "Russell, Walter (1947).",
+        "year": "1947",
+        "year_sort": 1947,
+        "year_display": "1947"
+      },
+      "bib": {
+        "citation_key": "russell_1947"
+      },
+      "labels": [
+        "cite-russell-1947"
+      ]
+    },
+    "bibliography/russell-1948": {
+      "id": "bibliography/russell-1948",
+      "docname": "bibliography/russell-1948",
+      "type": "reference",
+      "title": "The Message of the Divine Iliad",
+      "url": "https://geometor.github.io/russell/bibliography/russell-1948.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Russell, Walter (1948–1949). The Message of the Divine Iliad, Vols. I–II. Waynesboro, VA: University of Science and Philosophy.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "The Message of the Divine Iliad",
+      "facets": {
+        "author": "Russell, Walter (1948–1949).",
+        "year": "1948",
+        "year_sort": 1948,
+        "year_display": "1948",
+        "edition_year": "1949"
+      },
+      "bib": {
+        "citation_key": "russell_1948"
+      },
+      "labels": [
+        "cite-russell-1948"
+      ]
+    },
+    "bibliography/russell-1950": {
+      "id": "bibliography/russell-1950",
+      "docname": "bibliography/russell-1950",
+      "type": "reference",
+      "title": "Home Study Course in Universal Law, Natural Science and Philosophy",
+      "url": "https://geometor.github.io/russell/bibliography/russell-1950.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Russell, Walter & Lao Russell (1950–1952). Home Study Course in Universal Law, Natural Science and Philosophy (Units 1–12, Lessons 1–48, 3rd Edition). Waynesboro, VA: Walter Russell Foundation.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Home Study Course in Universal Law, Natural Science and Philosophy",
+      "facets": {
+        "author": "Russell, Walter & Lao Russell (1950–1952).",
+        "year": "1950",
+        "year_sort": 1950,
+        "year_display": "1950",
+        "edition_year": "1952"
+      },
+      "bib": {
+        "citation_key": "russell_1950"
+      },
+      "labels": [
+        "cite-russell-1950"
+      ]
+    },
+    "bibliography/russell-1953": {
+      "id": "bibliography/russell-1953",
+      "docname": "bibliography/russell-1953",
+      "type": "reference",
+      "title": "A New Concept of the Universe",
+      "url": "https://geometor.github.io/russell/bibliography/russell-1953.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Russell, Walter (1953). A New Concept of the Universe. Waynesboro, VA: University of Science and Philosophy.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "A New Concept of the Universe",
+      "facets": {
+        "author": "Russell, Walter (1953).",
+        "year": "1953",
+        "year_sort": 1953,
+        "year_display": "1953"
+      },
+      "bib": {
+        "citation_key": "russell_1953"
+      },
+      "labels": [
+        "cite-russell-1953"
+      ]
+    },
+    "bibliography/russell-1957": {
+      "id": "bibliography/russell-1957",
+      "docname": "bibliography/russell-1957",
+      "type": "reference",
+      "title": "Atomic Suicide?",
+      "url": "https://geometor.github.io/russell/bibliography/russell-1957.html",
+      "kicker": "GEOMETOR • russell",
+      "description": "Russell, Walter & Lao Russell (1957). Atomic Suicide? Waynesboro, VA: University of Science and Philosophy.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Atomic Suicide?",
+      "facets": {
+        "author": "Russell, Walter & Lao Russell (1957).",
+        "year": "1957",
+        "year_sort": 1957,
+        "year_display": "1957"
+      },
+      "bib": {
+        "citation_key": "russell_1957"
+      },
+      "labels": [
+        "cite-russell-1957"
       ]
     },
     "changelog": {
@@ -1643,18 +1898,18 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-russell": "about/index",
-    "bibliography": "bibliography",
-    "cite-russell-1926": "bibliography",
-    "cite-russell-1926-chart": "bibliography",
-    "cite-russell-1930": "bibliography",
-    "cite-russell-1947": "bibliography",
-    "cite-russell-1948": "bibliography",
-    "cite-russell-1950": "bibliography",
-    "cite-russell-1953": "bibliography",
-    "cite-russell-1957": "bibliography",
-    "cite-kepler-1619": "bibliography",
-    "cite-mendeleev-1904": "bibliography",
-    "cite-duncan-1905": "bibliography",
+    "cite-duncan-1905": "bibliography/duncan-1905",
+    "bibliography": "bibliography/index",
+    "cite-kepler-1619": "bibliography/kepler-1619",
+    "cite-mendeleev-1904": "bibliography/mendeleev-1904",
+    "cite-russell-1926": "bibliography/russell-1926",
+    "cite-russell-1926-chart": "bibliography/russell-1926-chart",
+    "cite-russell-1930": "bibliography/russell-1930",
+    "cite-russell-1947": "bibliography/russell-1947",
+    "cite-russell-1948": "bibliography/russell-1948",
+    "cite-russell-1950": "bibliography/russell-1950",
+    "cite-russell-1953": "bibliography/russell-1953",
+    "cite-russell-1957": "bibliography/russell-1957",
     "connect": "connect",
     "cosmogony-ch1": "cosmogony/01_mind_and_motion",
     "cosmogony-ch2": "cosmogony/02_conical_vortices",
