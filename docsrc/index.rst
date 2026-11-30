@@ -58,7 +58,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Biographical profiles of Walter and Lao Russell, Nikola Tesla, Dmitri Mendeleev, and Robert Kennedy Duncan
-      * :doc:`Bibliography <bibliography>` — Archival editions, foundation publications, and historical references
+      * :doc:`Bibliography </bibliography/index>` — Archival editions, foundation publications, and historical references
       * :doc:`Technical Glossary <cosmogony/glossary>` — Key concepts of rhythmic balanced interchange and wave-field geometry
 
    .. container:: home-col
@@ -77,7 +77,7 @@ Reference & Project
    cosmogony/index
    about/index
    people/index
-   bibliography
+   bibliography/index
    usage/index
    changelog
    connect
