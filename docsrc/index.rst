@@ -17,45 +17,13 @@ Walter & Lao Russell
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
+.. card:: home_study_course/index
+   :layout: hero
+   :highlights: the Prelude <home_study_course/prelude>, Lesson 1 <home_study_course/part_01/lesson_01>
 
-   .. container:: home-book-thumb plate-light
-
-      .. image:: home_study_course/0002.g1.png
-         :alt: Cosmic Clock Emblem from the 1950–1952 Home Study Course
-         :target: home_study_course/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Primary Edition · 1950–1952 · 12 Units · 48 Lessons
-
-      **The Home Study Course** — The complete twelve-unit correspondence course from the Walter Russell Foundation at Swannanoa, faithfully transcribed across **519 page-linked archival folios** with **33 cropped original chalkboard diagrams** embedded directly beside the lessons.
-
-      .. container:: home-actions
-
-         * :doc:`Open the Home Study Course → <home_study_course/index>`
-         * :doc:`Read the Prelude → <home_study_course/prelude>`
-         * :doc:`Start at Lesson 1 → <home_study_course/part_01/lesson_01>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/svg/04_cube_sphere_nine_equators.svg
-         :alt: Cube-Sphere Wave-Field of Nine Equators
-         :target: cosmogony/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Illustrated Synthesis · 7 Chapters · 5 Interactive 3D Models
-
-      **The Wave-Field Cosmogony of Walter Russell** — A modern visual treatise distilling Russell's wave mechanics, double-cone vortices, cube-sphere wave-fields, and nine-octave periodic table of the elements into **8 parametric vector plates** and **5 live interactive 3D models**.
-
-      .. container:: home-actions
-
-         * :doc:`Explore Wave-Field Cosmogony → <cosmogony/index>`
-         * :doc:`Cube-Sphere & Nine Equators (3D) → <cosmogony/03_cube_sphere_wave_field>`
-         * :doc:`Nine-Octave Periodic Helix (3D) → <cosmogony/06_making_of_matter>`
+.. card:: cosmogony/index
+   :layout: hero
+   :highlights: Cube-Sphere & Nine Equators (3D) <cosmogony/03_cube_sphere_wave_field>, Nine-Octave Periodic Helix (3D) <cosmogony/06_making_of_matter>
 
 Key Features
 ------------

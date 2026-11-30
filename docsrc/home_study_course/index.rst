@@ -12,6 +12,9 @@
 :year_label: 1950–1952
 :folio: 0001
 :excerpt: Walter and Lao Russell's comprehensive 12-Unit, 48-Lesson course on universal law, natural science, rhythmic balanced interchange, and wave-field mechanics.
+:kicker: Primary Edition · 1950–1952 · 12 Units · 48 Lessons
+:description: The complete twelve-unit correspondence course from the Walter Russell Foundation at Swannanoa, faithfully transcribed across 519 page-linked archival folios.
+:card_image: _static/svg/01_mind_fulcrum_lever.svg
 
 .. _home-study-course-index:
 
