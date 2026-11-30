@@ -31,3 +31,4 @@ docs.bak/
 docsrc/modules/api/
 .doctrees
 scratch/
+docsrc/_static/social/*.png.sha
