@@ -11,6 +11,9 @@
 :year: 2026
 :folio: 0412
 :excerpt: A geometric and 3D visual treatise synthesizing Walter Russell's wave mechanics, cube-sphere wave-fields, and nine-octave periodic table of elements.
+:kicker: Illustrated Synthesis · 7 Chapters · 5 Interactive 3D Models
+:description: A modern visual treatise distilling Russell's wave mechanics, double-cone vortices, cube-sphere wave-fields.
+:card_image: _static/svg/04_cube_sphere_nine_equators.svg
 
 .. _cosmogony-index:
 
