@@ -3,7 +3,6 @@
 :year: 1950
 :era: Digital Transcription PDF
 :languages: English
-:site_url: https://geometor.github.io/walter-russell/
 :excerpt: 519-page compiled digital transcription (Parts 1–12) used for parametric wave-field modeling.
 :description: 519-page compiled digital transcription (Parts 1–12) used for parametric wave-field modeling.
 :citation_key: russell_1950_home_study
