@@ -1838,26 +1838,57 @@
         "person-tesla"
       ]
     },
-    "sources/index": {
-      "id": "sources/index",
-      "docname": "sources/index",
-      "type": "article",
-      "title": "Sources",
-      "url": "https://geometor.github.io/russell/sources/",
+    "sources/cosmogony/index": {
+      "id": "sources/cosmogony/index",
+      "docname": "sources/cosmogony/index",
+      "type": "source_record",
+      "title": "The Wave-Field Cosmogony of Walter Russell — Sources & Build",
+      "url": "https://geometor.github.io/russell/sources/cosmogony/",
       "kicker": "GEOMETOR • russell",
-      "description_source": "empty",
+      "description": "A modern visual treatise distilling Russell’s wave mechanics, double-cone vortices, cube-sphere wave-fields.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Sources",
+      "image": "https://geometor.github.io/russell/_static/svg/04_cube_sphere_nine_equators.svg",
+      "image_alt": "The Wave-Field Cosmogony of Walter Russell — Sources & Build",
+      "facets": {
+        "author": "Walter & Lao Russell • Reconstructed by GEOMETOR",
+        "year": "2026",
+        "year_sort": 2026,
+        "year_display": "2026"
+      },
       "labels": [
-        "sources"
+        "sources-cosmogony"
       ]
     },
-    "sources/russell-1950-home-study": {
-      "id": "sources/russell-1950-home-study",
-      "docname": "sources/russell-1950-home-study",
+    "sources/home_study_course/index": {
+      "id": "sources/home_study_course/index",
+      "docname": "sources/home_study_course/index",
+      "type": "source_record",
+      "title": "Home Study Course — Sources & Build",
+      "url": "https://geometor.github.io/russell/sources/home_study_course/",
+      "kicker": "GEOMETOR • russell",
+      "description": "The complete twelve-unit correspondence course from the Walter Russell Foundation at Swannanoa, faithfully transcribed across 519 page-linked archival folios.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_static/svg/01_mind_fulcrum_lever.svg",
+      "image_alt": "Home Study Course — Sources & Build",
+      "facets": {
+        "author": "Walter and Lao Russell",
+        "year": "1950",
+        "year_sort": 1950,
+        "year_label": "1950–1952",
+        "year_display": "1950–1952"
+      },
+      "labels": [
+        "sources-home-study-course"
+      ]
+    },
+    "sources/home_study_course/russell-1950-home-study": {
+      "id": "sources/home_study_course/russell-1950-home-study",
+      "docname": "sources/home_study_course/russell-1950-home-study",
       "type": "source_record",
       "title": "Universal Law, Natural Science and Philosophy — Home Study Course (1950–1952)",
-      "url": "https://geometor.github.io/russell/sources/russell-1950-home-study.html",
+      "url": "https://geometor.github.io/russell/sources/home_study_course/russell-1950-home-study.html",
       "kicker": "GEOMETOR • russell",
       "description": "519-page compiled digital transcription (Parts 1–12) used for parametric wave-field modeling.",
       "description_source": "meta",
@@ -1869,7 +1900,6 @@
         "year_sort": 1950,
         "year_display": "1950",
         "era": "Digital Transcription PDF",
-        "site_url": "https://geometor.github.io/walter-russell/",
         "languages": [
           "English"
         ]
@@ -1879,6 +1909,21 @@
       },
       "labels": [
         "source-russell-1950-home-study"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/russell/sources/",
+      "kicker": "GEOMETOR • russell",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
       ]
     },
     "usage/index": {
@@ -2012,8 +2057,10 @@
     "person-newton": "people/newton",
     "person-russell": "people/russell",
     "person-tesla": "people/tesla",
+    "sources-cosmogony": "sources/cosmogony/index",
+    "sources-home-study-course": "sources/home_study_course/index",
+    "source-russell-1950-home-study": "sources/home_study_course/russell-1950-home-study",
     "sources": "sources/index",
-    "source-russell-1950-home-study": "sources/russell-1950-home-study",
     "usage": "usage/index"
   }
 }
