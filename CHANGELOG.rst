@@ -2,6 +2,11 @@
 changelog
 =========
 
+0.2.4 (2026-12-01)
+------------------
+
+- **Collections, Folio Badges & Summaries**: Migrated all 559 inline ``.. folio::`` directives to frontmatter ``:folios:`` for bottom-bar folio badges, replaced contrived manual tables of contents on ``home_study_course/index.rst`` and ``cosmogony/index.rst`` with clean ``.. collection::`` navigation, removed duplicated ``cosmogony/people/`` and ``cosmogony/bibliography.rst`` apparatus, enriched chapter cards with curated ``:excerpt:`` and vector ``:card_image:`` metadata, and added analytical ``summary.rst`` pages across both books and all twelve parts.
+
 0.2.3 (2026-11-15)
 ------------------
 

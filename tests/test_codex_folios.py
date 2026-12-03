@@ -12,6 +12,24 @@ COSMOGONY_DIR = DOCSRC / "cosmogony"
 FOLIOS_DIR = REPO_ROOT / "resources" / "home_study_course" / "folios"
 
 
+def _extract_frontmatter_folios(text: str) -> list[str]:
+    found: list[str] = []
+    for line in text.splitlines():
+        s = line.strip()
+        if not s:
+            if found:
+                break
+            continue
+        if not s.startswith(":"):
+            break
+        m = re.match(r"^:folios?:\s*(.+)$", s)
+        if m:
+            for tok in re.findall(r"\b\d{4}\b", m.group(1)):
+                if tok not in found:
+                    found.append(tok)
+    return found
+
+
 def test_all_519_folio_scans_exist() -> None:
     scans = sorted(p.name for p in FOLIOS_DIR.glob("*.png"))
     expected = [f"{i:04d}.png" for i in range(1, 520)]
@@ -20,18 +38,15 @@ def test_all_519_folio_scans_exist() -> None:
 
 def test_home_study_course_100_percent_folio_coverage_and_monotonic() -> None:
     rst_files = sorted(HSC_DIR.rglob("*.rst"))
-    assert len(rst_files) == 62  # index + prelude + 12 part indices + 48 lessons
+    assert len(rst_files) == 75  # index + prelude + 12 parts + 48 lessons + 13 summaries
 
     for rst_path in rst_files:
         text = rst_path.read_text(encoding="utf-8")
-        assert re.search(r"^:folio:\s*\d{4}\s*$", text, re.MULTILINE), (
-            f"Missing :folio: frontmatter badge in {rst_path.relative_to(REPO_ROOT)}"
+        assert ".. folio::" not in text, (
+            f"Forbidden inline .. folio:: directive in {rst_path.relative_to(REPO_ROOT)}"
         )
-        assert re.search(r"^\.\.\s+folio::\s*\d{4}\s*$", text, re.MULTILINE), (
-            f"Missing .. folio:: directive in {rst_path.relative_to(REPO_ROOT)}"
-        )
-        assert re.search(r"^\s+:page:\s*\d+\s*$", text, re.MULTILINE), (
-            f"Missing :page: option on .. folio:: in {rst_path.relative_to(REPO_ROOT)}"
+        assert _extract_frontmatter_folios(text), (
+            f"Missing :folio:/:folios: frontmatter badge in {rst_path.relative_to(REPO_ROOT)}"
         )
 
     ordered_leaves = [HSC_DIR / "index.rst", HSC_DIR / "prelude.rst"] + sorted(
@@ -39,28 +54,23 @@ def test_home_study_course_100_percent_folio_coverage_and_monotonic() -> None:
     )
     seen_folios: list[str] = []
     for leaf in ordered_leaves:
-        seen_folios.extend(
-            re.findall(r"^\.\.\s+folio::\s*(\d{4})\s*$", leaf.read_text(encoding="utf-8"), re.MULTILINE)
-        )
+        seen_folios.extend(_extract_frontmatter_folios(leaf.read_text(encoding="utf-8")))
 
     expected = [f"{i:04d}" for i in range(1, 520)]
-    assert seen_folios == expected, "Folios 0001..0519 must appear in strict monotonic sequence without gaps"
+    assert seen_folios == expected, "Folios 0001..0519 must appear in strict monotonic sequence"
 
 
 def test_cosmogony_100_percent_folio_coverage() -> None:
     rst_files = sorted(COSMOGONY_DIR.rglob("*.rst"))
-    assert len(rst_files) == 16
+    assert len(rst_files) == 10  # index + summary + glossary + 7 chapters
 
     for rst_path in rst_files:
         text = rst_path.read_text(encoding="utf-8")
-        assert re.search(r"^:folio:\s*\d{4}\s*$", text, re.MULTILINE), (
-            f"Missing :folio: frontmatter badge in {rst_path.relative_to(REPO_ROOT)}"
+        assert ".. folio::" not in text, (
+            f"Forbidden inline .. folio:: directive in {rst_path.relative_to(REPO_ROOT)}"
         )
-        assert re.search(r"^\.\.\s+folio::\s*\d{4}\s*$", text, re.MULTILINE), (
-            f"Missing .. folio:: directive in {rst_path.relative_to(REPO_ROOT)}"
-        )
-        assert re.search(r"^\s+:page:\s*\d+\s*$", text, re.MULTILINE), (
-            f"Missing :page: option on .. folio:: in {rst_path.relative_to(REPO_ROOT)}"
+        assert _extract_frontmatter_folios(text), (
+            f"Missing :folio:/:folios: frontmatter badge in {rst_path.relative_to(REPO_ROOT)}"
         )
 
 
@@ -83,15 +93,15 @@ def test_legacy_anchors_and_concise_titles_preserved() -> None:
         assert f".. _cosmogony-ch{ch}:" in ch_paths[0].read_text(encoding="utf-8")
 
 
-def test_all_33_chalkboard_plates_embedded_and_clean() -> None:
+def test_all_chalkboard_plates_embedded_and_clean() -> None:
     g1_files = sorted(HSC_DIR.rglob("*.g1.png"))
-    assert len(g1_files) == 33
+    assert len(g1_files) == 32
+    assert (HSC_DIR / "0002.g1.svg").is_file()
 
     all_hsc_rst = "\n".join(p.read_text(encoding="utf-8") for p in HSC_DIR.rglob("*.rst"))
     for g1 in g1_files:
         assert f".. picture:: {g1.name}" in all_hsc_rst, f"Orphaned plate: {g1.relative_to(REPO_ROOT)}"
 
-    # Ensure .. picture:: never uses :align: or :width:, and zero .. py_file:: directives exist
     for rst_path in DOCSRC.rglob("*.rst"):
         lines = rst_path.read_text(encoding="utf-8").splitlines()
         for i, line in enumerate(lines):
