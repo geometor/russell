@@ -1,13 +1,16 @@
 :layout: book
 :folio: 0492
+:folios: 0492, 0494, 0499, 0503
+:order: 6
+:breadcrumb_title: Chapter VI
+:excerpt: The nine-octave periodic wave of the chemical elements unifying the 1926 concentric chart (Fig. 177) and corkscrew spiral (Fig. 180).
+:card_image: _static/svg/08_russell_periodic_spiral.svg
+:media_style: vector
 
 .. _cosmogony-ch6:
 
 Chapter VI: The Making of Matter — The Nine-Octave Periodic Wave of the Elements
 ================================================================================
-
-.. folio:: 0492
-   :page: 492
 
 .. rubric:: Unifying the 1926 Concentric Chart (`Fig. 177`) and the Corkscrew Octave Wave (`Fig. 180`) in 3D (Lesson 47)
 
@@ -15,13 +18,7 @@ In Lesson 47 (*We Now Consider the Making of Matter*), Russell applies the Cube-
 
 In three dimensions, **both diagrams are orthographic camera projections of a single 3D Nine-Octave Conical Helix**:
 
-.. folio:: 0494
-   :page: 494
-
 1. **Axial Projection (`Fig. 177`)**: Looking straight down the Still Magnetic :math:`Z` wave axis projects the 9 expanding conical turns onto concentric circles with **Inert Gases (`0`)** aligned along the horizontal zero equator (:math:`Y = 0`) and **Wave Amplitude Capstones (`4±` — Carbon, Silicon, Iron/Cobalt, Ruthenium/Rhodium, Tungsten/Osmium, Uranium)** aligned along the vertical :math:`90^\circ` crest (:math:`X = 0`).
-
-.. folio:: 0499
-   :page: 499
 
 2. **Lateral Projection (`Figs. 179–180`)**: Rotating the camera :math:`90^\circ` sideways unfolds the flat concentric chart into the **9-Octave Conical Corkscrew Wave** of integrating (`+`) and disintegrating (`-`) gyroscopic wheels!
 
@@ -39,9 +36,6 @@ Click **Axial Chart (`Fig. 177`)**, **3D Conical Vortex**, and **Lateral Wave (`
      &nbsp;·&nbsp;
      <a href="../_static/models3d/periodic_helix.json" download>Scene JSON (<code>periodic_helix.json</code>)</a>
    </p>
-
-.. folio:: 0503
-   :page: 503
 
 .. figure:: /_static/svg/07_octave_matter_wave_locks.svg
    :align: center

@@ -1,13 +1,16 @@
 :layout: book
 :folio: 0470
+:folios: 0470
+:order: 4
+:breadcrumb_title: Chapter IV
+:excerpt: Spherical light-lenses, octant curvature reversal, and how curved wave radii focus light into gravity centers.
+:card_image: _static/svg/05_light_sphere_lens.svg
+:media_style: vector
 
 .. _cosmogony-ch4:
 
 Chapter IV: Spherical Light-Lenses, Octant Curvature Reversal & Gravity
 =======================================================================
-
-.. folio:: 0470
-   :page: 470
 
 .. rubric:: How Curved Radii Focus Light into Centers of Gravity and Unwind into Rings (Lesson 46)
 

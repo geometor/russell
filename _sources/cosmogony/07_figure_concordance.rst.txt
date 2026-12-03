@@ -1,13 +1,16 @@
 :layout: book
 :folio: 0002
+:folios: 0002
+:order: 7
+:breadcrumb_title: Chapter VII
+:excerpt: Complete reference concordance indexing all 102 diagram plates and 180 figures across the 48 lessons of the Home Study Course.
+:card_image: _static/svg/07_octave_matter_wave_locks.svg
+:media_style: vector
 
 .. _cosmogony-ch7:
 
 Chapter VII: Concordance of the 102 Plates & 180 Figures
 ========================================================
-
-.. folio:: 0002
-   :page: 2
 
 .. rubric:: Complete Index of Diagrams Across the 48 Lessons of the *Home Study Course*
 

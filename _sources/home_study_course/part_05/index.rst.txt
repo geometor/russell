@@ -1,18 +1,17 @@
 :layout: book
+:tracks: English: index | Summary: summary
 :order: 5
 :canonical_id: Part V
 :breadcrumb_title: Part V
 :excerpt: Lessons 17–20: The Fulcrum, The Lever & The Mystery of Life and Death.
 :folio: 0159
+:folios: 0159
 
 .. _hsc-part-05:
 .. _hsc-unit-05:
 
 Part V (Lessons 17–20): The Fulcrum, The Lever & The Mystery of Life and Death
 ==============================================================================
-
-.. folio:: 0159
-   :page: 159
 
 .. collection::
    :sort: order
@@ -25,3 +24,4 @@ Part V (Lessons 17–20): The Fulcrum, The Lever & The Mystery of Life and Death
    lesson_18
    lesson_19
    lesson_20
+   summary
