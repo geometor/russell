@@ -1,0 +1,14 @@
+Folio 0251 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0251
+:page: 251
+:kind: body
+:unit: part_07/lesson_27
+
+Transcribed text folio for Lesson 27: Preface to Vibration, Nebulae & Faith.
+
+- Mapped unit: ``part_07/lesson_27``
+- Continuity: opening paragraph continues from previous folio.
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

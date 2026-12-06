@@ -1,0 +1,14 @@
+Folio 0361 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0361
+:page: 361
+:kind: plate
+:unit: part_10/lesson_39
+
+Standalone archival plate scan for Lesson 39: Multiplication into Transcendent Beings.
+
+- Mapped unit: ``part_10/lesson_39``
+- Calibrated vector graphic: ``0361.g1.svg`` (archival crop ``0361.g1.png``, bbox ``[516, 328, 1496, 2011]``, ``publish_png: false``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

@@ -1,0 +1,13 @@
+Folio 0238 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0238
+:page: 238
+:kind: body
+:unit: part_07/lesson_26
+
+Transcribed text folio for Lesson 26: Sound, Silence and Wave-Vibrations.
+
+- Mapped unit: ``part_07/lesson_26``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

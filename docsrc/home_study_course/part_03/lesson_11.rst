@@ -34,10 +34,6 @@ Now think of what the last hundred years of scientific knowledge has done and is
 
 Think also of the fact that our ability to obey God's law is based upon the measure of our KNOWLEDGE of what God's law is.
 
-.. picture:: 0101.g1.png
-   :alt: Equator — The Undivided Thinking and Knowing
-   :caption: Equator — The Undivided Thinking and Knowing (Folio 0101)
-
 That is why I say you must have greater knowledge of what God's law is, and how it is manifested through the building of thought images in bodies.
 
 This you can get only through the scientific approach. You can never know God through the emotions. Just as science conquered small pox and other dread scourges through knowledge of CAUSE, where magic and witchcraft failed, so must you acquire God powers through scientific knowledge of CAUSE where affirmations, emotional worship, and faith and belief have failed to get you farther than a peep hole into the Light.
@@ -51,6 +47,10 @@ This you can get only through the scientific approach. You can never know God th
    :align: center
 
    Archival Plate (``image022.gif``)
+
+.. picture:: 0101.g1.png
+   :alt: Equator — The Undivided Thinking and Knowing
+   :caption: Equator — The Undivided Thinking and Knowing (Folio 0101)
 
 Affirmations are but one step ahead of magic for they but record wishful thinking instead of action based upon knowing. Likewise the abstractions of metaphysics may even state immortal truths without one's knowing the meaning of those truths.
 
@@ -83,14 +83,6 @@ There is no effect of motion in the universe which is not in effect an outward a
 
 The two directions of an explosion are outward toward South, and inward toward North.
 
-.. picture:: 0103.g1.png
-   :alt: North Inward Toward Gravity and South Outward Toward Space
-   :caption: North Inward Toward Gravity and South Outward Toward Space (Folio 0103)
-
-.. picture:: 0103.g1.svg
-   :alt: North Inward Toward Gravity and South Outward Toward Space
-   :caption: North Inward Toward Gravity and South Outward Toward Space (Folio 0103) — Interactive Vector
-
 The point of North in matter is its center of gravity. It is the focal center of concentrated thinking. It is the point of maximum compression, maximum heat and incandescence, and the highest potential of the mass.
 
 South is every radial direction away from North. South reaches out into space around every planet and sun. South is the radial direction of decentrated thinking. The farther away South reaches from North the colder it becomes, the lower its potential, the less dense the mass until density disappears in gases and vapors of cold, dark space.
@@ -106,6 +98,10 @@ We have not yet reached the point where this can be made clear, for we have not 
    :align: center
 
    Archival Plate (``image023.gif``)
+
+.. picture:: 0103.g1.svg
+   :alt: North Inward Toward Gravity and South Outward Toward Space
+   :caption: North Inward Toward Gravity and South Outward Toward Space (Folio 0103) — Interactive Vector
 
 .. figure:: /_static/plates/image024.gif
    :align: center

@@ -1,0 +1,25 @@
+{
+  "folio": "0064",
+  "edition": "home_study_course",
+  "page": "64",
+  "kind": "body",
+  "unit": "part_02/lesson_07",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0064.g1.png",
+      "svg_file": "0064.g1.svg",
+      "bbox": [
+        640,
+        2080,
+        1272,
+        790
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 6 — The Heartbeat of the Universe (Folio 0064)"
+    }
+  ]
+}

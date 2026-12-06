@@ -1,0 +1,14 @@
+Folio 0399 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0399
+:page: 399
+:kind: plate
+:unit: part_11/lesson_42
+
+Standalone archival plate scan for Lesson 42: Building the Cube-Sphere Wave-Field.
+
+- Mapped unit: ``part_11/lesson_42``
+- Calibrated vector graphic: ``0399.g1.svg`` (archival crop ``0399.g1.png``, bbox ``[508, 312, 1532, 2031]``, ``publish_png: false``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

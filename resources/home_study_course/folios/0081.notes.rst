@@ -1,0 +1,13 @@
+Folio 0081 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0081
+:page: 81
+:kind: body
+:unit: part_03/lesson_09
+
+Transcribed text folio for Lesson 9: First Principles.
+
+- Mapped unit: ``part_03/lesson_09``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

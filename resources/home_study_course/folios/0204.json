@@ -1,0 +1,25 @@
+{
+  "folio": "0204",
+  "edition": "home_study_course",
+  "page": "204",
+  "kind": "body",
+  "unit": "part_06/lesson_21",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0204.g1.png",
+      "svg_file": "",
+      "bbox": [
+        506,
+        412,
+        1539,
+        2043
+      ],
+      "type": "plate",
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Figures 48–51 — Polarization Multiplies Life and Growth (Folio 0204)"
+    }
+  ]
+}

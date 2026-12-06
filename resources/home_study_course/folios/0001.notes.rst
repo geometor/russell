@@ -1,0 +1,13 @@
+Folio 0001 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0001
+:page: 1
+:kind: frontmatter
+:unit: frontmatter
+
+Half-title leaf of the compiled 519-page Home Study Course witness (visually verified against 0001.png).
+
+- Mapped unit: ``frontmatter``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

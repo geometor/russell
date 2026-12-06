@@ -1,0 +1,13 @@
+Folio 0233 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0233
+:page: 233
+:kind: body
+:unit: part_07/lesson_25
+
+Transcribed text folio for Lesson 25: We Still Search for Simplicity.
+
+- Mapped unit: ``part_07/lesson_25``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

@@ -1,0 +1,25 @@
+{
+  "folio": "0399",
+  "edition": "home_study_course",
+  "page": "399",
+  "kind": "plate",
+  "unit": "part_11/lesson_42",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0399.g1.png",
+      "svg_file": "0399.g1.svg",
+      "bbox": [
+        508,
+        312,
+        1532,
+        2031
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figures 101–102 — Gyroscopic Spin and Wave Amplitude (Folio 0399)"
+    }
+  ]
+}

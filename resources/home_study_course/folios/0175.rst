@@ -1,0 +1,22 @@
+:folio: 0175
+:page: 175
+:unit: part_05/lesson_18
+:language: en
+:kind: body
+:status: ok
+:title: Lesson 18: First Steps Toward the Mystery of Life and Death — Folio 0175
+
+.. figure:: /_static/plates/image041.gif
+   :align: center
+
+.. picture:: 0175.g1.png
+   :alt: Figures 38–47 — Cycle of Polarity and Vitality
+   :caption: Figures 38–47 — Cycle of Polarity and Vitality (Folio 0175)
+
+.. picture:: 0175.g1.svg
+   :alt: Figures 38–47 — Cycle of Polarity and Vitality
+   :caption: Figures 38–47 — Cycle of Polarity and Vitality (Folio 0175) — Interactive Vector
+
+This is not the proper place to expand this idea but if you will look at a bar magnet you will find that it does just what the seed of the tree does. The electric current which divides the seed at its equilibrium point to pull one half of the tree inward to the positive center of the heart and the other half outward toward the negative area of the skies does exactly the same thing to a bar magnet.
+
+Fig. 42 represents a bar magnet which is a prototype of all growing things. It is a division of stillness into polarized motion. The electric current which polarized the bar magnet pushed both poles away from each other as far as they would go. Positive and

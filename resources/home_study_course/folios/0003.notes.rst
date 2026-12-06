@@ -1,0 +1,13 @@
+Folio 0003 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0003
+:page: 3
+:kind: body
+:unit: prelude
+
+Transcribed text folio for Prelude: Intimate Home Study Course.
+
+- Mapped unit: ``prelude``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

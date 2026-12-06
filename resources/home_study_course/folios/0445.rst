@@ -1,0 +1,12 @@
+:folio: 0445
+:page: 445
+:unit: part_12/lesson_46
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0445
+
+.. figure:: /_static/plates/image083.gif
+   :align: center
+
+   Archival Plate (``image083.gif``)

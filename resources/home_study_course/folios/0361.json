@@ -1,0 +1,25 @@
+{
+  "folio": "0361",
+  "edition": "home_study_course",
+  "page": "361",
+  "kind": "plate",
+  "unit": "part_10/lesson_39",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0361.g1.png",
+      "svg_file": "0361.g1.svg",
+      "bbox": [
+        516,
+        328,
+        1496,
+        2011
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figures 79–83 — Wave-Field Division Between Two Suns (Folio 0361)"
+    }
+  ]
+}

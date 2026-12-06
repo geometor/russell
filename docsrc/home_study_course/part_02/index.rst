@@ -1,11 +1,12 @@
 :layout: book
-:tracks: English: index | Summary: summary
 :order: 2
-:canonical_id: Part II
 :breadcrumb_title: Part II
-:excerpt: Lessons 5–8: Prayer & The Story of My Illumining.
-:folio: 0045
+:title: Part II (Lessons 5–8): Prayer & The Story of My Illumining
+:tracks: English: index | Summary: summary
 :folios: 0045
+:folio: 0045
+:excerpt: Lessons 5–8: Prayer & The Story of My Illumining.
+:canonical_id: Part II
 
 .. _hsc-part-02:
 .. _hsc-unit-02:

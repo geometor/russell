@@ -1,0 +1,25 @@
+{
+  "folio": "0400",
+  "edition": "home_study_course",
+  "page": "400",
+  "kind": "body",
+  "unit": "part_11/lesson_42",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0400.g1.png",
+      "svg_file": "0400.g1.svg",
+      "bbox": [
+        528,
+        344,
+        1504,
+        2096
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 103 — Solar and Atomic System Centered on Wave Amplitude (Folio 0400)"
+    }
+  ]
+}

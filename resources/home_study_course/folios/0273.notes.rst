@@ -1,0 +1,14 @@
+Folio 0273 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0273
+:page: 273
+:kind: body
+:unit: part_08/lesson_29
+
+Transcribed text folio for Lesson 29: The Spiritual Significance of Electric Polarity.
+
+- Mapped unit: ``part_08/lesson_29``
+- Calibrated vector graphic: ``0273.g1.svg`` (archival crop ``0273.g1.png``, bbox ``[508, 336, 1536, 1888]``, ``publish_png: false``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

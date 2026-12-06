@@ -1,0 +1,16 @@
+:folio: 0037
+:page: 37
+:unit: part_01/lesson_04
+:language: en
+:kind: body
+:status: ok
+:title: Lesson 4: How to Meditate — Questions & Answers — Folio 0037
+
+"When you release all tensions the clock spring relaxes. It expands to a position of rest. It is utterly released from effort to resist strains. I will diagram that also. It will illustrate your thinking when decentrated.
+
+.. figure:: /_static/plates/image002.gif
+   :align: center
+
+   Archival Plate (``image002.gif``)
+
+Figure 1 - is a clock spring would up tight to exemplify concentration

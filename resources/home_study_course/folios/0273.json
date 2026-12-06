@@ -1,0 +1,25 @@
+{
+  "folio": "0273",
+  "edition": "home_study_course",
+  "page": "273",
+  "kind": "body",
+  "unit": "part_08/lesson_29",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0273.g1.png",
+      "svg_file": "0273.g1.svg",
+      "bbox": [
+        508,
+        336,
+        1536,
+        1888
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 63 — Inbreathing and Outbreathing Equator (Folio 0273)"
+    }
+  ]
+}

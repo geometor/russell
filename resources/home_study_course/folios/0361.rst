@@ -1,0 +1,20 @@
+:folio: 0361
+:page: 361
+:unit: part_10/lesson_39
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 39: Multiplication into Transcendent Beings — Folio 0361
+
+.. figure:: /_static/plates/image061.gif
+   :align: center
+
+   Archival Plate (``image061.gif``)
+
+.. picture:: 0361.g1.png
+   :alt: Figures 79–83 — Wave-Field Division Between Two Suns
+   :caption: Figures 79–83 — Wave-Field Division Between Two Suns (Folio 0361)
+
+.. picture:: 0361.g1.svg
+   :alt: Figures 79–83 — Wave-Field Division Between Two Suns
+   :caption: Figures 79–83 — Wave-Field Division Between Two Suns (Folio 0361) — Interactive Vector

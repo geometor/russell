@@ -148,18 +148,14 @@ Make it a part of your Consciousness that you cannot extend a gift to any indivi
 
 Make it a part of your Consciousness, also, that all we are dealing with in this universe is the Light of Love which cannot be bound, nor limited. Just as you cannot prevent the sound of your voice reaching around the earth seven times per second so, also, you cannot prevent any thought or action of yours from impacting every human on the planet.
 
-.. picture:: 0361.g1.png
-   :alt: Figures 79–83 — Wave-Field Division Between Two Suns
-   :caption: Figures 79–83 — Wave-Field Division Between Two Suns (Folio 0361)
-
-.. picture:: 0361.g1.svg
-   :alt: Figures 79–83 — Wave-Field Division Between Two Suns
-   :caption: Figures 79–83 — Wave-Field Division Between Two Suns (Folio 0361) — Interactive Vector
-
 .. figure:: /_static/plates/image061.gif
    :align: center
 
    Archival Plate (``image061.gif``)
+
+.. picture:: 0361.g1.svg
+   :alt: Figures 79–83 — Wave-Field Division Between Two Suns
+   :caption: Figures 79–83 — Wave-Field Division Between Two Suns (Folio 0361) — Interactive Vector
 
 .. figure:: /_static/plates/image062.gif
    :align: center
@@ -198,10 +194,6 @@ In Fig, 80 you will see the positive and negative ends of two bar magnets interc
 
 .. figure:: /_static/plates/image064.gif
    :align: center
-
-.. picture:: 0365.g1.png
-   :alt: Figure 84 — Iron Filings Between Two Bar Magnets
-   :caption: Figure 84 — Iron Filings Between Two Bar Magnets (Folio 0365)
 
 .. picture:: 0365.g1.svg
    :alt: Figure 84 — Iron Filings Between Two Bar Magnets

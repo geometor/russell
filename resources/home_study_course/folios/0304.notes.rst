@@ -1,0 +1,13 @@
+Folio 0304 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0304
+:page: 304
+:kind: body
+:unit: part_09/lesson_34
+
+Transcribed text folio for Lesson 34: The Rise and Fall of Man.
+
+- Mapped unit: ``part_09/lesson_34``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

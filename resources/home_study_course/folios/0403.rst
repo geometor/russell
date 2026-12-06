@@ -1,0 +1,20 @@
+:folio: 0403
+:page: 403
+:unit: part_11/lesson_42
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 42: Building the Cube-Sphere Wave-Field — Folio 0403
+
+.. figure:: /_static/plates/image072.gif
+   :align: center
+
+   Archival Plate (``image072.gif``)
+
+.. picture:: 0403.g1.png
+   :alt: Figure 104 — Centripetal and Centrifugal Spiral Cones
+   :caption: Figure 104 — Centripetal and Centrifugal Spiral Cones (Folio 0403)
+
+.. picture:: 0403.g1.svg
+   :alt: Figure 104 — Centripetal and Centrifugal Spiral Cones
+   :caption: Figure 104 — Centripetal and Centrifugal Spiral Cones (Folio 0403) — Interactive Vector

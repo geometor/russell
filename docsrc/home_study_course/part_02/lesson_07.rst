@@ -21,11 +21,6 @@ For a boy I had been doing extraordinary things which caused much wonder. Before
 
 Mr. Maynard lived in the dark, but walked and talked with God in the Light. And what the Soul of Creation told to his Soul he told to me--and I walked and talked with God in those early days in His wonderlands of Peat Meadow and the huge oaks down in Bachelder's wilds where nobody went but me, for no one else in all My World heard what I heard there--nor saw what I saw there--so it was mine alone, all that glory just mine alone.
 
-.. figure:: /_static/plates/image007.gif
-   :align: center
-
-   Archival Plate (``image007.gif``)
-
 II
 ----
 
@@ -176,14 +171,6 @@ I also instantly and timelessly knew that the magnetic Light of the God of love 
 
 Thus knowing the universal heartbeat I knew the electric wave, or universal pulse, to which all moving, creating things were geared. Thus knowing the wave and its octave pulsebeat in cyclic rhythms which spelled their rhythms out for me always as zero--one--two--three--four--zero--four--three--two--one--zero.
 
-.. picture:: 0064.g1.png
-   :alt: Figure 6 — The Heartbeat of the Universe
-   :caption: Figure 6 — The Heartbeat of the Universe (Folio 0064)
-
-.. picture:: 0064.g1.svg
-   :alt: Figure 6 — The Heartbeat of the Universe
-   :caption: Figure 6 — The Heartbeat of the Universe (Folio 0064) — Interactive Vector
-
 I then knew all cause and comprehended all effect.
 
 There was nothing to know but God's one whole idea of Creation, which is represented in the following diagram by the changeless ZERO of the spiritual Mind universe of REST--and nothing to comprehend but the heartbeat of this pulsing electric wave universe of motion which is represented in the diagram by the NUMBERS.
@@ -204,6 +191,10 @@ The reason why I have been able to do so many things during life, and do them in
    :align: center
 
    Archival Plate (``image008.gif``)
+
+.. picture:: 0064.g1.svg
+   :alt: Figure 6 — The Heartbeat of the Universe
+   :caption: Figure 6 — The Heartbeat of the Universe (Folio 0064) — Interactive Vector
 
 Figure 6 - The Heartbeat of the Universe
 

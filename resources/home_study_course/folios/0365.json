@@ -1,0 +1,25 @@
+{
+  "folio": "0365",
+  "edition": "home_study_course",
+  "page": "365",
+  "kind": "body",
+  "unit": "part_10/lesson_39",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0365.g1.png",
+      "svg_file": "0365.g1.svg",
+      "bbox": [
+        504,
+        320,
+        1536,
+        1856
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 84 — Iron Filings Between Two Bar Magnets (Folio 0365)"
+    }
+  ]
+}

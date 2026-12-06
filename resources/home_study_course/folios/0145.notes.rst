@@ -1,0 +1,13 @@
+Folio 0145 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0145
+:page: 145
+:kind: plate
+:unit: part_04/lesson_15
+
+Standalone archival plate scan for Lesson 15: Man Must Know Man.
+
+- Mapped unit: ``part_04/lesson_15``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

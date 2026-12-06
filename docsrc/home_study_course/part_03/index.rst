@@ -1,11 +1,12 @@
 :layout: book
-:tracks: English: index | Summary: summary
 :order: 3
-:canonical_id: Part III
 :breadcrumb_title: Part III
-:excerpt: Lessons 9–12: First Principles & This Sexed Electric Universe.
-:folio: 0081
+:title: Part III (Lessons 9–12): First Principles & This Sexed Electric Universe
+:tracks: English: index | Summary: summary
 :folios: 0081
+:folio: 0081
+:excerpt: Lessons 9–12: First Principles & This Sexed Electric Universe.
+:canonical_id: Part III
 
 .. _hsc-part-03:
 .. _hsc-unit-03:

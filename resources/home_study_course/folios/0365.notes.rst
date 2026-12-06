@@ -1,0 +1,14 @@
+Folio 0365 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0365
+:page: 365
+:kind: body
+:unit: part_10/lesson_39
+
+Transcribed text folio for Lesson 39: Multiplication into Transcendent Beings.
+
+- Mapped unit: ``part_10/lesson_39``
+- Calibrated vector graphic: ``0365.g1.svg`` (archival crop ``0365.g1.png``, bbox ``[504, 320, 1536, 1856]``, ``publish_png: false``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

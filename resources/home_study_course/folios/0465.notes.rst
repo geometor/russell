@@ -1,0 +1,14 @@
+Folio 0465 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0465
+:page: 465
+:kind: plate
+:unit: part_12/lesson_46
+
+Standalone archival plate scan for Lesson 46: As on Earth So Is It in Heaven.
+
+- Mapped unit: ``part_12/lesson_46``
+- Calibrated vector graphic: ``0465.g1.svg`` (archival crop ``0465.g1.png``, bbox ``[548, 340, 1480, 1931]``, ``publish_png: false``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

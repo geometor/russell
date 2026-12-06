@@ -1,0 +1,25 @@
+{
+  "folio": "0174",
+  "edition": "home_study_course",
+  "page": "174",
+  "kind": "body",
+  "unit": "part_05/lesson_18",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0174.g1.png",
+      "svg_file": "",
+      "bbox": [
+        496,
+        296,
+        1556,
+        1177
+      ],
+      "type": "plate",
+      "publish_png": true,
+      "invert_png": false,
+      "caption": "Spiral Nebula Illustrating Polarity and Radiation (Folio 0174)"
+    }
+  ]
+}

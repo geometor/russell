@@ -1,0 +1,25 @@
+{
+  "folio": "0434",
+  "edition": "home_study_course",
+  "page": "434",
+  "kind": "body",
+  "unit": "part_12/lesson_45",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0434.g1.png",
+      "svg_file": "0434.g1.svg",
+      "bbox": [
+        520,
+        332,
+        1412,
+        1872
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figures 124–125 — Wave-Shaft and Radial Pool of Motion (Folio 0434)"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+:folio: 0400
+:page: 400
+:unit: part_11/lesson_42
+:language: en
+:kind: body
+:status: ok
+:title: Lesson 42: Building the Cube-Sphere Wave-Field — Folio 0400
+
+.. figure:: /_static/plates/image071.gif
+   :align: center
+
+.. picture:: 0400.g1.png
+   :alt: Figure 103 — Solar and Atomic System Centered on Wave Amplitude
+   :caption: Figure 103 — Solar and Atomic System Centered on Wave Amplitude (Folio 0400)
+
+.. picture:: 0400.g1.svg
+   :alt: Figure 103 — Solar and Atomic System Centered on Wave Amplitude
+   :caption: Figure 103 — Solar and Atomic System Centered on Wave Amplitude (Folio 0400) — Interactive Vector
+
+4. The fulcrum of the moving levers of the cosmic seesaw which gives to the universe its heartbeat, is the stillness of the undivided One Light which God's KNOWING is.
+
+5. The moving levers are the two equally opposed lights of the divided electric universe which God's THINKING is.

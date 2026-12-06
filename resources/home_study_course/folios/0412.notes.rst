@@ -1,0 +1,14 @@
+Folio 0412 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0412
+:page: 412
+:kind: plate
+:unit: part_11/lesson_43
+
+Standalone archival plate scan for Lesson 43: The Four-Dimensional Cube-Sphere of Curved Motion.
+
+- Mapped unit: ``part_11/lesson_43``
+- Calibrated vector graphic: ``0412.g1.svg`` (archival crop ``0412.g1.png``, bbox ``[500, 304, 1552, 1907]``, ``publish_png: false``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

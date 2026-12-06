@@ -1,0 +1,13 @@
+Folio 0135 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0135
+:page: 135
+:kind: body
+:unit: part_04/lesson_14
+
+Transcribed text folio for Lesson 14: How Bodies Are Made and Balanced.
+
+- Mapped unit: ``part_04/lesson_14``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

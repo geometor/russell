@@ -1,0 +1,13 @@
+Folio 0490 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0490
+:page: 490
+:kind: body
+:unit: part_12/lesson_47
+
+Transcribed text folio for Lesson 47: We Now Consider the Making of Matter.
+
+- Mapped unit: ``part_12/lesson_47``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

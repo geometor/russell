@@ -1,0 +1,13 @@
+Folio 0211 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0211
+:page: 211
+:kind: body
+:unit: part_06/lesson_22
+
+Transcribed text folio for Lesson 22: Knowledge Makes You the Master of Matter.
+
+- Mapped unit: ``part_06/lesson_22``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

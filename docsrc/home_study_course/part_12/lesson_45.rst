@@ -104,10 +104,6 @@ The measure of electric potential given out by desire in the seed of a tree is r
 .. figure:: /_static/plates/image079.gif
    :align: center
 
-.. picture:: 0434.g1.png
-   :alt: Figures 124–125 — Wave-Shaft and Radial Pool of Motion
-   :caption: Figures 124–125 — Wave-Shaft and Radial Pool of Motion (Folio 0434)
-
 .. picture:: 0434.g1.svg
    :alt: Figures 124–125 — Wave-Shaft and Radial Pool of Motion
    :caption: Figures 124–125 — Wave-Shaft and Radial Pool of Motion (Folio 0434) — Interactive Vector

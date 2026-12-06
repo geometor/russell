@@ -1,0 +1,25 @@
+{
+  "folio": "0466",
+  "edition": "home_study_course",
+  "page": "466",
+  "kind": "body",
+  "unit": "part_12/lesson_46",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0466.g1.png",
+      "svg_file": "0466.g1.svg",
+      "bbox": [
+        528,
+        340,
+        1488,
+        2069
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figures 162–163 — Pressure Gradients and Equators (Folio 0466)"
+    }
+  ]
+}

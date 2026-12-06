@@ -1,0 +1,13 @@
+Folio 0415 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0415
+:page: 415
+:kind: body
+:unit: part_11/lesson_43
+
+Transcribed text folio for Lesson 43: The Four-Dimensional Cube-Sphere of Curved Motion.
+
+- Mapped unit: ``part_11/lesson_43``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

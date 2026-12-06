@@ -1,11 +1,12 @@
 :layout: book
-:tracks: English: index | Summary: summary
 :order: 8
-:canonical_id: Part VIII
 :breadcrumb_title: Part VIII
-:excerpt: Lessons 29–32: Electric Polarity & Reincarnation.
-:folio: 0265
+:title: Part VIII (Lessons 29–32): Electric Polarity & Reincarnation
+:tracks: English: index | Summary: summary
 :folios: 0265
+:folio: 0265
+:excerpt: Lessons 29–32: Electric Polarity & Reincarnation.
+:canonical_id: Part VIII
 
 .. _hsc-part-08:
 .. _hsc-unit-08:

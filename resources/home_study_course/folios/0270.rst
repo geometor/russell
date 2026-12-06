@@ -1,0 +1,12 @@
+:folio: 0270
+:page: 270
+:unit: part_08/lesson_29
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 29: The Spiritual Significance of Electric Polarity — Folio 0270
+
+.. figure:: /_static/plates/image052.gif
+   :align: center
+
+   Archival Plate (``image052.gif``)

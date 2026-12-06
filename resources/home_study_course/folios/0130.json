@@ -1,0 +1,25 @@
+{
+  "folio": "0130",
+  "edition": "home_study_course",
+  "page": "130",
+  "kind": "body",
+  "unit": "part_04/lesson_14",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0130.g1.png",
+      "svg_file": "",
+      "bbox": [
+        520,
+        328,
+        1472,
+        1088
+      ],
+      "type": "plate",
+      "publish_png": true,
+      "invert_png": false,
+      "caption": "Figure 17 — Divided and Undivided Divine Trinity (Folio 0130)"
+    }
+  ]
+}

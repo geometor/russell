@@ -187,14 +187,6 @@ From THE DIVINE ILIAD
 
    Archival Plate (``image031.gif``)
 
-.. picture:: 0146.g1.png
-   :alt: Figure 25 — Pull of Gravitation and Thrust of Radiation
-   :caption: Figure 25 — Pull of Gravitation and Thrust of Radiation (Folio 0146)
-
-.. picture:: 0146.g1.svg
-   :alt: Figure 25 — Pull of Gravitation and Thrust of Radiation
-   :caption: Figure 25 — Pull of Gravitation and Thrust of Radiation (Folio 0146) — Interactive Vector
-
 .. figure:: /_static/plates/image032.gif
    :align: center
 
@@ -204,6 +196,10 @@ From THE DIVINE ILIAD
    :align: center
 
    Archival Plate (``image033.gif``)
+
+.. picture:: 0146.g1.svg
+   :alt: Figure 25 — Pull of Gravitation and Thrust of Radiation
+   :caption: Figure 25 — Pull of Gravitation and Thrust of Radiation (Folio 0146) — Interactive Vector
 
 .. figure:: /_static/plates/image034.gif
    :align: center

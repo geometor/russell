@@ -31,7 +31,7 @@ def _extract_frontmatter_folios(text: str) -> list[str]:
 
 
 def test_all_519_folio_scans_exist() -> None:
-    scans = sorted(p.name for p in FOLIOS_DIR.glob("*.png"))
+    scans = sorted(p.name for p in FOLIOS_DIR.glob("*.png") if re.fullmatch(r"\d{4}\.png", p.name))
     expected = [f"{i:04d}.png" for i in range(1, 520)]
     assert scans == expected
 
@@ -94,13 +94,29 @@ def test_legacy_anchors_and_concise_titles_preserved() -> None:
 
 
 def test_all_chalkboard_plates_embedded_and_clean() -> None:
-    g1_files = sorted(HSC_DIR.rglob("*.g1.png"))
-    assert len(g1_files) == 32
+    g1_pngs = sorted(HSC_DIR.rglob("*.g1.png"))
+    g1_svgs = sorted(HSC_DIR.rglob("*.g1.svg"))
+    assert len(g1_pngs) == 5
+    assert len(g1_svgs) == 28
     assert (HSC_DIR / "0002.g1.svg").is_file()
 
+    # Superseded routine diagram PNGs must be pruned from docsrc/ while preserved in resources/folios/
+    svg_stems = {p.stem for p in g1_svgs}
+    for g1_png in g1_pngs:
+        assert g1_png.stem not in svg_stems, (
+            f"Superseded diagram PNG left in docsrc/: {g1_png.relative_to(REPO_ROOT)}"
+        )
+
+    folio_crops = sorted(FOLIOS_DIR.glob("*.g1.png"))
+    folio_svgs = sorted(FOLIOS_DIR.glob("*.g1.svg"))
+    assert len(folio_crops) == 33
+    assert len(folio_svgs) == 28
+
     all_hsc_rst = "\n".join(p.read_text(encoding="utf-8") for p in HSC_DIR.rglob("*.rst"))
-    for g1 in g1_files:
-        assert f".. picture:: {g1.name}" in all_hsc_rst, f"Orphaned plate: {g1.relative_to(REPO_ROOT)}"
+    for g1 in (*g1_pngs, *g1_svgs):
+        assert f".. picture:: {g1.name}" in all_hsc_rst, (
+            f"Orphaned plate/vector: {g1.relative_to(REPO_ROOT)}"
+        )
 
     for rst_path in DOCSRC.rglob("*.rst"):
         lines = rst_path.read_text(encoding="utf-8").splitlines()

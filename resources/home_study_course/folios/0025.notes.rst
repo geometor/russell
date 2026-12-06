@@ -1,0 +1,13 @@
+Folio 0025 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0025
+:page: 25
+:kind: body
+:unit: part_01/lesson_03
+
+Transcribed text folio for Lesson 3: Meditation Scientifically Explained (Continued).
+
+- Mapped unit: ``part_01/lesson_03``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

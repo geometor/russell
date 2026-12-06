@@ -1,0 +1,14 @@
+Folio 0174 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0174
+:page: 174
+:kind: body
+:unit: part_05/lesson_18
+
+Transcribed text folio for Lesson 18: First Steps Toward the Mystery of Life and Death.
+
+- Mapped unit: ``part_05/lesson_18``
+- Archival halftone/chalkboard plate: ``0174.g1.png`` (bbox ``[496, 296, 1556, 1177]``, ``publish_png: true``, ``invert_png: false``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

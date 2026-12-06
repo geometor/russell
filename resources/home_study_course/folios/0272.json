@@ -1,0 +1,25 @@
+{
+  "folio": "0272",
+  "edition": "home_study_course",
+  "page": "272",
+  "kind": "plate",
+  "unit": "part_08/lesson_29",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0272.g1.png",
+      "svg_file": "",
+      "bbox": [
+        664,
+        328,
+        1216,
+        1248
+      ],
+      "type": "plate",
+      "publish_png": true,
+      "invert_png": false,
+      "caption": "Figure 62 — The Universal Pulse (Folio 0272)"
+    }
+  ]
+}

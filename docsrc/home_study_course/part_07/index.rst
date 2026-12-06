@@ -1,11 +1,12 @@
 :layout: book
-:tracks: English: index | Summary: summary
 :order: 7
-:canonical_id: Part VII
 :breadcrumb_title: Part VII
-:excerpt: Lessons 25–28: Simplicity, Sound, Silence & Wave-Vibrations.
-:folio: 0233
+:title: Part VII (Lessons 25–28): Simplicity, Sound, Silence & Wave-Vibrations
+:tracks: English: index | Summary: summary
 :folios: 0233
+:folio: 0233
+:excerpt: Lessons 25–28: Simplicity, Sound, Silence & Wave-Vibrations.
+:canonical_id: Part VII
 
 .. _hsc-part-07:
 .. _hsc-unit-07:

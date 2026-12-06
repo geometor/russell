@@ -1,0 +1,16 @@
+:folio: 0272
+:page: 272
+:unit: part_08/lesson_29
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 29: The Spiritual Significance of Electric Polarity — Folio 0272
+
+.. figure:: /_static/plates/image054.gif
+   :align: center
+
+   Archival Plate (``image054.gif``)
+
+.. picture:: 0272.g1.png
+   :alt: Figure 62 — The Universal Pulse
+   :caption: Figure 62 — The Universal Pulse (Folio 0272)

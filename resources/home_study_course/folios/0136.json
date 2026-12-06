@@ -1,0 +1,25 @@
+{
+  "folio": "0136",
+  "edition": "home_study_course",
+  "page": "136",
+  "kind": "body",
+  "unit": "part_04/lesson_14",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0136.g1.png",
+      "svg_file": "0136.g1.svg",
+      "bbox": [
+        500,
+        1628,
+        1544,
+        963
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 22 — Life and Death Exemplified in the Divine Trinity (Folio 0136)"
+    }
+  ]
+}

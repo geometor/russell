@@ -1,0 +1,25 @@
+{
+  "folio": "0403",
+  "edition": "home_study_course",
+  "page": "403",
+  "kind": "plate",
+  "unit": "part_11/lesson_42",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0403.g1.png",
+      "svg_file": "0403.g1.svg",
+      "bbox": [
+        516,
+        324,
+        1532,
+        1488
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 104 — Centripetal and Centrifugal Spiral Cones (Folio 0403)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Folio 0053 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0053
+:page: 53
+:kind: body
+:unit: part_02/lesson_06
+
+Transcribed text folio for Lesson 6: Prayer and Its Relationship to Meditation.
+
+- Mapped unit: ``part_02/lesson_06``
+- Continuity: opening paragraph continues from previous folio.
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

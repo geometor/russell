@@ -174,3 +174,8 @@ When people are asked to work for most causes it generally means to give up some
 If you could keep the most important working thought of life before you always, and put that thought into every dealing you have with everybody, your patient, your client, the man you are selling to or buying from, your servant and your neighbor, you would soon find yourself into a very different kind of world of your own making for yourself and for all mankind.
 
 The most important thought is: The God of love is all there is in the kingdom of heaven--and the manifestation of love is all there is on earth.
+
+.. figure:: /_static/plates/image007.gif
+   :align: center
+
+   Example of Handwriting during my period of Illumination in 1921, referred to on page 100. (``image007.gif``)

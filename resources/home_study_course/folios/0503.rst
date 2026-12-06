@@ -1,0 +1,22 @@
+:folio: 0503
+:page: 503
+:unit: part_12/lesson_47
+:language: en
+:kind: body
+:status: ok
+:title: Lesson 47: We Now Consider the Making of Matter — Folio 0503
+
+.. figure:: /_static/plates/image101.gif
+   :align: center
+
+.. picture:: 0503.g1.png
+   :alt: Figure 180 — Nine-Octave Gyroscopic Wave of the Elements
+   :caption: Figure 180 — Nine-Octave Gyroscopic Wave of the Elements (Folio 0503)
+
+.. picture:: 0503.g1.svg
+   :alt: Figure 180 — Nine-Octave Gyroscopic Wave of the Elements
+   :caption: Figure 180 — Nine-Octave Gyroscopic Wave of the Elements (Folio 0503) — Interactive Vector
+
+In Figure 180 is the wave axis and four pairs of tonal equators. Wherever these equators intersect with the wave axis that point becomes the fulcrum--or nucleus--of an octave tone system. These four pairs of focal points are determined by the six cube mirrors in each of two cube sections.
+
+By referring to the cube diagrams you will note that the wave axis approached three mirrors in the cube "corners" where the wave reaches amplitude. Also th[e] wave axis recedes from three mirrors behind it.
