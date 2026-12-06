@@ -1,0 +1,12 @@
+:folio: 0433
+:page: 433
+:unit: part_12/lesson_45
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 45: Prelude to the Last Four Lessons — Folio 0433
+
+.. figure:: /_static/plates/image078.gif
+   :align: center
+
+   Archival Plate (``image078.gif``)

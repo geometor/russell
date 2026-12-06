@@ -1,0 +1,20 @@
+:folio: 0399
+:page: 399
+:unit: part_11/lesson_42
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 42: Building the Cube-Sphere Wave-Field — Folio 0399
+
+.. figure:: /_static/plates/image070.gif
+   :align: center
+
+   Archival Plate (``image070.gif``)
+
+.. picture:: 0399.g1.png
+   :alt: Figures 101–102 — Gyroscopic Spin and Wave Amplitude
+   :caption: Figures 101–102 — Gyroscopic Spin and Wave Amplitude (Folio 0399)
+
+.. picture:: 0399.g1.svg
+   :alt: Figures 101–102 — Gyroscopic Spin and Wave Amplitude
+   :caption: Figures 101–102 — Gyroscopic Spin and Wave Amplitude (Folio 0399) — Interactive Vector

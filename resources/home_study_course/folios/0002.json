@@ -1,0 +1,25 @@
+{
+  "folio": "0002",
+  "edition": "home_study_course",
+  "page": "2",
+  "kind": "frontmatter",
+  "unit": "frontmatter",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0002.g1.png",
+      "svg_file": "0002.g1.svg",
+      "bbox": [
+        920,
+        1639,
+        709,
+        705
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Cosmic Clock emblem from Title and Copyright leaf (Folio 0002)"
+    }
+  ]
+}

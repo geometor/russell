@@ -92,10 +92,6 @@ For example, consider yourself in a closed room of even temperature. There is no
 .. figure:: /_static/plates/image026.gif
    :align: center
 
-.. picture:: 0131.g1.png
-   :alt: Figure 18 — Undivided Equilibrium in a Closed Room
-   :caption: Figure 18 — Undivided Equilibrium in a Closed Room (Folio 0131)
-
 .. picture:: 0131.g1.svg
    :alt: Figure 18 — Undivided Equilibrium in a Closed Room
    :caption: Figure 18 — Undivided Equilibrium in a Closed Room (Folio 0131) — Interactive Vector
@@ -112,10 +108,6 @@ Now imagine that the pulling apart of the one into two caused a strain, or tensi
 
 .. figure:: /_static/plates/image027.gif
    :align: center
-
-.. picture:: 0132.g1.png
-   :alt: Figure 19 — Divided Thermal Polarity Across an Equator
-   :caption: Figure 19 — Divided Thermal Polarity Across an Equator (Folio 0132)
 
 .. picture:: 0132.g1.svg
    :alt: Figure 19 — Divided Thermal Polarity Across an Equator
@@ -162,14 +154,6 @@ Fig. 21 The vast significance of the equators of all creating things lies in the
 .. figure:: /_static/plates/image029.gif
    :align: center
 
-.. picture:: 0136.g1.png
-   :alt: Figure 22 — Life and Death Exemplified in the Divine Trinity
-   :caption: Figure 22 — Life and Death Exemplified in the Divine Trinity (Folio 0136)
-
-.. picture:: 0136.g1.svg
-   :alt: Figure 22 — Life and Death Exemplified in the Divine Trinity
-   :caption: Figure 22 — Life and Death Exemplified in the Divine Trinity (Folio 0136) — Interactive Vector
-
 The zero which is the center of gravity of all bodies centers the equators of all material bodies.
 
 The Light of your Consciousness is on that portion of the equator of you which centers the two thought extensions of your brain.
@@ -191,6 +175,10 @@ You will have a different viewpoint on life when you thoroughly comprehend how h
    :align: center
 
    Archival Plate (``image030.gif``)
+
+.. picture:: 0136.g1.svg
+   :alt: Figure 22 — Life and Death Exemplified in the Divine Trinity
+   :caption: Figure 22 — Life and Death Exemplified in the Divine Trinity (Folio 0136) — Interactive Vector
 
 Fig. 22 - LIFE AND DEATH exemplified in THE DIVINE TRINITY There is much to be said and explained but for this lesson I will close by illustrating for you that equator of The Divine Trinity which we call LIFE and DEATH. (See Fig. 22.)
 

@@ -1,0 +1,20 @@
+:folio: 0466
+:page: 466
+:unit: part_12/lesson_46
+:language: en
+:kind: body
+:status: ok
+:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0466
+
+.. figure:: /_static/plates/image091.gif
+   :align: center
+
+.. picture:: 0466.g1.png
+   :alt: Figures 162–163 — Increasing and Decreasing Pressure Gradients
+   :caption: Figures 162–163 — Pressure Gradients and Equators (Folio 0466)
+
+.. picture:: 0466.g1.svg
+   :alt: Figures 162–163 — Increasing and Decreasing Pressure Gradients
+   :caption: Figures 162–163 — Pressure Gradients and Equators (Folio 0466) — Interactive Vector
+
+3. Now take note of another essential fact. The equator which divides the poles of Figure 158 is a flat plane of zero curvature while the equator which divides the poles in Figure 159 is curved.

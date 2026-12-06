@@ -1,0 +1,25 @@
+{
+  "folio": "0494",
+  "edition": "home_study_course",
+  "page": "494",
+  "kind": "body",
+  "unit": "part_12/lesson_47",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0494.g1.png",
+      "svg_file": "0494.g1.svg",
+      "bbox": [
+        500,
+        328,
+        1556,
+        1914
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 177 — Russell Periodic Chart of the Elements, No. 2 (Folio 0494)"
+    }
+  ]
+}

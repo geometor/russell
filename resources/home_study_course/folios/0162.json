@@ -1,0 +1,25 @@
+{
+  "folio": "0162",
+  "edition": "home_study_course",
+  "page": "162",
+  "kind": "body",
+  "unit": "part_05/lesson_17",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0162.g1.png",
+      "svg_file": "0162.g1.svg",
+      "bbox": [
+        384,
+        364,
+        1668,
+        2182
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figures 28–37 — Principle of the Divine Trinity (Folio 0162)"
+    }
+  ]
+}

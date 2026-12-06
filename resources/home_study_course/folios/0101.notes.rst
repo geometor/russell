@@ -1,0 +1,15 @@
+Folio 0101 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0101
+:page: 101
+:kind: body
+:unit: part_03/lesson_11
+
+Transcribed text folio for Lesson 11: How to Think — Thinking Scientifically Explained.
+
+- Mapped unit: ``part_03/lesson_11``
+- Continuity: opening paragraph continues from previous folio.
+- Archival halftone/chalkboard plate: ``0101.g1.png`` (bbox ``[484, 516, 1580, 1657]``, ``publish_png: true``, ``invert_png: false``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

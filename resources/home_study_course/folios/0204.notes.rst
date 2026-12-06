@@ -1,0 +1,14 @@
+Folio 0204 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0204
+:page: 204
+:kind: body
+:unit: part_06/lesson_21
+
+Transcribed text folio for Lesson 21: Deeper Thoughts of Life and Death.
+
+- Mapped unit: ``part_06/lesson_21``
+- Archival halftone/chalkboard plate: ``0204.g1.png`` (bbox ``[506, 412, 1539, 2043]``, ``publish_png: true``, ``invert_png: true``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

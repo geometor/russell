@@ -1,0 +1,25 @@
+{
+  "folio": "0132",
+  "edition": "home_study_course",
+  "page": "132",
+  "kind": "body",
+  "unit": "part_04/lesson_14",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0132.g1.png",
+      "svg_file": "0132.g1.svg",
+      "bbox": [
+        728,
+        296,
+        1088,
+        776
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 19 — Divided Thermal Polarity Across an Equator (Folio 0132)"
+    }
+  ]
+}

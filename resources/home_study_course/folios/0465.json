@@ -1,0 +1,25 @@
+{
+  "folio": "0465",
+  "edition": "home_study_course",
+  "page": "465",
+  "kind": "plate",
+  "unit": "part_12/lesson_46",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0465.g1.png",
+      "svg_file": "0465.g1.svg",
+      "bbox": [
+        548,
+        340,
+        1480,
+        1931
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figures 158–161 — Conical Magnets and Curved Equators (Folio 0465)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Folio 0099 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0099
+:page: 99
+:kind: body
+:unit: part_03/lesson_10
+
+Transcribed text folio for Lesson 10: This Sexed Electric Universe.
+
+- Mapped unit: ``part_03/lesson_10``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

@@ -11,20 +11,12 @@
 Home Study Course — Sources & Build
 ===================================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read Home Study Course </home_study_course/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read Home Study Course </home_study_course/index>`
 
 The Journey
 -----------
 
-*Home Study Course* is transcribed directly from Public Domain archival scans indexed in ``resources/home_study_course/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/home_study_course/`` compile into synchronized reading tracks (EN) with bottom-bar folio links and GitHub provenance tables.
-* **Vectors & Archival Plates** — Geometric diagrams are calibrated as interactive ``.euclid-graphic`` SVGs linked to prose via inline bindings, while historical engravings and plates are preserved as dark-mode archival plates.
-
-.. include:: _stats.rst.inc
+*Home Study Course* is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.
 
 Specimen Pages
 --------------

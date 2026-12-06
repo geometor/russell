@@ -1,0 +1,19 @@
+:folio: 0038
+:page: 38
+:unit: part_01/lesson_04
+:language: en
+:kind: body
+:status: ok
+:title: Lesson 4: How to Meditate — Questions & Answers — Folio 0038
+
+.. figure:: /_static/plates/image003.gif
+   :align: center
+
+Figure 2 - Same spring unwound to exemplify decentration
+
+.. figure:: /_static/plates/image004.gif
+   :align: center
+
+   Archival Plate (``image004.gif``)
+
+Figure 3 - represents water concentrated into a drop.

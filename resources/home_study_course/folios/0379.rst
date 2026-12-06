@@ -1,0 +1,12 @@
+:folio: 0379
+:page: 379
+:unit: part_11/lesson_41
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 41: Prelude to the Cube-Sphere Wave-Field — Folio 0379
+
+.. figure:: /_static/plates/image066.gif
+   :align: center
+
+   Archival Plate (``image066.gif``)

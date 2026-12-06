@@ -2,6 +2,14 @@
 changelog
 =========
 
+0.3.0 (2026-12-05)
+------------------
+
+- Standardized the complete 519-scan *Home Study Course* archive (``resources/home_study_course/folios/0001``–``0519``) into the canonical flat Digital Scriptorium folio layer (519 Docutils-clean ``.rst``, 519 ``.notes.rst``, 519 ``.json`` manifests, 33 NCC-calibrated ``[x, y, w, h]`` graphics including 28 ``.euclid-graphic`` SVGs and 5 dark-mode archival plates), complete ``structure_map.json`` (13 collections, 49 units), and full ``publish folio`` side-by-side reviewability.
+- Implemented deterministic Book Codex assembler (``geometor.russell.assemble``) compiling all 108 files of ``docsrc/home_study_course/`` strictly from ``resources/home_study_course/`` (leaving ``docsrc/cosmogony/`` and ``docsrc/sources/`` untouched) with cold-rebuild byte-for-byte parity tests (``tests/test_assemble.py``).
+- Retired legacy ``extracted_text/`` and ``extracted_graphics/`` directories and pruned 27 superseded raster diagram PNGs from ``docsrc/home_study_course/`` while retaining them in ``resources/home_study_course/folios/``.
+- Verified with ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` issues, ``0`` advisories), ``publish folio-links`` (``566/566`` badges), ``pytest`` (15 passed), ``ruff`` (0 issues), and clean Sphinx build (0 warnings).
+
 0.2.4 (2026-12-01)
 ------------------
 

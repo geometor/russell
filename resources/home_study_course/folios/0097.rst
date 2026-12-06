@@ -1,0 +1,17 @@
+:folio: 0097
+:page: 97
+:unit: part_03/lesson_10
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 10: This Sexed Electric Universe — Folio 0097
+
+.. figure:: /_static/plates/image017.gif
+   :align: center
+
+   Archival Plate (``image017.gif``)
+
+.. figure:: /_static/plates/image018.gif
+   :align: center
+
+   Archival Plate (``image018.gif``)

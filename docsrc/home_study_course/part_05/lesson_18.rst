@@ -247,10 +247,6 @@ Positive electricity and negative electricity are diametrically opposed to each 
 .. figure:: /_static/plates/image041.gif
    :align: center
 
-.. picture:: 0175.g1.png
-   :alt: Figures 38–47 — Cycle of Polarity and Vitality
-   :caption: Figures 38–47 — Cycle of Polarity and Vitality (Folio 0175)
-
 .. picture:: 0175.g1.svg
    :alt: Figures 38–47 — Cycle of Polarity and Vitality
    :caption: Figures 38–47 — Cycle of Polarity and Vitality (Folio 0175) — Interactive Vector

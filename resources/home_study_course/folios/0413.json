@@ -1,0 +1,25 @@
+{
+  "folio": "0413",
+  "edition": "home_study_course",
+  "page": "413",
+  "kind": "body",
+  "unit": "part_11/lesson_43",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0413.g1.png",
+      "svg_file": "0413.g1.svg",
+      "bbox": [
+        536,
+        324,
+        1404,
+        1815
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 115 — Sphere Inscribed Within the Cube of Zero Curvature (Folio 0413)"
+    }
+  ]
+}

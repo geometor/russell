@@ -1,0 +1,25 @@
+{
+  "folio": "0103",
+  "edition": "home_study_course",
+  "page": "103",
+  "kind": "body",
+  "unit": "part_03/lesson_11",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0103.g1.png",
+      "svg_file": "0103.g1.svg",
+      "bbox": [
+        484,
+        1352,
+        1580,
+        1484
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "North Inward Toward Gravity and South Outward Toward Space (Folio 0103)"
+    }
+  ]
+}

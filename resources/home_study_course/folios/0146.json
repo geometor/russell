@@ -1,0 +1,25 @@
+{
+  "folio": "0146",
+  "edition": "home_study_course",
+  "page": "146",
+  "kind": "plate",
+  "unit": "part_04/lesson_15",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0146.g1.png",
+      "svg_file": "0146.g1.svg",
+      "bbox": [
+        504,
+        320,
+        1536,
+        1720
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 25 — Pull of Gravitation and Thrust of Radiation (Folio 0146)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+:folio: 0002
+:page: 2
+:unit: frontmatter
+:language: en
+:kind: frontmatter
+:status: ok
+:title: Home Study Course — Title & Copyright — Folio 0002
+
+A Home Study Course
+===================
+
+**UNIVERSAL LAW, NATURAL SCIENCE AND PHILOSOPHY**
+
+LESSONS 1 to 48
+
+by Walter and Lao Russell
+
+Copyrighted 1950-52 by
+
+by Walter Russell
+
+No part of this manuscript can be printed in any form without permission from the author, except by a reviewer who may quote brief passages in a review to be printed in a magazine or newspaper.
+
+ISSUED BY
+
+THE WALTER RUSSELL FOUNDATION
+SWANNANOA, WAYNESBORO, VIRGINIA
+
+.. picture:: 0002.g1.png
+   :alt: Cosmic Clock emblem from Title and Copyright leaf
+   :caption: Cosmic Clock emblem from Title and Copyright leaf (Folio 0002)
+
+.. picture:: 0002.g1.svg
+   :alt: Cosmic Clock emblem from Title and Copyright leaf
+   :caption: **Cosmic Clock Emblem (Folio 0002)** — Interactive vector reconstruction of the Swannanoa imprint emblem.

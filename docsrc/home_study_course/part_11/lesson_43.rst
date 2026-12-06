@@ -163,25 +163,17 @@ You discover that the bringing of your objective self into its center brought wi
 
    Archival Plate (``image073.gif``)
 
-.. picture:: 0412.g1.png
-   :alt: Figure 114 — Cube-Sphere Wave-Field of Nine Equators
-   :caption: Figure 114 — Cube-Sphere Wave-Field of Nine Equators (Folio 0412)
-
-.. picture:: 0412.g1.svg
-   :alt: Figure 114 — Cube-Sphere Wave-Field of Nine Equators
-   :caption: Figure 114 — Cube-Sphere Wave-Field of Nine Equators (Folio 0412) — Interactive Vector
-
 .. figure:: /_static/plates/image074.gif
    :align: center
 
    Archival Plate (``image074.gif``)
 
+.. picture:: 0412.g1.svg
+   :alt: Figure 114 — Cube-Sphere Wave-Field of Nine Equators
+   :caption: Figure 114 — Cube-Sphere Wave-Field of Nine Equators (Folio 0412) — Interactive Vector
+
 .. figure:: /_static/plates/image075.gif
    :align: center
-
-.. picture:: 0413.g1.png
-   :alt: Figure 115 — Sphere Inscribed Within the Cube of Zero Curvature
-   :caption: Figure 115 — Sphere Inscribed Within the Cube of Zero Curvature (Folio 0413)
 
 .. picture:: 0413.g1.svg
    :alt: Figure 115 — Sphere Inscribed Within the Cube of Zero Curvature

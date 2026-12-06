@@ -1,0 +1,25 @@
+{
+  "folio": "0249",
+  "edition": "home_study_course",
+  "page": "249",
+  "kind": "body",
+  "unit": "part_07/lesson_27",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0249.g1.png",
+      "svg_file": "0249.g1.svg",
+      "bbox": [
+        568,
+        320,
+        728,
+        971
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Spiral Nebula — Nature's Gyroscopic Principle (Folio 0249)"
+    }
+  ]
+}

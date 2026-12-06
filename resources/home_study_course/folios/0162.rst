@@ -1,0 +1,27 @@
+:folio: 0162
+:page: 162
+:unit: part_05/lesson_17
+:language: en
+:kind: body
+:status: ok
+:title: Lesson 17: The Fulcrum and the Lever — Folio 0162
+:continues_prev: true
+
+conditioned mate. Troughs and crests are sequentially interchanging through their equators. Each alternately becomes the other but in reverse.
+
+.. figure:: /_static/plates/image036.gif
+   :align: center
+
+   Archival Plate (``image036.gif``)
+
+.. picture:: 0162.g1.png
+   :alt: Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity
+   :caption: Figures 28–37 — Principle of the Divine Trinity (Folio 0162)
+
+.. picture:: 0162.g1.svg
+   :alt: Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity
+   :caption: Figures 28–37 — Principle of the Divine Trinity (Folio 0162) — Interactive Vector
+
+Fig. 30 is the pump handle showing its wave-crest and trough reversed. Positive and negative conditions interchange at their equator and each become the other by reversing their direction of motion, just as life and death, and every other pair of opposites [do.]
+
+Fig. 31 exemplifies the same principle in the wave.

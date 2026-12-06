@@ -1,0 +1,25 @@
+{
+  "folio": "0101",
+  "edition": "home_study_course",
+  "page": "101",
+  "kind": "body",
+  "unit": "part_03/lesson_11",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0101.g1.png",
+      "svg_file": "",
+      "bbox": [
+        484,
+        516,
+        1580,
+        1657
+      ],
+      "type": "plate",
+      "publish_png": true,
+      "invert_png": false,
+      "caption": "Equator — The Undivided Thinking and Knowing (Folio 0101)"
+    }
+  ]
+}

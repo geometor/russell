@@ -1,0 +1,13 @@
+:folio: 0001
+:page: 1
+:unit: frontmatter
+:language: en
+:kind: frontmatter
+:status: ok
+:title: Home Study Course — Half-Title — Folio 0001
+
+Home Study Course
+=================
+
+**UNIVERSAL LAW, NATURAL SCIENCE AND PHILOSOPHY**
+by Walter and Lao Russell

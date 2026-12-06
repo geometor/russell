@@ -313,25 +313,17 @@ Now read the following five supernal paragraphs with equal concentration.
 
 3. CREATION is an eternally continuous cosmic game of seesaw played between two electric body builders, destroyers and rebuilders which forever oscillate between hot centers of high potential compressed spherical solids, and cold centers of equally high potential expanded spherical holes, for the purpose of manifesting the IDEA of God's KNOWING by simulating that idea in the moving form images which manifest His THINKING IDEA is never created. It is but SIMULATED.
 
-.. picture:: 0399.g1.png
-   :alt: Figures 101–102 — Gyroscopic Spin and Wave Amplitude
-   :caption: Figures 101–102 — Gyroscopic Spin and Wave Amplitude (Folio 0399)
-
-.. picture:: 0399.g1.svg
-   :alt: Figures 101–102 — Gyroscopic Spin and Wave Amplitude
-   :caption: Figures 101–102 — Gyroscopic Spin and Wave Amplitude (Folio 0399) — Interactive Vector
-
 .. figure:: /_static/plates/image070.gif
    :align: center
 
    Archival Plate (``image070.gif``)
 
+.. picture:: 0399.g1.svg
+   :alt: Figures 101–102 — Gyroscopic Spin and Wave Amplitude
+   :caption: Figures 101–102 — Gyroscopic Spin and Wave Amplitude (Folio 0399) — Interactive Vector
+
 .. figure:: /_static/plates/image071.gif
    :align: center
-
-.. picture:: 0400.g1.png
-   :alt: Figure 103 — Solar and Atomic System Centered on Wave Amplitude
-   :caption: Figure 103 — Solar and Atomic System Centered on Wave Amplitude (Folio 0400)
 
 .. picture:: 0400.g1.svg
    :alt: Figure 103 — Solar and Atomic System Centered on Wave Amplitude
@@ -384,15 +376,11 @@ Conversely, the more that mankind understands the tremendous power one gains by 
 
 Therefore, we again say to you that the measure of your power to find happiness, peace, prosperity and glory in masterly achievement lies in the measure of your KNOWLEDGE of God's ways and your DESIRE to make God's ways your ways.
 
-.. picture:: 0403.g1.png
-   :alt: Figure 104 — Centripetal and Centrifugal Spiral Cones
-   :caption: Figure 104 — Centripetal and Centrifugal Spiral Cones (Folio 0403)
-
-.. picture:: 0403.g1.svg
-   :alt: Figure 104 — Centripetal and Centrifugal Spiral Cones
-   :caption: Figure 104 — Centripetal and Centrifugal Spiral Cones (Folio 0403) — Interactive Vector
-
 .. figure:: /_static/plates/image072.gif
    :align: center
 
    Archival Plate (``image072.gif``)
+
+.. picture:: 0403.g1.svg
+   :alt: Figure 104 — Centripetal and Centrifugal Spiral Cones
+   :caption: Figure 104 — Centripetal and Centrifugal Spiral Cones (Folio 0403) — Interactive Vector

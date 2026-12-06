@@ -10,7 +10,7 @@
 The Wave-Field Cosmogony of Walter Russell — Sources & Build
 ============================================================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read The Wave-Field Cosmogony of Walter Russell </cosmogony/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read The Wave-Field Cosmogony of Walter Russell </cosmogony/index>`
 
 The Journey
 -----------
@@ -22,8 +22,6 @@ Semantic Assembly & Graphics
 
 * **Book Codex Compilation** — Structured into standalone thematic chapters via ``photon-platform/publish`` with original commentary and cross-linked apparatus.
 * **Vector Visuals** — Custom theme-aware SVGs illustrate the cube-sphere wave-fields, optical octaves, and geometric invariants.
-
-.. include:: _stats.rst.inc
 
 Specimen Pages
 --------------

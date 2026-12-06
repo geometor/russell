@@ -1,0 +1,28 @@
+:folio: 0101
+:page: 101
+:unit: part_03/lesson_11
+:language: en
+:kind: body
+:status: ok
+:title: Lesson 11: How to Think — Thinking Scientifically Explained — Folio 0101
+:continues_prev: true
+
+God powers through scientific knowledge of CAUSE where affirmations, emotional worship, and faith and belief have failed to get you farther than a peep hole into the Light.
+
+.. figure:: /_static/plates/image021.gif
+   :align: center
+
+   Archival Plate (``image021.gif``)
+
+.. figure:: /_static/plates/image022.gif
+   :align: center
+
+   Archival Plate (``image022.gif``)
+
+.. picture:: 0101.g1.png
+   :alt: Equator — The Undivided Thinking and Knowing
+   :caption: Equator — The Undivided Thinking and Knowing (Folio 0101)
+
+Affirmations are but one step ahead of magic for they but record wishful thinking instead of action based upon knowing. Likewise the abstractions of metaphysics may even state immortal truths without one's knowing the meaning of those truths.
+
+And so I say to you who may think of yourself as not "scientific minded", that is because of a wrong concept of science. When you find that science is simple, and you

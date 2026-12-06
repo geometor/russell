@@ -1,0 +1,14 @@
+Folio 0020 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0020
+:page: 20
+:kind: body
+:unit: part_01/lesson_02
+
+Transcribed text folio for Lesson 2: Meditation Technique & Creative Consciousness.
+
+- Mapped unit: ``part_01/lesson_02``
+- Continuity: opening paragraph continues from previous folio.
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

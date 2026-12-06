@@ -1,0 +1,13 @@
+Folio 0224 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0224
+:page: 224
+:kind: body
+:unit: part_06/lesson_24
+
+Transcribed text folio for Lesson 24: Questions from Students (Part VI).
+
+- Mapped unit: ``part_06/lesson_24``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

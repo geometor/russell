@@ -1,0 +1,20 @@
+:folio: 0465
+:page: 465
+:unit: part_12/lesson_46
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0465
+
+.. figure:: /_static/plates/image090.gif
+   :align: center
+
+   Archival Plate (``image090.gif``)
+
+.. picture:: 0465.g1.png
+   :alt: Figures 158–161 — Conical Magnets and Curved Equators
+   :caption: Figures 158–161 — Conical Magnets and Curved Equators (Folio 0465)
+
+.. picture:: 0465.g1.svg
+   :alt: Figures 158–161 — Conical Magnets and Curved Equators
+   :caption: Figures 158–161 — Conical Magnets and Curved Equators (Folio 0465) — Interactive Vector

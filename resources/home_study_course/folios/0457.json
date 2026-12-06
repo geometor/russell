@@ -1,0 +1,25 @@
+{
+  "folio": "0457",
+  "edition": "home_study_course",
+  "page": "457",
+  "kind": "plate",
+  "unit": "part_12/lesson_46",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0457.g1.png",
+      "svg_file": "0457.g1.svg",
+      "bbox": [
+        528,
+        344,
+        1504,
+        2096
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 149 — Gyroscopic System of Atom and Solar System (Folio 0457)"
+    }
+  ]
+}

@@ -1,11 +1,12 @@
 :layout: book
-:tracks: English: index | Summary: summary
 :order: 4
-:canonical_id: Part IV
 :breadcrumb_title: Part IV
-:excerpt: Lessons 13–16: Mind, Motion & Man Must Know Man.
-:folio: 0121
+:title: Part IV (Lessons 13–16): Mind, Motion & Man Must Know Man
+:tracks: English: index | Summary: summary
 :folios: 0121
+:folio: 0121
+:excerpt: Lessons 13–16: Mind, Motion & Man Must Know Man.
+:canonical_id: Part IV
 
 .. _hsc-part-04:
 .. _hsc-unit-04:

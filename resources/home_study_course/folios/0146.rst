@@ -1,0 +1,20 @@
+:folio: 0146
+:page: 146
+:unit: part_04/lesson_15
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 15: Man Must Know Man — Folio 0146
+
+.. figure:: /_static/plates/image033.gif
+   :align: center
+
+   Archival Plate (``image033.gif``)
+
+.. picture:: 0146.g1.png
+   :alt: Figure 25 — Pull of Gravitation and Thrust of Radiation
+   :caption: Figure 25 — Pull of Gravitation and Thrust of Radiation (Folio 0146)
+
+.. picture:: 0146.g1.svg
+   :alt: Figure 25 — Pull of Gravitation and Thrust of Radiation
+   :caption: Figure 25 — Pull of Gravitation and Thrust of Radiation (Folio 0146) — Interactive Vector

@@ -1,0 +1,20 @@
+:folio: 0412
+:page: 412
+:unit: part_11/lesson_43
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 43: The Four-Dimensional Cube-Sphere of Curved Motion — Folio 0412
+
+.. figure:: /_static/plates/image074.gif
+   :align: center
+
+   Archival Plate (``image074.gif``)
+
+.. picture:: 0412.g1.png
+   :alt: Figure 114 — Cube-Sphere Wave-Field of Nine Equators
+   :caption: Figure 114 — Cube-Sphere Wave-Field of Nine Equators (Folio 0412)
+
+.. picture:: 0412.g1.svg
+   :alt: Figure 114 — Cube-Sphere Wave-Field of Nine Equators
+   :caption: Figure 114 — Cube-Sphere Wave-Field of Nine Equators (Folio 0412) — Interactive Vector

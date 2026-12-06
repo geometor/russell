@@ -1,0 +1,14 @@
+Folio 0400 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0400
+:page: 400
+:kind: body
+:unit: part_11/lesson_42
+
+Transcribed text folio for Lesson 42: Building the Cube-Sphere Wave-Field.
+
+- Mapped unit: ``part_11/lesson_42``
+- Calibrated vector graphic: ``0400.g1.svg`` (archival crop ``0400.g1.png``, bbox ``[528, 344, 1504, 2096]``, ``publish_png: false``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

@@ -23,7 +23,7 @@ from geometor.russell.models3d import (
     build_periodic_helix_9_octave,
 )
 
-__version__ = "0.2.4"
+__version__ = "0.3.0"
 
 __all__ = [
     "GYRO_STAGES",

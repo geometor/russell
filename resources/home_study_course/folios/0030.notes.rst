@@ -1,0 +1,14 @@
+Folio 0030 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0030
+:page: 30
+:kind: body
+:unit: part_01/lesson_04
+
+Transcribed text folio for Lesson 4: How to Meditate — Questions & Answers.
+
+- Mapped unit: ``part_01/lesson_04``
+- Continuity: opening paragraph continues from previous folio.
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

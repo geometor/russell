@@ -1,0 +1,13 @@
+Folio 0440 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0440
+:page: 440
+:kind: body
+:unit: part_12/lesson_45
+
+Transcribed text folio for Lesson 45: Prelude to the Last Four Lessons.
+
+- Mapped unit: ``part_12/lesson_45``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

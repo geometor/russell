@@ -1,0 +1,14 @@
+Folio 0272 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0272
+:page: 272
+:kind: plate
+:unit: part_08/lesson_29
+
+Standalone archival plate scan for Lesson 29: The Spiritual Significance of Electric Polarity.
+
+- Mapped unit: ``part_08/lesson_29``
+- Archival halftone/chalkboard plate: ``0272.g1.png`` (bbox ``[664, 328, 1216, 1248]``, ``publish_png: true``, ``invert_png: false``).
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

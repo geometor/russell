@@ -1,0 +1,25 @@
+{
+  "folio": "0503",
+  "edition": "home_study_course",
+  "page": "503",
+  "kind": "body",
+  "unit": "part_12/lesson_47",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0503.g1.png",
+      "svg_file": "0503.g1.svg",
+      "bbox": [
+        592,
+        340,
+        1340,
+        1891
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 180 — Nine-Octave Gyroscopic Wave of the Elements (Folio 0503)"
+    }
+  ]
+}

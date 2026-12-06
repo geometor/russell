@@ -1,0 +1,12 @@
+:folio: 0287
+:page: 287
+:unit: part_08/lesson_31
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 31: The Supreme Mystery of the Ages (Reincarnation) — Folio 0287
+
+.. figure:: /_static/plates/image056.gif
+   :align: center
+
+   Archival Plate (``image056.gif``)

@@ -1,11 +1,12 @@
 :layout: book
-:tracks: English: index | Summary: summary
 :order: 12
-:canonical_id: Part XII
 :breadcrumb_title: Part XII
-:excerpt: Lessons 45–48: As on Earth So in Heaven & The Making of Matter.
-:folio: 0428
+:title: Part XII (Lessons 45–48): As on Earth So in Heaven & The Making of Matter
+:tracks: English: index | Summary: summary
 :folios: 0428
+:folio: 0428
+:excerpt: Lessons 45–48: As on Earth So in Heaven & The Making of Matter.
+:canonical_id: Part XII
 
 .. _hsc-part-12:
 .. _hsc-unit-12:

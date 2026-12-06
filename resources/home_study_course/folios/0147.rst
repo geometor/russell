@@ -1,0 +1,12 @@
+:folio: 0147
+:page: 147
+:unit: part_04/lesson_15
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 15: Man Must Know Man — Folio 0147
+
+.. figure:: /_static/plates/image034.gif
+   :align: center
+
+   Archival Plate (``image034.gif``)

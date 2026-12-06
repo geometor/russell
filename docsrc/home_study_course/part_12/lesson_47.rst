@@ -349,10 +349,6 @@ There was no way out of it but to call these full tone elements isotopes, notwit
 .. figure:: /_static/plates/image097.gif
    :align: center
 
-.. picture:: 0494.g1.png
-   :alt: Figure 177 — Russell Periodic Chart of the Elements, No. 2
-   :caption: Figure 177 — Russell Periodic Chart of the Elements, No. 2 (Folio 0494)
-
 .. picture:: 0494.g1.svg
    :alt: Figure 177 — Russell Periodic Chart of the Elements, No. 2
    :caption: Figure 177 — Russell Periodic Chart of the Elements, No. 2 (Folio 0494) — Interactive Vector
@@ -426,14 +422,6 @@ All other computations are based upon cross sections of this three dimensional c
 .. figure:: /_static/plates/image099.gif
    :align: center
 
-.. picture:: 0499.g1.png
-   :alt: Figure 179 — Octave Arch of Integration and Disintegration
-   :caption: Figure 179 — Octave Arch of Integration and Disintegration (Folio 0499)
-
-.. picture:: 0499.g1.svg
-   :alt: Figure 179 — Octave Arch of Integration and Disintegration
-   :caption: Figure 179 — Octave Arch of Integration and Disintegration (Folio 0499) — Interactive Vector
-
 There are no straight lines in Nature, however, for all direction in Nature is curved, and all curvature is spiral. All motion in one direction, is, therefore a part of an orbit in which the motion covers equal areas in equal time around its controlling zero of gravity. Every one dimensional relation is therefore, subject to the three dimensional forces of this radial universe which accelerate or decelerate in distances travelled between radii.
 
 Figure 178 will illustrate this principle of the relation of wave pressures which govern all mathematics.
@@ -450,6 +438,10 @@ You should now readily understand that much space must be "squeezed" out of such
 
 .. figure:: /_static/plates/image100.gif
    :align: center
+
+.. picture:: 0499.g1.svg
+   :alt: Figure 179 — Octave Arch of Integration and Disintegration
+   :caption: Figure 179 — Octave Arch of Integration and Disintegration (Folio 0499) — Interactive Vector
 
 Carrying this principle of expansion still further these metals vaporize and rise into the heavens instead of falling to earth, simply because they let more space inside by expanding each particle to many times its volume.
 
@@ -506,10 +498,6 @@ In conformity with principles laid down in previous lessons we herewith present 
 
 .. figure:: /_static/plates/image101.gif
    :align: center
-
-.. picture:: 0503.g1.png
-   :alt: Figure 180 — Nine-Octave Gyroscopic Wave of the Elements
-   :caption: Figure 180 — Nine-Octave Gyroscopic Wave of the Elements (Folio 0503)
 
 .. picture:: 0503.g1.svg
    :alt: Figure 180 — Nine-Octave Gyroscopic Wave of the Elements

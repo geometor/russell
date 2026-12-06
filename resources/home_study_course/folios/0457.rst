@@ -1,0 +1,20 @@
+:folio: 0457
+:page: 457
+:unit: part_12/lesson_46
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0457
+
+.. figure:: /_static/plates/image087.gif
+   :align: center
+
+   Archival Plate (``image087.gif``)
+
+.. picture:: 0457.g1.png
+   :alt: Figure 149 — Gyroscopic System of Atom and Solar System
+   :caption: Figure 149 — Gyroscopic System of Atom and Solar System (Folio 0457)
+
+.. picture:: 0457.g1.svg
+   :alt: Figure 149 — Gyroscopic System of Atom and Solar System
+   :caption: Figure 149 — Gyroscopic System of Atom and Solar System (Folio 0457) — Interactive Vector

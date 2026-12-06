@@ -1,0 +1,13 @@
+Folio 0296 Editorial Notes
+==========================
+
+:edition: home_study_course
+:folio: 0296
+:page: 296
+:kind: body
+:unit: part_09/lesson_33
+
+Transcribed text folio for Lesson 33: Knowledge Alone Can Save the Human Race.
+
+- Mapped unit: ``part_09/lesson_33``
+- Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

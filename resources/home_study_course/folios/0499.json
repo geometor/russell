@@ -1,0 +1,25 @@
+{
+  "folio": "0499",
+  "edition": "home_study_course",
+  "page": "499",
+  "kind": "body",
+  "unit": "part_12/lesson_47",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0499.g1.png",
+      "svg_file": "0499.g1.svg",
+      "bbox": [
+        496,
+        1576,
+        1556,
+        1297
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figure 179 — Octave Arch of Integration and Disintegration (Folio 0499)"
+    }
+  ]
+}

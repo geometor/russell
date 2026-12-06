@@ -99,10 +99,6 @@ The direction of motion which manifests DEATH is the outward radial direction wh
 
 LIFE is in the stillness of the magnetic LIGHT of the universal equilibrium.
 
-.. picture:: 0204.g1.png
-   :alt: Figures 48–51 — Polarization Multiplies Life and Growth
-   :caption: Figures 48–51 — Polarization Multiplies Life and Growth (Folio 0204)
-
 LIFE is manifested in matter by dividing the universal equilibrium into pairs of opposite conditions which we call LIFE and DEATH.
 
 LIFE and GROWTH and GENERATION are manifested in matter by GRAVITATION.
@@ -111,6 +107,10 @@ LIFE and GROWTH and GENERATION are manifested in matter by GRAVITATION.
    :align: center
 
    Archival Plate (``image048.gif``)
+
+.. picture:: 0204.g1.png
+   :alt: Figures 48–51 — Polarization Multiplies Life and Growth
+   :caption: Figures 48–51 — Polarization Multiplies Life and Growth (Folio 0204)
 
 DEATH and DECAY and DEGENERATION are manifested in matter by RADIATION.
 

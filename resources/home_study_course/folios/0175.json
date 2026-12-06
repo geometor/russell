@@ -1,0 +1,25 @@
+{
+  "folio": "0175",
+  "edition": "home_study_course",
+  "page": "175",
+  "kind": "body",
+  "unit": "part_05/lesson_18",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0175.g1.png",
+      "svg_file": "0175.g1.svg",
+      "bbox": [
+        520,
+        316,
+        1548,
+        1960
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Figures 38–47 — Cycle of Polarity and Vitality (Folio 0175)"
+    }
+  ]
+}

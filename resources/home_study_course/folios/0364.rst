@@ -1,0 +1,12 @@
+:folio: 0364
+:page: 364
+:unit: part_10/lesson_39
+:language: en
+:kind: plate
+:status: ok
+:title: Lesson 39: Multiplication into Transcendent Beings — Folio 0364
+
+.. figure:: /_static/plates/image063.gif
+   :align: center
+
+   Archival Plate (``image063.gif``)
