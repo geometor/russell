@@ -267,10 +267,6 @@ You can plainly see the beginning stages of its unwinding in a great equatorial 
 
    Archival Plate (``image087.gif``)
 
-.. picture:: 0457.g1.png
-   :alt: Figure 149 — Gyroscopic System of Atom and Solar System
-   :caption: Figure 149 — Gyroscopic System of Atom and Solar System (Folio 0457)
-
 .. picture:: 0457.g1.svg
    :alt: Figure 149 — Gyroscopic System of Atom and Solar System
    :caption: Figure 149 — Gyroscopic System of Atom and Solar System (Folio 0457) — Interactive Vector
@@ -413,25 +409,17 @@ We will proceed to unfold these mysteries and veiled secrets which the "unseen u
 
 2. If, however, you expanded one end of the magnet to a cone base, and contracted the other end to a point, which would be the apex of the cone, as in Figure 159, you would find that the contracted end would pick up a solid nail but the other end would not. If you divided the nail into powdered filings, however, the expanded end would pick up an equal weight to that of the contracted end.
 
-.. picture:: 0465.g1.png
-   :alt: Figures 158–161 — Conical Magnets and Curved Equators
-   :caption: Figures 158–161 — Conical Magnets and Curved Equators (Folio 0465)
-
-.. picture:: 0465.g1.svg
-   :alt: Figures 158–161 — Conical Magnets and Curved Equators
-   :caption: Figures 158–161 — Conical Magnets and Curved Equators (Folio 0465) — Interactive Vector
-
 .. figure:: /_static/plates/image090.gif
    :align: center
 
    Archival Plate (``image090.gif``)
 
+.. picture:: 0465.g1.svg
+   :alt: Figures 158–161 — Conical Magnets and Curved Equators
+   :caption: Figures 158–161 — Conical Magnets and Curved Equators (Folio 0465) — Interactive Vector
+
 .. figure:: /_static/plates/image091.gif
    :align: center
-
-.. picture:: 0466.g1.png
-   :alt: Figures 162–163 — Increasing and Decreasing Pressure Gradients
-   :caption: Figures 162–163 — Pressure Gradients and Equators (Folio 0466)
 
 .. picture:: 0466.g1.svg
    :alt: Figures 162–163 — Increasing and Decreasing Pressure Gradients
@@ -504,14 +492,6 @@ The more you can comprehend the power which lies in the stillness of control ove
 
 Now refer to Figure 161 and you will see that the dynamic universe of polarized motion--which means divided motion--and also means polarized balance--is 90 degrees from the equator of rest which is marked zero.
 
-.. picture:: 0470.g1.png
-   :alt: Figures 170–172 — Spherical Light-Lens and Coronal Rings
-   :caption: Figures 170–172 — Spherical Light-Lens and Coronal Rings (Folio 0470)
-
-.. picture:: 0470.g1.svg
-   :alt: Figures 170–172 — Spherical Light-Lens and Coronal Rings
-   :caption: Figures 170–172 — Spherical Light-Lens and Coronal Rings (Folio 0470) — Interactive Vector
-
 Realize, therefore, that wherever there is an equator of rest in which the pressures are equal you have there a manifestation of the spiritual, undivided universe of stillness. Likewise, wherever there is action and change of pressures, due to polarization of stillness into waves, a dynamic equator ascends and descends at 90 degrees from that equator to connect the two opposing poles of that divided wave condition.
 
 It is upon this dynamic equator that waves arise in four efforts at gradually increasing angles and speeds, until their amplitudes are reached at 90 degrees from their equators of rest. The amplitudes of every electric wave whose axis is parallel to sea level point directly toward the earth's center of gravity.
@@ -521,14 +501,18 @@ It is upon this dynamic equator that waves arise in four efforts at gradually in
 
    Archival Plate (``image092.gif``)
 
+.. figure:: /_static/plates/Fig_172_hires.png
+   :align: center
+   :width: 85%
+
+.. picture:: 0470.g1.svg
+   :alt: Figures 170–172 — Spherical Light-Lens and Coronal Rings
+   :caption: Figures 170–172 — Spherical Light-Lens and Coronal Rings (Folio 0470) — Interactive Vector
+
 .. figure:: /_static/plates/image093.gif
    :align: center
 
    Archival Plate (``image093.gif``)
-
-.. figure:: /_static/plates/Fig_172_hires.png
-   :align: center
-   :width: 85%
 
 That means that all such wave amplitudes are radial. It also means that the pistons which pump the heartbeat of the universal body are also radial. It also means that the universe of physical expression is radial.
 
@@ -546,16 +530,12 @@ These curved lines in the sun, or earth, or between the poles of a bar magnet ha
 
 What, then, are these so-called curved magnetic lines of force? A familiar demonstration is given to students by placing some iron filings on a piece of paper over a magnet, then agitating the paper until the iron filings curve OUTWARD from its centering radius as you see them connecting north and south poles in Figures 168 and 161.
 
-.. picture:: 0473.g1.png
-   :alt: Figure 174 — Nature's Two Curvature Systems
-   :caption: Figure 174 — Nature's Two Curvature Systems (Folio 0473)
+.. figure:: /_static/plates/image094.gif
+   :align: center
 
 .. picture:: 0473.g1.svg
    :alt: Figure 174 — Nature's Two Curvature Systems
    :caption: Figure 174 — Nature's Two Curvature Systems (Folio 0473) — Interactive Vector
-
-.. figure:: /_static/plates/image094.gif
-   :align: center
 
 These curved lines are the electric effects of polarization. They are radii of the spheres they help to manufacture, and radii of light spheres in Nature are not straight lines. They are curved.
 

@@ -1,11 +1,12 @@
 :layout: book
-:tracks: English: index | Summary: summary
 :order: 1
-:canonical_id: Part I
 :breadcrumb_title: Part I
-:excerpt: Lessons 1–4: Meditation Scientifically Explained.
-:folio: 0007
+:title: Part I (Lessons 1–4): Meditation Scientifically Explained
+:tracks: English: index | Summary: summary
 :folios: 0007
+:folio: 0007
+:excerpt: Lessons 1–4: Meditation Scientifically Explained.
+:canonical_id: Part I
 
 .. _hsc-part-01:
 .. _hsc-unit-01:

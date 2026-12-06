@@ -168,10 +168,6 @@ Figure 62 exemplifies the dual electric wave-field which encloses every body-pai
 .. figure:: /_static/plates/image055.gif
    :align: center
 
-.. picture:: 0273.g1.png
-   :alt: Figure 63 — Inbreathing and Outbreathing Equator
-   :caption: Figure 63 — Inbreathing and Outbreathing Equator (Folio 0273)
-
 .. picture:: 0273.g1.svg
    :alt: Figure 63 — Inbreathing and Outbreathing Equator
    :caption: Figure 63 — Inbreathing and Outbreathing Equator (Folio 0273) — Interactive Vector

@@ -1,0 +1,109 @@
+geometor.russell.assemble
+=========================
+
+.. py:module:: geometor.russell.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Walter & Lao Russell's *Home Study Course*.
+
+   Compiles 100% of the *Home Study Course* Book Codex under ``docsrc/home_study_course/``
+   directly from ``resources/home_study_course/`` on every ``publish assemble`` invocation:
+
+   - Book Root and all 12 Part ``.. collection::`` containers compiled declaratively from
+     ``structure_map.json["collections"]`` via ``sync_collection_containers``
+   - All 13 curated analytical summaries (Book Root + Parts I–XII) compiled deterministically
+     from ``resources/home_study_course/summaries/``
+   - Prelude and all 48 Lessons compiled directly from the 519-folio flat witness layer under
+     ``resources/home_study_course/folios/``, healing cross-folio paragraph continuations cleanly,
+     syncing all 28 calibrated ``.euclid-graphic`` SVGs and 5 archival halftone/chalkboard plates
+     (inverting monochrome white-ground plates cleanly for dark mode), and pruning superseded
+     routine diagram ``.g*.png`` copies from ``docsrc/home_study_course/`` while preserving them
+     inside ``resources/home_study_course/folios/`` for side-by-side ``publish folio`` review.
+
+   Usage::
+
+       python -m geometor.russell.assemble --check
+       python -m geometor.russell.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.russell.assemble.EDITION_SLUG
+   geometor.russell.assemble.BOOK_DOCSRC
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.russell.assemble.default_repo_root
+   geometor.russell.assemble.compile_unit_body
+   geometor.russell.assemble.assemble_edition
+   geometor.russell.assemble.assemble_book
+   geometor.russell.assemble.assemble_all
+   geometor.russell.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'home_study_course'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'home_study_course'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/walter-russell`` repository.
+
+
+.. py:function:: compile_unit_body(unit: dict[str, Any], folios_dir: pathlib.Path) -> tuple[str, list[photon_platform.publish.folio_assemble.FolioGraphic]]
+
+   Compile de-paginated English RST body for one unit from ``folios/<NNNN>.rst``.
+
+   Strips routine diagram ``.. picture:: *.g*.png`` directives superseded by calibrated
+   ``.g*.svg`` vectors while retaining archival halftone/chalkboard plates and healing
+   cross-folio paragraph continuations marked with ``:continues_prev: true``.
+
+   :param unit: Unit metadata dictionary from ``structure_map.json["units"]``.
+   :param folios_dir: Path to ``resources/home_study_course/folios/``.
+
+   :returns: Tuple ``(compiled_rst_body, unit_graphics)`` where ``unit_graphics`` lists all
+             ``FolioGraphic`` records declared across the unit's folios.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Deterministically audit and compile ``docsrc/home_study_course/`` from archival folios.
+
+   :param repo_root: Repository root directory (defaults to auto-detected ``geometor/walter-russell``).
+   :param write: Write updated files to ``docsrc/home_study_course/`` when True.
+   :param check: Dry-run verification mode (forces ``write=False`` and fails if any diffs exist).
+
+   :returns: JSON-serializable assembly report dictionary compatible with ``publish assemble``.
+
+
+.. py:function:: assemble_book(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble the *Home Study Course* Book Codex (alias for ``assemble_edition``).
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble all source-backed editions in ``geometor/walter-russell``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.russell.assemble``.
+
+

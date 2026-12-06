@@ -256,10 +256,6 @@ Figure 4 - represents water deccentrated into vapor.
 .. figure:: /_static/plates/image006.gif
    :align: center
 
-.. picture:: 0040.g1.png
-   :alt: Figure 5 — Concentration and Decentration
-   :caption: Figure 5 — Concentration and Decentration (Folio 0040)
-
 .. picture:: 0040.g1.svg
    :alt: Figure 5 — Concentration and Decentration
    :caption: Figure 5 — Concentration and Decentration (Folio 0040) — Interactive Vector

@@ -1,20 +1,21 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 1
-:type: book
 :nav_title: Home Study Course
 :breadcrumb_title: Home Study Course
-:layout: book
+:title: Home Study Course
 :book_title: Home Study Course
 :book_subtitle: Universal Law, Natural Science and Philosophy (Lessons 1–48)
 :author: Walter and Lao Russell
 :publisher: Walter Russell Foundation • Swannanoa, Waynesboro, Virginia
 :year: 1950
 :year_label: 1950–1952
-:folios: 0001, 0002
 :tracks: English: index | Summary: summary
-:excerpt: Walter and Lao Russell's comprehensive 12-Unit, 48-Lesson course on universal law, natural science, rhythmic balanced interchange, and wave-field mechanics.
+:folios: 0001, 0002
 :kicker: Primary Edition · 1950–1952 · 12 Units · 48 Lessons · 519 Folios
 :description: The complete twelve-unit correspondence course from the Walter Russell Foundation at Swannanoa, faithfully transcribed across 519 page-linked archival folios.
+:excerpt: Walter and Lao Russell's comprehensive 12-Unit, 48-Lesson course on universal law, natural science, rhythmic balanced interchange, and wave-field mechanics.
 :card_image: _static/svg/01_mind_fulcrum_lever.svg
 :media_style: vector
 

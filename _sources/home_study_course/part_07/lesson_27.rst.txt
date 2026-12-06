@@ -117,10 +117,6 @@ Our Milky Way is one of these giant nebulae. Our solar system is as a speck of d
 .. figure:: /_static/plates/image051.gif
    :align: center
 
-.. picture:: 0249.g1.png
-   :alt: Spiral Nebula — Nature's Gyroscopic Principle
-   :caption: Spiral Nebula — Nature's Gyroscopic Principle (Folio 0249)
-
 .. picture:: 0249.g1.svg
    :alt: Spiral Nebula — Nature's Gyroscopic Principle
    :caption: Spiral Nebula — Nature's Gyroscopic Principle (Folio 0249) — Interactive Vector

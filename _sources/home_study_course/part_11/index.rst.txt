@@ -1,11 +1,12 @@
 :layout: book
-:tracks: English: index | Summary: summary
 :order: 11
-:canonical_id: Part XI
 :breadcrumb_title: Part XI
-:excerpt: Lessons 41–44: Building the Cube-Sphere Wave-Field of Curved Motion.
-:folio: 0374
+:title: Part XI (Lessons 41–44): Building the Cube-Sphere Wave-Field of Curved Motion
+:tracks: English: index | Summary: summary
 :folios: 0374
+:folio: 0374
+:excerpt: Lessons 41–44: Building the Cube-Sphere Wave-Field of Curved Motion.
+:canonical_id: Part XI
 
 .. _hsc-part-11:
 .. _hsc-unit-11:

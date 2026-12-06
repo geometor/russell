@@ -316,7 +316,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/russell/changelog.html",
       "kicker": "GEOMETOR • russell",
-      "description": "Collections, Folio Badges & Summaries: Migrated all 559 inline .. folio:: directives to frontmatter :folios: for bottom-bar folio badges, replaced contrived manual tables of contents on home_study_course/index.rst and cosmogony/index.rst…",
+      "description": "Standardized the complete 519-scan Home Study Course archive (resources/home_study_course/folios/0001–0519) into the canonical flat Digital Scriptorium folio layer (519 Docutils-clean .rst, 519 .notes.rst, 519 .json manifests, 33…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
       "image_alt": "changelog"
@@ -561,7 +561,7 @@
       "description": "Lessons 1–4: Meditation Scientifically Explained.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_01/0040.g1_300w_644e8df9.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_01/0040.g1.svg",
       "image_alt": "Figure 5 — Concentration and Decentration",
       "facets": {
         "languages": [
@@ -643,7 +643,7 @@
       "description": "Meditation is the key that will open the door to your inner Self wherein lies all the true power for material manifestation for as sound springs from the silences so does positive action come from inner KNOWING.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_01/0040.g1_300w_644e8df9.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_01/0040.g1.svg",
       "image_alt": "Figure 5 — Concentration and Decentration",
       "facets": {
         "languages": [
@@ -681,8 +681,8 @@
       "description": "Lessons 5–8: Prayer & The Story of My Illumining.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_02/0064.g1_300w_2aceaa2c.webp",
-      "image_alt": "Figure 6 — The Heartbeat of the Universe",
+      "image": "https://geometor.github.io/russell/_images/image007.gif",
+      "image_alt": "Part II (Lessons 5–8): Prayer & The Story of My Illumining",
       "facets": {
         "languages": [
           "English"
@@ -723,6 +723,7 @@
       "description": "“Let us unite in prayer.” How familiar these words are on every religious occasion, and upon hearing them the congregation automatically bows its head, bends its knee and words come from the pulpit in earnest tones which may be…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/russell/_images/image007.gif",
       "image_alt": "Lesson 6: Prayer and Its Relationship to Meditation",
       "facets": {
         "languages": [
@@ -743,7 +744,7 @@
       "description": "And now the time has come when I shall try to tell you of the greatest thing that can happen to any man in all the world as it happened to me–the Illumination into the God-Light of Cosmic Consciousness–the ultimate goal of all unfolding…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_02/0064.g1_300w_2aceaa2c.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_02/0064.g1.svg",
       "image_alt": "Figure 6 — The Heartbeat of the Universe",
       "facets": {
         "languages": [
@@ -986,7 +987,7 @@
       "description": "There are many things which are not yet known about your Mind, your thinking and your body, which you should know. You have to live in a creative world as co-creator of it, and the more you know of how you create bodies with your thinking…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_04/0146.g1_300w_f5996deb.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_04/0146.g1.svg",
       "image_alt": "Figure 25 — Pull of Gravitation and Thrust of Radiation",
       "facets": {
         "languages": [
@@ -1044,7 +1045,7 @@
       "description": "Lessons 17–20: The Fulcrum, The Lever & The Mystery of Life and Death.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_05/0162.g1_300w_11cb53ea.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_05/0162.g1.svg",
       "image_alt": "Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity",
       "facets": {
         "languages": [
@@ -1066,7 +1067,7 @@
       "description": "Before continuing our long journey from matter of earth to its Source “behind the scenes” in the invisible universe, I cannot restrain myself from telling you the great satisfaction it is giving us to hear how gloriously you are even now…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_05/0162.g1_300w_11cb53ea.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_05/0162.g1.svg",
       "image_alt": "Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity",
       "facets": {
         "languages": [
@@ -1165,7 +1166,7 @@
       "description": "Lessons 21–24: Deeper Thoughts of Life, Death & Spiritual-Physical Unity.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_06/0204.g1_300w_fa3e35ab.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_06/0204.g1_300w_70f0e38d.webp",
       "image_alt": "Figures 48–51 — Polarization Multiplies Life and Growth",
       "facets": {
         "languages": [
@@ -1187,7 +1188,7 @@
       "description": "“Take thou man’s death away from him in this new day of man. Give him eternal Life in Me by knowing Me in him.”",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_06/0204.g1_300w_fa3e35ab.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_06/0204.g1_300w_70f0e38d.webp",
       "image_alt": "Figures 48–51 — Polarization Multiplies Life and Growth",
       "facets": {
         "languages": [
@@ -1348,7 +1349,7 @@
       "description": "We have now reached the stage where the new idea given in Lesson 11 can be enlarged upon to vastly aid you in removing all limitations from your life by making you KNOW how you can build it to any heights of power you desire without being…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_07/0249.g1_300w_078e3ff4.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_07/0249.g1.svg",
       "image_alt": "Spiral Nebula — Nature's Gyroscopic Principle",
       "facets": {
         "languages": [
@@ -1645,7 +1646,7 @@
       "description": "Lessons 37–40: Reincarnation Continued & Multiplication into Transcendent Beings.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_10/0361.g1_300w_8f1f77c9.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_10/0361.g1.svg",
       "image_alt": "Figures 79–83 — Wave-Field Division Between Two Suns",
       "facets": {
         "languages": [
@@ -1707,7 +1708,7 @@
       "description": "The human race is slowly unfolding from a primitive, physical existence to a divine spiritual one. The stages of our unfolding begin with a limited range of body sensing, and end with an unlimited range of Mind-knowing.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_10/0361.g1_300w_8f1f77c9.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_10/0361.g1.svg",
       "image_alt": "Figures 79–83 — Wave-Field Division Between Two Suns",
       "facets": {
         "languages": [
@@ -1808,7 +1809,7 @@
       "description": "In the progress of these lessons the time has now come to clear up much confusion regarding what is so commonly called the “curvature of space”, and sometimes referred to as “this curved universe”.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_11/0399.g1_300w_c2791384.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_11/0399.g1.svg",
       "image_alt": "Figures 101–102 — Gyroscopic Spin and Wave Amplitude",
       "facets": {
         "languages": [
@@ -1829,7 +1830,7 @@
       "description": "The basic underlying principle of God’s CREATING universe of two-way motion is the equilibrium of absolute stillness. It is the stillness of the magnetic Light of God’s knowing. The entirety of God’s Still Light of knowing is a fulcrum…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_11/0412.g1_300w_3cdae67f.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_11/0412.g1.svg",
       "image_alt": "Figure 114 — Cube-Sphere Wave-Field of Nine Equators",
       "facets": {
         "languages": [
@@ -1888,7 +1889,7 @@
       "description": "Lessons 45–48: As on Earth So in Heaven & The Making of Matter.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_12/0434.g1_300w_a15ceb66.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_12/0434.g1.svg",
       "image_alt": "Figures 124–125 — Wave-Shaft and Radial Pool of Motion",
       "facets": {
         "languages": [
@@ -1910,7 +1911,7 @@
       "description": "Not one word of science, philosophy or law has been written in these lessons simply because they were science, philosophy or law, but because they are God’s ways which you must know in order to make God’s ways YOUR ways.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_12/0434.g1_300w_a15ceb66.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_12/0434.g1.svg",
       "image_alt": "Figures 124–125 — Wave-Shaft and Radial Pool of Motion",
       "facets": {
         "languages": [
@@ -1931,7 +1932,7 @@
       "description": "When you walk through the forest it never occurs to you that all the trees are dying for you see forest growth at all stages at all times. You see new trees sprouting from invisibility to visibility. You see young saplings growing strong…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_12/0457.g1_300w_dd3d31d1.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_12/0457.g1.svg",
       "image_alt": "Figure 149 — Gyroscopic System of Atom and Solar System",
       "facets": {
         "languages": [
@@ -1952,7 +1953,7 @@
       "description": "The time has now come when we must very briefly sum up all which has heretofore been written into a climaxing picture which the many brush strokes of the past lessons have made possible.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/russell/home_study_course/part_12/0494.g1_300w_1e9dcc5c.webp",
+      "image": "https://geometor.github.io/russell/home_study_course/part_12/0494.g1.svg",
       "image_alt": "Figure 177 — Russell Periodic Chart of the Elements, No. 2",
       "facets": {
         "languages": [
@@ -2048,6 +2049,18 @@
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
       "image": "https://geometor.github.io/russell/_static/medallion.svg",
       "image_alt": "Walter & Lao Russell Medallion"
+    },
+    "modules/api/geometor/russell/assemble/index": {
+      "id": "modules/api/geometor/russell/assemble/index",
+      "docname": "modules/api/geometor/russell/assemble/index",
+      "type": "article",
+      "title": "geometor.russell.assemble",
+      "url": "https://geometor.github.io/russell/modules/api/geometor/russell/assemble/",
+      "kicker": "GEOMETOR • russell",
+      "description": "Deterministic source-first Book Codex assembler for Walter & Lao Russell’s Home Study Course.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
+      "image_alt": "geometor.russell.assemble"
     },
     "modules/api/geometor/russell/cli/index": {
       "id": "modules/api/geometor/russell/cli/index",
@@ -2342,7 +2355,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/russell/sources/",
       "kicker": "GEOMETOR • russell",
-      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description": "Primary archival witnesses and critical editions underlying the works in this archive.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
       "image_alt": "Sources",

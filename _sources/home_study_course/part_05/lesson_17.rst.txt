@@ -96,14 +96,6 @@ THE POWER OF STILLNESS
 
 **IDEA No. 3.** Ask yourself where you could logically place the source of expressed energy in the fulcrum and the lever. Could it possibly be in the moving lever if the lever could not move without a fulcrum? Your answer could only be that the energy is supplied in the fulcrum and extended to the lever to manifest the power of the fulcrum.
 
-.. picture:: 0162.g1.png
-   :alt: Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity
-   :caption: Figures 28–37 — Principle of the Divine Trinity (Folio 0162)
-
-.. picture:: 0162.g1.svg
-   :alt: Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity
-   :caption: Figures 28–37 — Principle of the Divine Trinity (Folio 0162) — Interactive Vector
-
 **IDEA No. 4.** In Fig. 29 I have diagramed a wave. No matter whether it is a wave of water, a sound wave, a radio wave or the wave of an electric current. You will note that it is just like the fulcrum and lever which constitute a pump handle. Its fulcrum is fixed, immovable, still and unchanging. Its lever extends to both sides of its equator (wave axis) just as the lever of the pump handle extends.
 
 **IDEA No. 5.** Vision in your memory the troughs and crests of the familiar waves of the ocean. The crest of each wave interchanges with the trough, which is its oppositely sex conditioned mate. Troughs and crests are sequentially interchanging through their equators. Each alternately becomes the other but in reverse.
@@ -112,6 +104,10 @@ THE POWER OF STILLNESS
    :align: center
 
    Archival Plate (``image036.gif``)
+
+.. picture:: 0162.g1.svg
+   :alt: Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity
+   :caption: Figures 28–37 — Principle of the Divine Trinity (Folio 0162) — Interactive Vector
 
 Fig. 30 is the pump handle showing its wave-crest and trough reversed. Positive and negative conditions interchange at their equator and each become the other by reversing their direction of motion, just as life and death, and every other pair of opposites [do.]
 
