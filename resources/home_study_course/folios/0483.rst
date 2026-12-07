@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0483
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0483
 
 Every point in the universe is the same point. Likewise each one is the center of the universe and every happening anywhere is universal.
 

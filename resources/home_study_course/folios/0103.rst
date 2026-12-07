@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 11: How to Think — Thinking Scientifically Explained — Folio 0103
+:title: Lesson 11 — How to Think: Thinking Scientifically Explained — Folio 0103
 :continues_prev: true
 
 away South reaches from North the colder it becomes, the lower its potential, the less dense the mass until density disappears in gases and vapors of cold, dark space.

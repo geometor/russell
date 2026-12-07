@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 9: First Principles — Folio 0085
+:title: Lesson 9 — First Principles — Folio 0085
 
 Likewise you can KNOW a friend and can SEE his body, but you cannot SEE him or KNOW his body.
 

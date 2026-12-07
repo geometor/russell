@@ -3,12 +3,16 @@
 Compiles 100% of the *Home Study Course* Book Codex under ``docsrc/home_study_course/``
 directly from ``resources/home_study_course/`` on every ``publish assemble`` invocation:
 
-- Book Root and all 12 Part ``.. collection::`` containers compiled declaratively from
+- Book Root and all 12 Unit ``.. collection::`` containers compiled declaratively from
   ``structure_map.json["collections"]`` via ``sync_collection_containers``
-- All 13 curated analytical summaries (Book Root + Parts I–XII) compiled deterministically
+- All 13 curated analytical summaries (Book Root + Units 1–12) compiled deterministically
   from ``resources/home_study_course/summaries/``
+- All 13 scholarly notes & archival provenance files (Book Root + Units 1–12) compiled
+  deterministically from ``resources/home_study_course/notes/`` with compact zero-table
+  GitHub provenance colophons rendered via ``render_provenance_colophon``
 - Prelude and all 48 Lessons compiled directly from the 519-folio flat witness layer under
   ``resources/home_study_course/folios/``, healing cross-folio paragraph continuations cleanly,
+  appending compact ``render_provenance_colophon`` archival attribution across every unit,
   syncing all 28 calibrated ``.euclid-graphic`` SVGs and 5 archival halftone/chalkboard plates
   (inverting monochrome white-ground plates cleanly for dark mode), and pruning superseded
   routine diagram ``.g*.png`` copies from ``docsrc/home_study_course/`` while preserving them
@@ -33,9 +37,11 @@ from typing import Any
 try:
     from photon_platform.publish.folio_assemble import (
         FolioGraphic,
+        FolioRecord,
         audit_edition_structure,
         invert_archival_plate,
         load_folio_graphics,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout
@@ -44,14 +50,18 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         sys.path.insert(0, str(_publish_src))
     from photon_platform.publish.folio_assemble import (
         FolioGraphic,
+        FolioRecord,
         audit_edition_structure,
         invert_archival_plate,
         load_folio_graphics,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 
 EDITION_SLUG = "home_study_course"
 BOOK_DOCSRC = "home_study_course"
+GH_ORG = "geometor"
+GH_REPO = "russell"
 
 _FOLIO_META_LINE_RE = re.compile(
     r"^:(?:folio|page|section|language|book|title|unit|kind|status|continues_prev):(?:\s|$)"
@@ -352,6 +362,42 @@ def _sync_directory_graphics(
     return changed
 
 
+def _render_unit_colophon(
+    fids: list[str],
+    folio_map_entries: dict[str, Any],
+    *,
+    folios_dir: Path,
+    repo_root: Path,
+    unit_rel_docsrc: str,
+) -> str:
+    """Render compact zero-table Archival Provenance colophon via ``render_provenance_colophon``."""
+    records = [
+        FolioRecord(
+            folio_id=fid,
+            rst_path=folios_dir / f"{fid}.rst",
+            png_path=folios_dir / f"{fid}.png",
+            notes_path=folios_dir / f"{fid}.notes.rst",
+            json_path=folios_dir / f"{fid}.json",
+            page=str((folio_map_entries.get(fid) or {}).get("page") or ""),
+        )
+        for fid in fids
+    ]
+    resolved_folios = folios_dir.resolve()
+    resolved_root = repo_root.resolve()
+    try:
+        resolved_folios.relative_to(resolved_root)
+        colophon_root = resolved_root
+    except ValueError:
+        colophon_root = resolved_folios.parents[2]
+    return render_provenance_colophon(
+        records,
+        repo_root=colophon_root,
+        gh_org=GH_ORG,
+        gh_repo=GH_REPO,
+        unit_rel_docsrc=unit_rel_docsrc,
+    ).strip()
+
+
 def assemble_edition(
     repo_root: Path | str | None = None,
     *,
@@ -373,6 +419,7 @@ def assemble_edition(
     ed_dir = root / "resources" / EDITION_SLUG
     folios_dir = ed_dir / "folios"
     summaries_dir = ed_dir / "summaries"
+    notes_dir = ed_dir / "notes"
     book_docsrc = root / "docsrc" / BOOK_DOCSRC
 
     smap = json.loads((ed_dir / "structure_map.json").read_text(encoding="utf-8"))
@@ -381,11 +428,20 @@ def assemble_edition(
     containers: list[dict[str, Any]] = list(smap.get("collections") or [])
     parts_meta: list[dict[str, Any]] = list(smap.get("parts") or [])
     smap_units: list[dict[str, Any]] = list(smap.get("units") or [])
+    folio_entries: dict[str, Any] = dict(smap.get("folios") or {})
+
+    unit_folios_by_part: dict[str, list[str]] = {}
+    for umeta in smap_units:
+        p_slug = str(umeta.get("part") or "")
+        if p_slug:
+            unit_folios_by_part.setdefault(p_slug, []).extend(
+                str(f) for f in (umeta.get("folios") or [])
+            )
 
     diffs: list[str] = []
     written_files: list[str] = []
 
-    # 1. Sync Book Root and all 12 Part .. collection:: containers
+    # 1. Sync Book Root and all 12 Unit .. collection:: containers
     coll_results = sync_collection_containers(book_docsrc, containers, write=do_write)
     for cr in coll_results:
         if cr.get("changed"):
@@ -407,7 +463,7 @@ def assemble_edition(
         if do_write:
             written_files.append(chg)
 
-    # 3. Sync Book Root and Part I–XII curated summaries
+    # 3. Sync Book Root and Units 1–12 curated summaries & scholarly notes (with provenance colophon)
     root_sum_src = summaries_dir / "index.rst"
     if root_sum_src.is_file():
         content = root_sum_src.read_text(encoding="utf-8")
@@ -415,6 +471,23 @@ def assemble_edition(
             diffs.append("summary.rst")
             if do_write:
                 written_files.append("summary.rst")
+
+    root_notes_src = notes_dir / "index.rst"
+    if root_notes_src.is_file():
+        all_fids = sorted(folio_entries.keys())
+        root_colophon = _render_unit_colophon(
+            all_fids,
+            folio_entries,
+            folios_dir=folios_dir,
+            repo_root=root,
+            unit_rel_docsrc=BOOK_DOCSRC,
+        )
+        notes_body = root_notes_src.read_text(encoding="utf-8").rstrip()
+        notes_content = f"{notes_body}\n\n{root_colophon}\n" if root_colophon else f"{notes_body}\n"
+        if _write_if_changed(book_docsrc / "notes.rst", notes_content, write=do_write):
+            diffs.append("notes.rst")
+            if do_write:
+                written_files.append("notes.rst")
 
     for pmeta in parts_meta:
         part_slug = str(pmeta["slug"])
@@ -426,6 +499,28 @@ def assemble_edition(
                 diffs.append(rel_ps)
                 if do_write:
                     written_files.append(rel_ps)
+
+        part_notes_src = notes_dir / f"{part_slug}.rst"
+        if part_notes_src.is_file():
+            part_fids = unit_folios_by_part.get(part_slug) or []
+            part_colophon = _render_unit_colophon(
+                part_fids,
+                folio_entries,
+                folios_dir=folios_dir,
+                repo_root=root,
+                unit_rel_docsrc=f"{BOOK_DOCSRC}/{part_slug}",
+            )
+            pnotes_body = part_notes_src.read_text(encoding="utf-8").rstrip()
+            pnotes_content = (
+                f"{pnotes_body}\n\n{part_colophon}\n" if part_colophon else f"{pnotes_body}\n"
+            )
+            rel_pn = f"{part_slug}/notes.rst"
+            if _write_if_changed(
+                book_docsrc / part_slug / "notes.rst", pnotes_content, write=do_write
+            ):
+                diffs.append(rel_pn)
+                if do_write:
+                    written_files.append(rel_pn)
 
     # 4. Compile Prelude + all 48 Lessons directly from resources/home_study_course/folios/
     graphics_by_part: dict[str, list[FolioGraphic]] = {}
@@ -448,9 +543,18 @@ def assemble_edition(
         if part_slug:
             graphics_by_part.setdefault(part_slug, []).extend(unit_gfx)
 
+        unit_colophon = _render_unit_colophon(
+            folios,
+            folio_entries,
+            folios_dir=folios_dir,
+            repo_root=root,
+            unit_rel_docsrc=f"{BOOK_DOCSRC}/{part_slug}" if part_slug else BOOK_DOCSRC,
+        )
+
         fm_rows: list[tuple[str, str]] = [
             ("layout", "book"),
             ("order", str(order_val)),
+            ("title", title),
             ("canonical_id", canon_id),
             ("breadcrumb_title", breadcrumb),
             ("folio", folio_first),
@@ -468,6 +572,8 @@ def assemble_edition(
         if revamped:
             parts.append(_render_revamped_plates_admonition(revamped))
         parts.append(body_rst)
+        if unit_colophon:
+            parts.append(unit_colophon)
 
         rendered = "\n\n".join(p for p in parts if p).rstrip() + "\n"
         rel_out = f"{part_slug}/{filename}" if part_slug else filename

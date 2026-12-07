@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 42: Building the Cube-Sphere Wave-Field — Folio 0386
+:title: Lesson 42 — One More Step Toward Building the Cube-Sphere Wave-Field — Folio 0386
 
 In the progress of these lessons the time has now come to clear up much confusion regarding what is so commonly called the "curvature of space", and sometimes referred to as "this curved universe".
 

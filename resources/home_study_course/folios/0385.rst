@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 41: Prelude to the Cube-Sphere Wave-Field — Folio 0385
+:title: Lesson 41 — Prelude — Folio 0385
 :continues_prev: true
 
 salt when any acid and alkali pair unite. Likewise, there is, not a trace of either fluorine or lithium in lithium fluoride.

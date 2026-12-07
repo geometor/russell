@@ -114,7 +114,7 @@ def test_cold_rebuild_byte_for_byte_parity(tmp_path: Path) -> None:
         p.relative_to(rebuilt_root).as_posix() for p in rebuilt_root.rglob("*") if p.is_file()
     )
     assert rebuilt_files == expected_files
-    assert len(rebuilt_files) == 108  # 75 RST + 28 SVG + 5 archival PNG
+    assert len(rebuilt_files) == 121  # 88 RST (incl. 13 summaries + 13 notes) + 28 SVG + 5 archival PNG
 
     for rel in expected_files:
         assert (rebuilt_root / rel).read_bytes() == (DOCSRC_BOOK / rel).read_bytes(), (

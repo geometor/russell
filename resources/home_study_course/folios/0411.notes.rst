@@ -7,7 +7,7 @@ Folio 0411 Editorial Notes
 :kind: plate
 :unit: part_11/lesson_43
 
-Standalone archival plate scan for Lesson 43: The Four-Dimensional Cube-Sphere of Curved Motion.
+Standalone archival plate scan for Lesson 43 — We Continue the Cube-Sphere of the Four Dimensional Universe of Time and Curved Motion.
 
 - Mapped unit: ``part_11/lesson_43``
 - Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

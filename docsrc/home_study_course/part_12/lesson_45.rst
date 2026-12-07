@@ -1,14 +1,16 @@
 :layout: book
 :order: 45
+:title: Lesson 45 — Prelude to Last Four Lessons
 :canonical_id: Lesson 45
 :breadcrumb_title: Lesson 45
 :folio: 0428
 :folios: 0428, 0429, 0430, 0431, 0432, 0433, 0434, 0435, 0436, 0437, 0438, 0439, 0440, 0441, 0442
+:excerpt: Synthesizes science, philosophy, and universal law as practical instruments for awakening God-awareness through turning inside-out and outside-in polarization cycles.
 
 .. _hsc-lesson-45:
 
-Lesson 45: Prelude to the Last Four Lessons
-===========================================
+Lesson 45 — Prelude to Last Four Lessons
+========================================
 
 .. admonition:: GEOMETOR Revamped Cosmogony Plates
    :class: note
@@ -247,3 +249,7 @@ We trust that you will review this effect over and over again until you are thor
 We shall now consider the expanding spiral wheels in greater detail so that the polarization-depolarization process which gives to all matter its life-death cycles will be more clearly understood, especially by science which has not yet observed that there is a compensating force which gives rebirth to dying radiant energy.
 
 Once again we repeat--THERE IS NO DEATH IN ALL THE UNIVERSE--that which disappears MUST reappear. Reappearance is unavoidable. Repetition is the law of Nature. Repetition and reincarnation are ONE.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0428``–``0442`` (pp. 428–442) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_12>`_.

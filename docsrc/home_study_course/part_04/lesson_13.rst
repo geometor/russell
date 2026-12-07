@@ -1,14 +1,16 @@
 :layout: book
 :order: 13
+:title: Lesson 13 — Prelude
 :canonical_id: Lesson 13
 :breadcrumb_title: Lesson 13
 :folio: 0121
 :folios: 0121, 0122, 0123, 0124, 0125, 0126
+:excerpt: Prelude to Mind, motion, and balance: depicts human existence as climbing a mountain of life where cosmic knowledge gives the compass to know what to do with every trial.
 
 .. _hsc-lesson-13:
 
-Lesson 13: Prelude to Mind, Motion & Balance
-============================================
+Lesson 13 — Prelude
+===================
 
 Life itself is a transcendent adventure. At its best it is tremendously difficult. It is a huge mountain of unknown height whose top is hidden in an impenetrable veil which every man must climb. From that upward journey of life there is no escape for anyone, and no man knows what he must face on that lifelong climb up its tortuous paths Of blazed and unmarked paths which man must tread in light or dark--and in the dark oft lose his way and pitch headlong into stark tragedy which may be any man's the very next moment after happiness and glory will seem to have been forever attained.
 
@@ -161,3 +163,7 @@ I quote God's Message to man in this respect, as written in The Divine Iliad:
 "When man thinketh man alone, denying Me in him, then is man's image man's, not Mine and man's, for the pattern of My balanced rhythmic images within man may not be seen in him; nor may the glory of my light be seen in him or known by him.
 
 "When man thinketh Me, through knowing Me, then is he patterned by My image and I am he. "When man thinketh Me in him, then is man's balance absolute. "When man so thinketh, then hath he all power that I, thy Father-mother of all Creation hath."
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0121``–``0126`` (pp. 121–126) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_04>`_.

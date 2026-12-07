@@ -1,14 +1,16 @@
 :layout: book
 :order: 22
+:title: Lesson 22
 :canonical_id: Lesson 22
 :breadcrumb_title: Lesson 22
 :folio: 0208
 :folios: 0208, 0209, 0210, 0211, 0212, 0213, 0214, 0215
+:excerpt: Knowledge makes you the master—not the servant—of matter: contrasts sensory bondage to physical environment with freedom attained through knowing Mind and Love.
 
 .. _hsc-lesson-22:
 
-Lesson 22: Knowledge Makes You the Master of Matter
-===================================================
+Lesson 22
+=========
 
 "The fact that our physical bodies are but moving extensions of our spiritual Selves has but begun to enter human Consciousness."
 
@@ -223,3 +225,7 @@ The first Cosmic Age of man is about to dawn into the Light of its new day. Mill
 That is why God sent His Message into the world for man's new day. And that is why God timed the delivery of The Message to the period of man's great self-chastening.
 
 And that is why you who are ready for The Message are the seed to sow it in the hearts of legions of men before the end of the coming years of 1953, so that they in turn will bring into being The Cosmic Age of Love before the last days of the epochal year of 1961 shall have ended.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0208``–``0215`` (pp. 208–215) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_06>`_.

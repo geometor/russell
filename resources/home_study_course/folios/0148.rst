@@ -4,7 +4,7 @@
 :language: en
 :kind: plate
 :status: ok
-:title: Lesson 15: Man Must Know Man — Folio 0148
+:title: Lesson 15 — Man Must Know Man — Folio 0148
 
 .. figure:: /_static/plates/image035.gif
    :align: center

@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0503
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0503
 
 .. figure:: /_static/plates/image101.gif
    :align: center

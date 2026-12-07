@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 14: How Bodies Are Made and Balanced — Folio 0136
+:title: Lesson 14 — Folio 0136
 
 The zero which is the center of gravity of all bodies centers the equators of all material bodies.
 

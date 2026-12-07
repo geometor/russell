@@ -7,7 +7,7 @@ Folio 0014 Editorial Notes
 :kind: body
 :unit: part_01/lesson_01
 
-Transcribed text folio for Lesson 1: Meditation Scientifically Explained.
+Transcribed text folio for Lesson 1 — Meditation Scientifically Explained.
 
 - Mapped unit: ``part_01/lesson_01``
 - Continuity: opening paragraph continues from previous folio.

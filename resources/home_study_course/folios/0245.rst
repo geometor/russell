@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 27: Preface to Vibration, Nebulae & Faith — Folio 0245
+:title: Lesson 27 — Preface — Folio 0245
 :continues_prev: true
 
 way--no variation of the process whatsoever, whether it be a solar system built by God, or a top which a boy builds for spinning, or an industry built by man.

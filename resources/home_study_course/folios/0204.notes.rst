@@ -7,7 +7,7 @@ Folio 0204 Editorial Notes
 :kind: body
 :unit: part_06/lesson_21
 
-Transcribed text folio for Lesson 21: Deeper Thoughts of Life and Death.
+Transcribed text folio for Lesson 21 — Deeper Thoughts of Life and Death.
 
 - Mapped unit: ``part_06/lesson_21``
 - Archival halftone/chalkboard plate: ``0204.g1.png`` (bbox ``[506, 412, 1539, 2043]``, ``publish_png: true``, ``invert_png: true``).

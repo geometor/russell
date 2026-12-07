@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 12: Answers to Students' Questions (Part III) — Folio 0113
+:title: Lesson 12 — Answers to Students' Questions — Folio 0113
 :continues_prev: true
 
 for two hours--and I can do that continually for ten to fourteen hours without ever feeling fatigue.

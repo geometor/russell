@@ -7,7 +7,7 @@ Folio 0215 Editorial Notes
 :kind: body
 :unit: part_06/lesson_22
 
-Transcribed text folio for Lesson 22: Knowledge Makes You the Master of Matter.
+Transcribed text folio for Lesson 22.
 
 - Mapped unit: ``part_06/lesson_22``
 - Continuity: opening paragraph continues from previous folio.

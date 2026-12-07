@@ -7,7 +7,7 @@ Folio 0378 Editorial Notes
 :kind: plate
 :unit: part_11/lesson_41
 
-Standalone archival plate scan for Lesson 41: Prelude to the Cube-Sphere Wave-Field.
+Standalone archival plate scan for Lesson 41 — Prelude.
 
 - Mapped unit: ``part_11/lesson_41``
 - Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

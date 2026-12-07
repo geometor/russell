@@ -1,18 +1,18 @@
 :layout: book
 :order: 1
-:breadcrumb_title: Part I
-:title: Part I (Lessons 1–4): Meditation Scientifically Explained
-:tracks: English: index | Summary: summary
+:breadcrumb_title: Unit 1 — Lessons 1, 2, 3, 4
+:title: Unit 1 — Lessons 1, 2, 3, 4
+:tracks: English: index | Summary: summary | Notes: notes
 :folios: 0007
 :folio: 0007
-:excerpt: Lessons 1–4: Meditation Scientifically Explained.
-:canonical_id: Part I
+:excerpt: Meditation scientifically explained, creative consciousness and artistic technique, Light of Mind, and foundational questions on how to meditate.
+:canonical_id: Unit 1
 
 .. _hsc-part-01:
 .. _hsc-unit-01:
 
-Part I (Lessons 1–4): Meditation Scientifically Explained
-=========================================================
+Unit 1 — Lessons 1, 2, 3, 4
+===========================
 
 .. collection::
    :sort: order
@@ -26,3 +26,4 @@ Part I (Lessons 1–4): Meditation Scientifically Explained
    lesson_03
    lesson_04
    summary
+   notes

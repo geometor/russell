@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0467
+:title: Lesson 46 — As on Earth So Is It in Heaven — Folio 0467
 
 4. Now note that the curved equator of the conical magnet is very close to the positive pole and only a small volume is between that curved equator and the apex. The other end, however, is very large in volume. That means that if power is equally divided between two equal volumes of matter, as in Figure 158, the equator will be of zero curvature, while if that power is divided between two unequal volumes the equator which divides their polarity will be curved, as it is in Figure 159.
 

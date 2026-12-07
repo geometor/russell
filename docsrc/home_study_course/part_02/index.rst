@@ -1,18 +1,18 @@
 :layout: book
 :order: 2
-:breadcrumb_title: Part II
-:title: Part II (Lessons 5–8): Prayer & The Story of My Illumining
-:tracks: English: index | Summary: summary
+:breadcrumb_title: Unit 2 — Lessons 5, 6, 7, 8
+:title: Unit 2 — Lessons 5, 6, 7, 8
+:tracks: English: index | Summary: summary | Notes: notes
 :folios: 0045
 :folio: 0045
-:excerpt: Lessons 5–8: Prayer & The Story of My Illumining.
-:canonical_id: Part II
+:excerpt: Prayer scientifically explained, the power of desire and balanced regiving, Walter Russell's 1921 illumination narrative, and questions on cosmic consciousness.
+:canonical_id: Unit 2
 
 .. _hsc-part-02:
 .. _hsc-unit-02:
 
-Part II (Lessons 5–8): Prayer & The Story of My Illumining
-==========================================================
+Unit 2 — Lessons 5, 6, 7, 8
+===========================
 
 .. collection::
    :sort: order
@@ -26,3 +26,4 @@ Part II (Lessons 5–8): Prayer & The Story of My Illumining
    lesson_07
    lesson_08
    summary
+   notes

@@ -1,14 +1,16 @@
 :layout: book
 :order: 31
+:title: Lesson 31 — The Supreme Mystery of the Ages (Reincarnation Continued)
 :canonical_id: Lesson 31
 :breadcrumb_title: Lesson 31
 :folio: 0282
 :folios: 0282, 0283, 0284, 0285, 0286, 0287, 0288, 0289
+:excerpt: Unfolds how undivided Oneness manifests through a single divided form—the cube-sphere—pairing compressed visible spheres with expanded invisible cubic wave-fields.
 
 .. _hsc-lesson-31:
 
-Lesson 31: The Supreme Mystery of the Ages (Reincarnation)
-==========================================================
+Lesson 31 — The Supreme Mystery of the Ages (Reincarnation Continued)
+=====================================================================
 
 To rebuild new concepts of Nature's workings is not easy for you, nor is it easy for me to explain it simply. For you it requires great concentration, followed by much decentration. For me it needs the power to make simple for you that which seems inconceivably complex to you. I assure you, however, that when you finally arrive at full knowing of the basic simplicity of God's creative principle you will KNOW it in all of the simplicity in which I KNOW it. And it will transform YOU by its illumining as it transformed ME.
 
@@ -117,3 +119,7 @@ When these processes of God's creative secrets are yours to know you will more f
    :align: center
 
    Archival Plate (``image058.gif``)
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0282``–``0289`` (pp. 282–289) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_08>`_.

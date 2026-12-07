@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 13: Prelude to Mind, Motion & Balance — Folio 0121
+:title: Lesson 13 — Prelude — Folio 0121
 
 Life itself is a transcendent adventure. At its best it is tremendously difficult. It is a huge mountain of unknown height whose top is hidden in an impenetrable veil which every man must climb. From that upward journey of life there is no escape for anyone, and no man knows what he must face on that lifelong climb up its tortuous paths Of blazed and unmarked paths which man must tread in light or dark--and in the dark oft lose his way and pitch headlong into stark tragedy which may be any man's the very next moment after happiness and glory will seem to have been forever attained.
 

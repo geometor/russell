@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 7: The Story of My Illumining — Folio 0063
+:title: Lesson 7 — The Story of My Illumining — Folio 0063
 :continues_prev: true
 
 whatsoever. The food my body ate was as impersonal to me as the food given to an animal or to another person.

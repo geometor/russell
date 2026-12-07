@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 21: Deeper Thoughts of Life and Death — Folio 0202
+:title: Lesson 21 — Deeper Thoughts of Life and Death — Folio 0202
 :continues_prev: true
 
 but the stillness from which motion extends is as eternal as the silence from which sounds extend. Reality must be eternal in order that it be real.

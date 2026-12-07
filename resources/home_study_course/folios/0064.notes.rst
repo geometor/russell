@@ -7,7 +7,7 @@ Folio 0064 Editorial Notes
 :kind: body
 :unit: part_02/lesson_07
 
-Transcribed text folio for Lesson 7: The Story of My Illumining.
+Transcribed text folio for Lesson 7 — The Story of My Illumining.
 
 - Mapped unit: ``part_02/lesson_07``
 - Calibrated vector graphic: ``0064.g1.svg`` (archival crop ``0064.g1.png``, bbox ``[640, 2080, 1272, 790]``, ``publish_png: false``).

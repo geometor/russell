@@ -1,18 +1,18 @@
 :layout: book
 :order: 4
-:breadcrumb_title: Part IV
-:title: Part IV (Lessons 13–16): Mind, Motion & Man Must Know Man
-:tracks: English: index | Summary: summary
+:breadcrumb_title: Unit 4 — Lessons 13, 14, 15, 16
+:title: Unit 4 — Lessons 13, 14, 15, 16
+:tracks: English: index | Summary: summary | Notes: notes
 :folios: 0121
 :folio: 0121
-:excerpt: Lessons 13–16: Mind, Motion & Man Must Know Man.
-:canonical_id: Part IV
+:excerpt: Mind, motion, and balance on the mountain of life; how physical and thought bodies are formed by equators; self-knowledge; and practical student questions.
+:canonical_id: Unit 4
 
 .. _hsc-part-04:
 .. _hsc-unit-04:
 
-Part IV (Lessons 13–16): Mind, Motion & Man Must Know Man
-=========================================================
+Unit 4 — Lessons 13, 14, 15, 16
+===============================
 
 .. collection::
    :sort: order
@@ -26,3 +26,4 @@ Part IV (Lessons 13–16): Mind, Motion & Man Must Know Man
    lesson_15
    lesson_16
    summary
+   notes

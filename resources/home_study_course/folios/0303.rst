@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 34: The Rise and Fall of Man — Folio 0303
+:title: Lesson 34 — The Rise and Fall of Man — Folio 0303
 
 THE ESSENTIALS FOR AN ENDURING CIVILIZATION
 -------------------------------------------

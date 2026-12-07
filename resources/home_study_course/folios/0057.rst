@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 7: The Story of My Illumining — Folio 0057
+:title: Lesson 7 — The Story of My Illumining — Folio 0057
 
 I
 ----

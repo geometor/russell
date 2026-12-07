@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 40: Answers to Students' Questions (Part X) — Folio 0371
+:title: Lesson 40 — Answers to Students' Questions — Folio 0371
 :continues_prev: true
 
 at a time, you would never see sequences, hence you could not experience the sensation of time. More than that you could not even count beyond zero.

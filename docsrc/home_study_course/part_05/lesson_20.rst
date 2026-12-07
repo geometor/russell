@@ -1,14 +1,16 @@
 :layout: book
 :order: 20
+:title: Lesson 20 — Students' Deeper Questions Answered
 :canonical_id: Lesson 20
 :breadcrumb_title: Lesson 20
 :folio: 0189
 :folios: 0189, 0190, 0191, 0192, 0193, 0194, 0195, 0196, 0197, 0198, 0199
+:excerpt: Answers deeper Unit 5 student inquiries by teaching how to visualize the still magnetic fulcrum centering the brain and draw directly from the unlimited source of knowing.
 
 .. _hsc-lesson-20:
 
-Lesson 20: Students' Deeper Questions Answered
-==============================================
+Lesson 20 — Students' Deeper Questions Answered
+===============================================
 
 It is deeply gratifying to us that more and more students are finding that the answers to all situations in which they find themselves are within themselves. When you realize that going outside of your Consciousness in the direction of your senses, or the senses of any other person to whom you may appeal, is the surest way to defeat your purpose and complex your problem, you will ultimately learn the wisdom of seeking the answers to all questions within yourself. That is what we mean by asking God for a solution.
 
@@ -240,3 +242,7 @@ With our love and gratitude to our Father-Mother for your coming within the radi
 Sincerely yours,
 
 Walter Russell
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0189``–``0199`` (pp. 189–199) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_05>`_.

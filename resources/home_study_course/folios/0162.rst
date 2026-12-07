@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 17: The Fulcrum and the Lever — Folio 0162
+:title: Lesson 17 — We Add One More Idea: The Fulcrum and the Lever — Folio 0162
 :continues_prev: true
 
 conditioned mate. Troughs and crests are sequentially interchanging through their equators. Each alternately becomes the other but in reverse.

@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 7: The Story of My Illumining — Folio 0061
+:title: Lesson 7 — The Story of My Illumining — Folio 0061
 :continues_prev: true
 
 which comes to you is a partial Illumination. The geniuses of the world are those who have had the greatest number of spiritual inspirations. Every such inspiration is also a partial Illumination.

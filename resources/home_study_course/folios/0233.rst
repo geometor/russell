@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 25: We Still Search for Simplicity — Folio 0233
+:title: Lesson 25 — We Still Search for Simplicity — Folio 0233
 
 We live in a bewildering world which confuses us only because we do not know it. A primate would be similarly confused about a watch. To him its wheels would have no meaning because both the mechanics and purpose of the watch would be incomprehensible to him.
 

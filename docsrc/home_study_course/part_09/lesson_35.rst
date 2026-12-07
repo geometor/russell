@@ -1,14 +1,16 @@
 :layout: book
 :order: 35
+:title: Lesson 35 — Hard Facts Man Must Face or Perish from the Earth
 :canonical_id: Lesson 35
 :breadcrumb_title: Lesson 35
 :folio: 0311
 :folios: 0311, 0312, 0313, 0314, 0315, 0316, 0317, 0318, 0319
+:excerpt: Diagnoses disunity across homes, industry, religion, science, government, and education as violations of God's one law of rhythmic balanced interchange.
 
 .. _hsc-lesson-35:
 
-Lesson 35: Hard Facts Man Must Face or Perish
-=============================================
+Lesson 35 — Hard Facts Man Must Face or Perish from the Earth
+=============================================================
 
 UNITY is the one great unlearned lesson of the ages.
 
@@ -234,3 +236,7 @@ He does not need to do these things, for he is conquering without them--and we a
 And we feed the termites while they work--for we fear only guns. We have never yet learned to fear treason, and treachery, and the power of veto. We will never surrender en masse for we will not be allowed to. We are surrendering moment by moment, day by day. Do not say: "God help us... God show us the way", for God has shown us the way.
 
 God has given us His full directions for saving the world, if we will but stop working against His One Law and work with Him. We will tell you His plan as He gave it in His Message of The Divine Iliad. You must either listen to it or perish. There is no other way. God's law works. It never fails. Man cannot continue to work against it and escape its results. Therefore, we say, AWAKEN and ACT. It is not yet too late.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0311``–``0319`` (pp. 311–319) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_09>`_.

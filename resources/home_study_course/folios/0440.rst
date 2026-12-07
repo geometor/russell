@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 45: Prelude to the Last Four Lessons — Folio 0440
+:title: Lesson 45 — Prelude to Last Four Lessons — Folio 0440
 
 6. Figures 126 to 130 represent an electric current which is dividing an equilibrium into compression-expansion conditions and extending the effect of that division along a wire. Figure 127 shows the effect of the outward explosion of radiation which creates a great volume of evacuated space extending radially from the zero center of the division.
 

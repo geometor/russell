@@ -7,7 +7,7 @@ Folio 0502 Editorial Notes
 :kind: body
 :unit: part_12/lesson_47
 
-Transcribed text folio for Lesson 47: We Now Consider the Making of Matter.
+Transcribed text folio for Lesson 47 — We Now Consider the Making of Matter.
 
 - Mapped unit: ``part_12/lesson_47``
 - Continuity: opening paragraph continues from previous folio.

@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 9: First Principles — Folio 0088
+:title: Lesson 9 — First Principles — Folio 0088
 
 .. figure:: /_static/plates/image011.gif
    :align: center

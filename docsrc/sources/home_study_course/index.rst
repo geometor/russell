@@ -21,8 +21,8 @@ The Journey
 Specimen Pages
 --------------
 
-* :doc:`Part I (Lessons 1–4): Meditation Scientifically Explained </home_study_course/part_01/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
-* :doc:`Part II (Lessons 5–8): Prayer & The Story of My Illumining </home_study_course/part_02/index>` — Synchronized parallel reading unit.
+* :doc:`Unit 1 — Lessons 1, 2, 3, 4 </home_study_course/part_01/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
+* :doc:`Unit 2 — Lessons 5, 6, 7, 8 </home_study_course/part_02/index>` — Synchronized parallel reading unit.
 
 Primary Witnesses & Critical Editions
 -------------------------------------

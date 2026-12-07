@@ -38,7 +38,7 @@ def test_all_519_folio_scans_exist() -> None:
 
 def test_home_study_course_100_percent_folio_coverage_and_monotonic() -> None:
     rst_files = sorted(HSC_DIR.rglob("*.rst"))
-    assert len(rst_files) == 75  # index + prelude + 12 parts + 48 lessons + 13 summaries
+    assert len(rst_files) == 88  # index + prelude + 12 units + 48 lessons + 13 summaries + 13 notes
 
     for rst_path in rst_files:
         text = rst_path.read_text(encoding="utf-8")
@@ -81,8 +81,8 @@ def test_legacy_anchors_and_concise_titles_preserved() -> None:
         assert len(lesson_paths) == 1, f"Expected single leaf for Lesson {n}"
         text = lesson_paths[0].read_text(encoding="utf-8")
         assert f".. _hsc-lesson-{n:02d}:" in text
-        m_h1 = re.search(r"^(Lesson \d+[^\n]+)\n=+\s*$", text, re.MULTILINE)
-        assert m_h1 is not None
+        m_h1 = re.search(r"^(Lesson \d+(?: — [^\n]+)?)\n=+\s*$", text, re.MULTILINE)
+        assert m_h1 is not None, f"Lesson {n} missing canonical Lesson H1"
         assert not m_h1.group(1).startswith("LESSON NUMBER "), (
             f"Lesson {n} still uses unpolished ALL-CAPS title: {m_h1.group(1)}"
         )

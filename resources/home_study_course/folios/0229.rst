@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 24: Questions from Students (Part VI) — Folio 0229
+:title: Lesson 24 — Questions from Students — Folio 0229
 
 CONCLUSION
 ----------

@@ -4,7 +4,7 @@
 :language: en
 :kind: plate
 :status: ok
-:title: Lesson 41: Prelude to the Cube-Sphere Wave-Field — Folio 0379
+:title: Lesson 41 — Prelude — Folio 0379
 
 .. figure:: /_static/plates/image066.gif
    :align: center

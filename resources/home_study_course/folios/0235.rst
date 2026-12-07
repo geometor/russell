@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 25: We Still Search for Simplicity — Folio 0235
+:title: Lesson 25 — We Still Search for Simplicity — Folio 0235
 :continues_prev: true
 
 bodies emerge from space and are swallowed up again by it, which means--how the divided universe emerges from the undivided Light of Mind.

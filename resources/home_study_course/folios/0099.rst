@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 10: This Sexed Electric Universe — Folio 0099
+:title: Lesson 10 — This Sexed Electric Universe — Folio 0099
 
 .. figure:: /_static/plates/image020.gif
    :align: center

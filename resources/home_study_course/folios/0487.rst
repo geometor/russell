@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0487
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0487
 :continues_prev: true
 
 disunited pairs, and by balancing the acid and alkaline attributes when unity is completely consummated. It would be well to review this diagram.

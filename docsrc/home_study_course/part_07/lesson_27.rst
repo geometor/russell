@@ -1,14 +1,16 @@
 :layout: book
 :order: 27
+:title: Lesson 27 — Preface
 :canonical_id: Lesson 27
 :breadcrumb_title: Lesson 27
 :folio: 0243
 :folios: 0243, 0244, 0245, 0246, 0247, 0248, 0249, 0250, 0251
+:excerpt: Preface to vibration, nebulae, and faith: expands Lesson 11's action-reaction law to show that every action is its own simultaneous reaction and positive desire removes limitation.
 
 .. _hsc-lesson-27:
 
-Lesson 27: Preface to Vibration, Nebulae & Faith
-================================================
+Lesson 27 — Preface
+===================
 
 We have now reached the stage where the new idea given in Lesson 11 can be enlarged upon to vastly aid you in removing all limitations from your life by making you KNOW how you can build it to any heights of power you desire without being handicapped by the lack of knowledge from which doubts, fears, pessimism and other negative effects retard your growth. Please re-study lesson No. 11 from page 180 and build this lesson upon it.
 
@@ -159,3 +161,7 @@ And so it is that we must still continue to build bodies as God builds them, and
 You cannot produce enduring things by following memorized formulas. You must meditate upon them in your spare moments--in your walks--while waiting for a train--or alone in your chamber. The more you thus meditate the more your Mind will KNOW, and, as a consequence, the more powerfully you will think.
 
 There is really very little to know but it has such vast extensions that it is difficult to keep from being confused. Gradually, however, the principle of The Divine Trinity will become so much a part of you that one cloud of confusion after another will pass away until you can view the whole Cosmos as ONE WHOLE. When that day comes "all things shall be added unto you" and you shall know the glory of it.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0243``–``0251`` (pp. 243–251) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_07>`_.

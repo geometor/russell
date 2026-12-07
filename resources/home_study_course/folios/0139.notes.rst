@@ -7,7 +7,7 @@ Folio 0139 Editorial Notes
 :kind: body
 :unit: part_04/lesson_15
 
-Transcribed text folio for Lesson 15: Man Must Know Man.
+Transcribed text folio for Lesson 15 — Man Must Know Man.
 
 - Mapped unit: ``part_04/lesson_15``
 - Continuity: opening paragraph continues from previous folio.

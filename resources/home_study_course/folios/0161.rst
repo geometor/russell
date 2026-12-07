@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 17: The Fulcrum and the Lever — Folio 0161
+:title: Lesson 17 — We Add One More Idea: The Fulcrum and the Lever — Folio 0161
 :continues_prev: true
 
 mathematical effects, or how God unfolds and refolds suns and planets, by the same process and principle with which he unfolds and refolds the daisy in the meadow.

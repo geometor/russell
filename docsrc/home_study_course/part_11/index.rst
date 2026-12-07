@@ -1,18 +1,18 @@
 :layout: book
 :order: 11
-:breadcrumb_title: Part XI
-:title: Part XI (Lessons 41–44): Building the Cube-Sphere Wave-Field of Curved Motion
-:tracks: English: index | Summary: summary
+:breadcrumb_title: Unit 11 — Lessons 41, 42, 43, 44
+:title: Unit 11 — Lessons 41, 42, 43, 44
+:tracks: English: index | Summary: summary | Notes: notes
 :folios: 0374
 :folio: 0374
-:excerpt: Lessons 41–44: Building the Cube-Sphere Wave-Field of Curved Motion.
-:canonical_id: Part XI
+:excerpt: Prelude to wave-field mechanics, building the cube-sphere bounded by nine zero-curvature light mirrors, gyroscopic winding, and scientific student questions.
+:canonical_id: Unit 11
 
 .. _hsc-part-11:
 .. _hsc-unit-11:
 
-Part XI (Lessons 41–44): Building the Cube-Sphere Wave-Field of Curved Motion
-=============================================================================
+Unit 11 — Lessons 41, 42, 43, 44
+================================
 
 .. collection::
    :sort: order
@@ -26,3 +26,4 @@ Part XI (Lessons 41–44): Building the Cube-Sphere Wave-Field of Curved Motion
    lesson_43
    lesson_44
    summary
+   notes

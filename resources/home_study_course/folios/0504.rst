@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0504
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0504
 
 To diagram and explain exactly why those focal tonal points intersect at just those points would be to go deeply into orthographic projections, geometry and optics which is not necessary for you to delve into unless you intend to be a professional physicist or chemist.
 

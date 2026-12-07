@@ -7,7 +7,7 @@ Folio 0235 Editorial Notes
 :kind: body
 :unit: part_07/lesson_25
 
-Transcribed text folio for Lesson 25: We Still Search for Simplicity.
+Transcribed text folio for Lesson 25 — We Still Search for Simplicity.
 
 - Mapped unit: ``part_07/lesson_25``
 - Continuity: opening paragraph continues from previous folio.

@@ -4,7 +4,7 @@
 :language: en
 :kind: plate
 :status: ok
-:title: Lesson 14: How Bodies Are Made and Balanced — Folio 0134
+:title: Lesson 14 — Folio 0134
 
 .. figure:: /_static/plates/image028.gif
    :align: center

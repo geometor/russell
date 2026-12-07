@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0462
+:title: Lesson 46 — As on Earth So Is It in Heaven — Folio 0462
 :continues_prev: true
 
 TOWARD that same point. That law is as applicable to the astronomers expanding nebulas as it is to the gardener's expanding roses.

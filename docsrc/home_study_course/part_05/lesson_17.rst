@@ -1,14 +1,16 @@
 :layout: book
 :order: 17
+:title: Lesson 17 — We Add One More Idea: The Fulcrum and the Lever
 :canonical_id: Lesson 17
 :breadcrumb_title: Lesson 17
 :folio: 0159
 :folios: 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166
+:excerpt: Presents foundational postulates concerning energy and introduces the still magnetic fulcrum and oscillating electric wave-lever as the single mechanical principle of creation.
 
 .. _hsc-lesson-17:
 
-Lesson 17: The Fulcrum and the Lever
-====================================
+Lesson 17 — We Add One More Idea: The Fulcrum and the Lever
+===========================================================
 
 .. admonition:: GEOMETOR Revamped Cosmogony Plates
    :class: note
@@ -197,3 +199,7 @@ The following words from God's Message will give spiritual force to my meaning.
 "Wherefore, I say to thee, exalt thou thyself beyond thy sensing. Know Me as fulcrum of thy thinking. Be Me as deep well of thy knowing."
 
 --From The Divine Iliad
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0159``–``0166`` (pp. 159–166) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_05>`_.

@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 26: Sound, Silence and Wave-Vibrations — Folio 0241
+:title: Lesson 26 — Sound, Silence and Wave-Vibrations — Folio 0241
 
 .. figure:: /_static/plates/image049.gif
    :align: center

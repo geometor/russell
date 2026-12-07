@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0496
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0496
 :continues_prev: true
 
 carbon and uranium while, in reality, there are just four and a half octaves, as our charts show.

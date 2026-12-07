@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0491
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0491
 
 When these two charts were first published and widely distributed in 1926, they showed seven full tones in the hydrogen octave instead of just the one which you see in Figure 175. At that time the creator of the new charts gave a series of lectures to tell science that the hydrogen octave consisted of seven full tones, and that hydrogen is number 22 in the periodic table instead of number 1. Shortly after that three of these full tones were verified by science, one of which led to the discovery of heavy water.
 

@@ -1,14 +1,16 @@
 :layout: book
 :order: 40
+:title: Lesson 40 — Answers to Students' Questions
 :canonical_id: Lesson 40
 :breadcrumb_title: Lesson 40
 :folio: 0368
 :folios: 0368, 0369, 0370, 0371, 0372, 0373
+:excerpt: Answers Unit 10 student questions on God's unchanging omnipotence, radial gravitational compression versus radiative expansion, and the cosmic cinema of simulated motion.
 
 .. _hsc-lesson-40:
 
-Lesson 40: Answers to Students' Questions (Part X)
-==================================================
+Lesson 40 — Answers to Students' Questions
+==========================================
 
 It is indeed gratifying to receive more and more letters such as the following: "I have written down four questions to ask you but have obeyed your instructions to withhold them to see if I could not myself answer them. What you say about all questions are answerable within ourselves seems to come true the moment I turn within myself for the answer, instead of outside".
 
@@ -149,3 +151,7 @@ Our love in oneness with you,
 I am Sincerely,
 
 Lao Russell
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0368``–``0373`` (pp. 368–373) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_10>`_.

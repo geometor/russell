@@ -7,7 +7,7 @@ Folio 0412 Editorial Notes
 :kind: plate
 :unit: part_11/lesson_43
 
-Standalone archival plate scan for Lesson 43: The Four-Dimensional Cube-Sphere of Curved Motion.
+Standalone archival plate scan for Lesson 43 — We Continue the Cube-Sphere of the Four Dimensional Universe of Time and Curved Motion.
 
 - Mapped unit: ``part_11/lesson_43``
 - Calibrated vector graphic: ``0412.g1.svg`` (archival crop ``0412.g1.png``, bbox ``[500, 304, 1552, 1907]``, ``publish_png: false``).

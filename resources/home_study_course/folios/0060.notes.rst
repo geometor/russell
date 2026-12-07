@@ -7,7 +7,7 @@ Folio 0060 Editorial Notes
 :kind: body
 :unit: part_02/lesson_07
 
-Transcribed text folio for Lesson 7: The Story of My Illumining.
+Transcribed text folio for Lesson 7 — The Story of My Illumining.
 
 - Mapped unit: ``part_02/lesson_07``
 - Continuity: opening paragraph continues from previous folio.

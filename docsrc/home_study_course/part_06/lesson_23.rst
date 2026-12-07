@@ -1,14 +1,16 @@
 :layout: book
 :order: 23
+:title: Lesson 23 — Confusion of Ideas Regarding Spiritual and Physical
 :canonical_id: Lesson 23
 :breadcrumb_title: Lesson 23
 :folio: 0216
 :folios: 0216, 0217, 0218, 0219, 0220, 0221, 0222
+:excerpt: Reviews the first six months of study and dismantles popular misconceptions of "unconsciousness" and "subconscious mind" by distinguishing Mind-knowing from electric sensing.
 
 .. _hsc-lesson-23:
 
-Lesson 23: Confusion Regarding Spiritual and Physical
-=====================================================
+Lesson 23 — Confusion of Ideas Regarding Spiritual and Physical
+===============================================================
 
 Before entering the second six months of clarification of the relations between the Light of the undivided magnetic universe of MIND-KNOWING and the divided universe of MIND-THINKING it is well to summarize and review the preparations for better understanding which the first six months have covered. In so doing we will enter the second half of the Study Course with less confusion.
 
@@ -189,3 +191,7 @@ You shall give them what they seek. You are the savior of mankind in his new day
 Every man loses his life a million times to find eternal life but he who has found eternal life and immortality shall bestow immortality upon him who seeks, but has not yet found.
 
 Yea, millions will die, but God leaves His Messengers to await rebirth in man. The long journey of man's search for the Light will forever continue and the Light of Love will ever await the coming of man into His knowing of the Light--but the agony of that awaiting shall be man's alone.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0216``–``0222`` (pp. 216–222) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_06>`_.

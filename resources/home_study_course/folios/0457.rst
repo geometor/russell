@@ -4,7 +4,7 @@
 :language: en
 :kind: plate
 :status: ok
-:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0457
+:title: Lesson 46 — As on Earth So Is It in Heaven — Folio 0457
 
 .. figure:: /_static/plates/image087.gif
    :align: center

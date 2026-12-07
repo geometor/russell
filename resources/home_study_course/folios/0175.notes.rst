@@ -7,7 +7,7 @@ Folio 0175 Editorial Notes
 :kind: body
 :unit: part_05/lesson_18
 
-Transcribed text folio for Lesson 18: First Steps Toward the Mystery of Life and Death.
+Transcribed text folio for Lesson 18 — First Steps Toward Explaining the Supreme Mystery of Life and Death.
 
 - Mapped unit: ``part_05/lesson_18``
 - Calibrated vector graphic: ``0175.g1.svg`` (archival crop ``0175.g1.png``, bbox ``[520, 316, 1548, 1960]``, ``publish_png: false``).

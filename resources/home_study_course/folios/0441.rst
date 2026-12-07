@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 45: Prelude to the Last Four Lessons — Folio 0441
+:title: Lesson 45 — Prelude to Last Four Lessons — Folio 0441
 
 .. figure:: /_static/plates/image081.gif
    :align: center

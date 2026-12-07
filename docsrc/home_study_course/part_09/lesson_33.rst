@@ -1,14 +1,16 @@
 :layout: book
 :order: 33
+:title: Lesson 33 — Knowledge Alone Can Save the Human Race from Another Dark Age
 :canonical_id: Lesson 33
 :breadcrumb_title: Lesson 33
 :folio: 0296
 :folios: 0296, 0297, 0298, 0299, 0300
+:excerpt: Frames the Home Study Course as a science of human relations urgently needed to arrest civilizational decline and reverse war-breeding disunity.
 
 .. _hsc-lesson-33:
 
-Lesson 33: Knowledge Alone Can Save the Human Race
-==================================================
+Lesson 33 — Knowledge Alone Can Save the Human Race from Another Dark Age
+=========================================================================
 
 All of these lessons, past and future, have but one dominant purpose. That purpose is to give you the knowledge you need to live gloriously and abundantly as an individual unit of Creation, and to live collectively, in peace and happiness with all other human units of Creation.
 
@@ -127,3 +129,7 @@ The ending of this story foretells the ending of the story of our present epoch 
 * * *
 
 It is time that we comprehend the cause of this tragedy which is destroying man's free world. To better comprehend it let us look back fifty years to what the world then was---and then look forward again to realize the great speed of the dehumanizing process[,] when once man begins his downward plunge from high pinnacles.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0296``–``0300`` (pp. 296–300) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_09>`_.
