@@ -1,18 +1,18 @@
 :layout: book
 :order: 3
-:breadcrumb_title: Part III
-:title: Part III (Lessons 9–12): First Principles & This Sexed Electric Universe
-:tracks: English: index | Summary: summary
+:breadcrumb_title: Unit 3 — Lessons 9, 10, 11, 12
+:title: Unit 3 — Lessons 9, 10, 11, 12
+:tracks: English: index | Summary: summary | Notes: notes
 :folios: 0081
 :folio: 0081
-:excerpt: Lessons 9–12: First Principles & This Sexed Electric Universe.
-:canonical_id: Part III
+:excerpt: First principles of the Divine Trinity, rhythmic balanced interchange in a sexed electric universe, scientific thinking, and student questions.
+:canonical_id: Unit 3
 
 .. _hsc-part-03:
 .. _hsc-unit-03:
 
-Part III (Lessons 9–12): First Principles & This Sexed Electric Universe
-========================================================================
+Unit 3 — Lessons 9, 10, 11, 12
+==============================
 
 .. collection::
    :sort: order
@@ -26,3 +26,4 @@ Part III (Lessons 9–12): First Principles & This Sexed Electric Universe
    lesson_11
    lesson_12
    summary
+   notes

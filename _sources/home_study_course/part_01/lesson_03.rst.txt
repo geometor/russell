@@ -1,14 +1,16 @@
 :layout: book
 :order: 3
+:title: Lesson 3 — Continuation of Meditation Scientifically Explained
 :canonical_id: Lesson 3
 :breadcrumb_title: Lesson 3
 :folio: 0021
 :folios: 0021, 0022, 0023, 0024, 0025, 0026
+:excerpt: Contrasts the undivided still magnetic Light of Mind-knowing with the divided two-way electric lights of thinking across concentrative and decentrative cycles.
 
 .. _hsc-lesson-03:
 
-Lesson 3: Meditation Scientifically Explained (Continued)
-=========================================================
+Lesson 3 — Continuation of Meditation Scientifically Explained
+==============================================================
 
 GOD IS LIGHT
 ------------
@@ -140,3 +142,7 @@ But many there are also who stand in assembly lines all day and perform work aut
 John Jones of the assembly line can escape from John Jones and be also Rachmaninoff, or Shakespeare, or Phidias at will. Through meditation John Jones can roam the universe and be alone with God in the deep woods hearing the rippling fall of waters, or the breezes in the pines above the crash of factory wheels or gears.
 
 No matter how heavy the burden of the treadmill of life may be, nor how bitterly your body may be chained to Earth you may escape from it and be exalted among men by hearing the still small voice within you whispering inspired words to you in God's language of Light.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0021``–``0026`` (pp. 21–26) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_01>`_.

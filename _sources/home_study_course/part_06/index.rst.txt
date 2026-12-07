@@ -1,18 +1,18 @@
 :layout: book
 :order: 6
-:breadcrumb_title: Part VI
-:title: Part VI (Lessons 21–24): Deeper Thoughts of Life, Death & Spiritual-Physical Unity
-:tracks: English: index | Summary: summary
+:breadcrumb_title: Unit 6 — Lessons 21, 22, 23, 24
+:title: Unit 6 — Lessons 21, 22, 23, 24
+:tracks: English: index | Summary: summary | Notes: notes
 :folios: 0200
 :folio: 0200
-:excerpt: Lessons 21–24: Deeper Thoughts of Life, Death & Spiritual-Physical Unity.
-:canonical_id: Part VI
+:excerpt: Deeper analysis of life-death wave cycles, knowledge as mastery over matter, dissolving confusion between spiritual and physical worlds, and student questions.
+:canonical_id: Unit 6
 
 .. _hsc-part-06:
 .. _hsc-unit-06:
 
-Part VI (Lessons 21–24): Deeper Thoughts of Life, Death & Spiritual-Physical Unity
-==================================================================================
+Unit 6 — Lessons 21, 22, 23, 24
+===============================
 
 .. collection::
    :sort: order
@@ -26,3 +26,4 @@ Part VI (Lessons 21–24): Deeper Thoughts of Life, Death & Spiritual-Physical U
    lesson_23
    lesson_24
    summary
+   notes

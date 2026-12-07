@@ -1,14 +1,16 @@
 :layout: book
 :order: 19
+:title: Lesson 19 — Continuing the Mystery of Life and Death
 :canonical_id: Lesson 19
 :breadcrumb_title: Lesson 19
 :folio: 0179
 :folios: 0179, 0180, 0181, 0182, 0183, 0184, 0185, 0186, 0187, 0188
+:excerpt: Demonstrates rhythmic balanced interchange across parallel growth-and-decay cycles of an oak tree, a human life, and a business enterprise through polarization and depolarization.
 
 .. _hsc-lesson-19:
 
-Lesson 19: Continuing the Mystery of Life and Death
-===================================================
+Lesson 19 — Continuing the Mystery of Life and Death
+====================================================
 
 During the whole course of these lessons we have endeavored to accentuate the underlying simplicity of Nature and Natural law and constantly repeat and exemplify the fact that every expression of motion in every creating thing is identical.
 
@@ -248,3 +250,7 @@ I say to you, therefore, that knowledge of your physical and spiritual relations
 Find, therefore, within yourself, the fulcrum of your own power. Find it by seeking deeper knowing. All knowledge exists. It is yours for the desiring.
 
 Likewise all power exists. It is also yours for the asking. There is naught but GOOD in all God's universe. If you find other than good anywhere you have made it yourself. God did not make it, or give it to you. God is LOVE and He gives naught but love to you.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0179``–``0188`` (pp. 179–188) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_05>`_.

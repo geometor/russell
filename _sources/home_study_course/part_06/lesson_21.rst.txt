@@ -1,14 +1,16 @@
 :layout: book
 :order: 21
+:title: Lesson 21 — Deeper Thoughts of Life and Death
 :canonical_id: Lesson 21
 :breadcrumb_title: Lesson 21
 :folio: 0200
 :folios: 0200, 0201, 0202, 0203, 0204, 0205, 0206, 0207
+:excerpt: Interprets "Take thou man's death away from him" from The Divine Iliad, showing how concentrative life and decentrative death sum to zero rest in eternal Mind.
 
 .. _hsc-lesson-21:
 
-Lesson 21: Deeper Thoughts of Life and Death
-============================================
+Lesson 21 — Deeper Thoughts of Life and Death
+=============================================
 
 "Take thou man's death away from him in this new day of man. Give him eternal Life in Me by knowing Me in him."
 
@@ -185,3 +187,7 @@ The following words of our Father-Mother given in His Message for the Cosmic Age
 "Again I say, the mirrored multiples of My thought images are but reflections of My imaginings. They are not Me."
 
 From THE DIVINE ILIAD (Pages 152/3 The Secret of Light)
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0200``–``0207`` (pp. 200–207) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_06>`_.

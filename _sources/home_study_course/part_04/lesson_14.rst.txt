@@ -1,14 +1,16 @@
 :layout: book
 :order: 14
+:title: Lesson 14
 :canonical_id: Lesson 14
 :breadcrumb_title: Lesson 14
 :folio: 0127
 :folios: 0127, 0128, 0129, 0130, 0131, 0132, 0133, 0134, 0135, 0136, 0137
+:excerpt: How bodies are made and balanced: explains how electric wave vibrations, dividing equators, and magnetic poles construct and balance both thought bodies and physical bodies.
 
 .. _hsc-lesson-14:
 
-Lesson 14: How Bodies Are Made and Balanced
-===========================================
+Lesson 14
+=========
 
 Once again I must talk to you as simply as though you were small children, for any thinking which is new MUST be presented simply.
 
@@ -201,3 +203,7 @@ You will remember God's words as given in His Message of The Divine Iliad: "Know
 "Life is but the inward flow of My thinking's divided pulsing, and death is its outward flow.
 
 "Know thou also that the divisions of My thinking are but equal halves of One; for I again say that I am One; and that all things which come from Me are One, divided to appear as two."
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0127``–``0137`` (pp. 127–137) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_04>`_.

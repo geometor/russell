@@ -1,18 +1,18 @@
 :layout: book
 :order: 12
-:breadcrumb_title: Part XII
-:title: Part XII (Lessons 45–48): As on Earth So in Heaven & The Making of Matter
-:tracks: English: index | Summary: summary
+:breadcrumb_title: Unit 12 — Lessons 45, 46, 47, 48
+:title: Unit 12 — Lessons 45, 46, 47, 48
+:tracks: English: index | Summary: summary | Notes: notes
 :folios: 0428
 :folio: 0428
-:excerpt: Lessons 45–48: As on Earth So in Heaven & The Making of Matter.
-:canonical_id: Part XII
+:excerpt: Prelude to the closing four lessons, conical magnets and spherical light-lenses across stellar and atomic cycles, the nine-octave periodic elements, and the supreme mystery of creation.
+:canonical_id: Unit 12
 
 .. _hsc-part-12:
 .. _hsc-unit-12:
 
-Part XII (Lessons 45–48): As on Earth So in Heaven & The Making of Matter
-=========================================================================
+Unit 12 — Lessons 45, 46, 47, 48
+================================
 
 .. collection::
    :sort: order
@@ -26,3 +26,4 @@ Part XII (Lessons 45–48): As on Earth So in Heaven & The Making of Matter
    lesson_47
    lesson_48
    summary
+   notes

@@ -1,18 +1,18 @@
 :layout: book
 :order: 5
-:breadcrumb_title: Part V
-:title: Part V (Lessons 17–20): The Fulcrum, The Lever & The Mystery of Life and Death
-:tracks: English: index | Summary: summary
+:breadcrumb_title: Unit 5 — Lessons 17, 18, 19, 20
+:title: Unit 5 — Lessons 17, 18, 19, 20
+:tracks: English: index | Summary: summary | Notes: notes
 :folios: 0159
 :folio: 0159
-:excerpt: Lessons 17–20: The Fulcrum, The Lever & The Mystery of Life and Death.
-:canonical_id: Part V
+:excerpt: The still magnetic fulcrum and oscillating electric wave-lever, postulates of energy, the cyclic mystery of life and death, and deeper student questions.
+:canonical_id: Unit 5
 
 .. _hsc-part-05:
 .. _hsc-unit-05:
 
-Part V (Lessons 17–20): The Fulcrum, The Lever & The Mystery of Life and Death
-==============================================================================
+Unit 5 — Lessons 17, 18, 19, 20
+===============================
 
 .. collection::
    :sort: order
@@ -26,3 +26,4 @@ Part V (Lessons 17–20): The Fulcrum, The Lever & The Mystery of Life and Death
    lesson_19
    lesson_20
    summary
+   notes

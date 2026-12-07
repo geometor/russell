@@ -10,12 +10,16 @@ geometor.russell.assemble
    Compiles 100% of the *Home Study Course* Book Codex under ``docsrc/home_study_course/``
    directly from ``resources/home_study_course/`` on every ``publish assemble`` invocation:
 
-   - Book Root and all 12 Part ``.. collection::`` containers compiled declaratively from
+   - Book Root and all 12 Unit ``.. collection::`` containers compiled declaratively from
      ``structure_map.json["collections"]`` via ``sync_collection_containers``
-   - All 13 curated analytical summaries (Book Root + Parts I–XII) compiled deterministically
+   - All 13 curated analytical summaries (Book Root + Units 1–12) compiled deterministically
      from ``resources/home_study_course/summaries/``
+   - All 13 scholarly notes & archival provenance files (Book Root + Units 1–12) compiled
+     deterministically from ``resources/home_study_course/notes/`` with compact zero-table
+     GitHub provenance colophons rendered via ``render_provenance_colophon``
    - Prelude and all 48 Lessons compiled directly from the 519-folio flat witness layer under
      ``resources/home_study_course/folios/``, healing cross-folio paragraph continuations cleanly,
+     appending compact ``render_provenance_colophon`` archival attribution across every unit,
      syncing all 28 calibrated ``.euclid-graphic`` SVGs and 5 archival halftone/chalkboard plates
      (inverting monochrome white-ground plates cleanly for dark mode), and pruning superseded
      routine diagram ``.g*.png`` copies from ``docsrc/home_study_course/`` while preserving them

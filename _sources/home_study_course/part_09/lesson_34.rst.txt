@@ -1,14 +1,16 @@
 :layout: book
 :order: 34
+:title: Lesson 34 — The Rise and Fall of Man
 :canonical_id: Lesson 34
 :breadcrumb_title: Lesson 34
 :folio: 0301
 :folios: 0301, 0302, 0303, 0304, 0305, 0306, 0307, 0308, 0309, 0310
+:excerpt: Traces the periodic rise and fall of individuals, empires, and civilizations to obedience or violation of Nature's Law of Balance and universal brotherhood.
 
 .. _hsc-lesson-34:
 
-Lesson 34: The Rise and Fall of Man
-===================================
+Lesson 34 — The Rise and Fall of Man
+====================================
 
 These three[four] lessons are especially devoted to making you fully comprehend the cause of the periodic rise and fall of man, as an individual, a nation, or a whole civilization. They are also devoted to giving you the knowledge needed for rising to great heights with such stability that you will not fall.
 
@@ -285,3 +287,7 @@ When will we ever learn that the way to peace, happiness and prosperity is throu
 Why not acknowledge now that we are still barbarians with a desire in us to unfold our spiritual natures in our perpetual search for peace and happiness? Man's spiritual nature is essentially GOOD. He has not yet found his spiritual nature. For ages he has been living in the material body, fulfilling the demands of his sensed physical body.
 
 It is time that man be illumined with the Light of his spiritual unity with God. The renaissance of man is dawning. Let us seek the Light of man's new day by living in that Light.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0301``–``0310`` (pp. 301–310) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_09>`_.

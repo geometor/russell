@@ -1,14 +1,16 @@
 :layout: book
 :order: 15
+:title: Lesson 15 — Man Must Know Man
 :canonical_id: Lesson 15
 :breadcrumb_title: Lesson 15
 :folio: 0138
 :folios: 0138, 0139, 0140, 0141, 0142, 0143, 0144, 0145, 0146, 0147, 0148
+:excerpt: Maps the mental and physical equators governing intensive thinking, vitality, and the true source of energy dividing God's one unconditioned Light into opposed lights.
 
 .. _hsc-lesson-15:
 
-Lesson 15: Man Must Know Man
-============================
+Lesson 15 — Man Must Know Man
+=============================
 
 There are many things which are not yet known about your Mind, your thinking and your body, which you should know. You have to live in a creative world as co-creator of it, and the more you know of how you create bodies with your thinking as Nature produces them, and the more you know about the principles which govern the creation of bodies the more you can control, not only your own body but your destiny.
 
@@ -210,3 +212,7 @@ From THE DIVINE ILIAD
    :align: center
 
    Archival Plate (``image035.gif``)
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0138``–``0148`` (pp. 138–148) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_04>`_.

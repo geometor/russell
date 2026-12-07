@@ -1,14 +1,16 @@
 :layout: book
 :order: 38
+:title: Lesson 38 — Spiritual Relations and the Relation of Man and Woman to Nature and to Each Other
 :canonical_id: Lesson 38
 :breadcrumb_title: Lesson 38
 :folio: 0348
 :folios: 0348, 0349, 0350, 0351, 0352, 0353
+:excerpt: Examines individual and mutual sources of power, balanced mating, and the ultimate spiritual purpose of men and women beyond purely sensory human relations.
 
 .. _hsc-lesson-38:
 
-Lesson 38: Spiritual Relations of Man, Woman and Nature
-=======================================================
+Lesson 38 — Spiritual Relations and the Relation of Man and Woman to Nature and to Each Other
+=============================================================================================
 
 We have talked of many things--many fundamental elements which constitute God's creating universe. The only purpose for writing even one line of these lessons is to give men and women a greater knowledge of:
 
@@ -147,3 +149,7 @@ We shall continue this thought into the next lesson to explain in greater detail
 Few people realize the multiplied power of a completely unified and balanced man and woman, nor is the scientific aspect of such a union even faintly understood. It is vitally important that it should be understood, for balanced mating is the most important element in everyone's life.
 
 Also we will scientifically explain the principle of thought communication with those who have "passed on".
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0348``–``0353`` (pp. 348–353) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_10>`_.

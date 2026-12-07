@@ -1,14 +1,16 @@
 :layout: book
 :order: 7
+:title: Lesson 7 — The Story of My Illumining
 :canonical_id: Lesson 7
 :breadcrumb_title: Lesson 7
 :folio: 0057
 :folios: 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071
+:excerpt: Walter Russell's autobiographical account of his childhood intimations and the thirty-nine-day Illumination of May–June 1921 into the Light of Cosmic Consciousness.
 
 .. _hsc-lesson-07:
 
-Lesson 7: The Story of My Illumining
-====================================
+Lesson 7 — The Story of My Illumining
+=====================================
 
 I
 ----
@@ -403,3 +405,7 @@ This principle can be well illustrated by group thinking, such as a meeting of d
 Try to develop the intense realization that if there is but the one universal Mind of God then YOU are that Mind, and YOUR thinking is God's thinking. Meditation will do that--and the more you meditate with God by taking all of your desires and problems to Him the more you will develop that oneness. Every meditation is a partial Illumination, for you cannot possibly open your Mind to God without God immediately responding.
 
 And above all things do not desire the full Illumination until, and unless it comes to you. It will come when you are ready for it and not before. Rejoice in every partial Illumination which you will always recognize by the ecstatic--or even joyous--feeling which inspiration always engenders.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0057``–``0071`` (pp. 57–71) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_02>`_.

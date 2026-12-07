@@ -1,14 +1,16 @@
 :layout: book
 :order: 18
+:title: Lesson 18 — First Steps Toward Explaining the Supreme Mystery of Life and Death
 :canonical_id: Lesson 18
 :breadcrumb_title: Lesson 18
 :folio: 0167
 :folios: 0167, 0168, 0169, 0170, 0171, 0172, 0173, 0174, 0175, 0176, 0177, 0178
+:excerpt: Demystifies life and death as opposite directions of wave-motion—centripetal generation and centrifugal radiation—eternally repeating bodies for an immortal Mind Self.
 
 .. _hsc-lesson-18:
 
-Lesson 18: First Steps Toward the Mystery of Life and Death
-===========================================================
+Lesson 18 — First Steps Toward Explaining the Supreme Mystery of Life and Death
+===============================================================================
 
 .. admonition:: GEOMETOR Revamped Cosmogony Plates
    :class: note
@@ -309,3 +311,7 @@ Meditate deeply upon this subject and you will find that there is no part of thi
 Nor is there a part of it that you could call its beginning or its end.
 
 Nor is the fulcrum which the tree used to extend itself into a tree any different from the fulcrum you use to extend yourself into a man. Nor are you freed from your roots underground because you can walk away from them, for you are as much bound to them as the tree is. We will talk about this in the next lesson.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0167``–``0178`` (pp. 167–178) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_05>`_.

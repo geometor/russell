@@ -1,14 +1,16 @@
 :layout: book
 :order: 46
+:title: Lesson 46 — As on Earth So Is It in Heaven
 :canonical_id: Lesson 46
 :breadcrumb_title: Lesson 46
 :folio: 0443
 :folios: 0443, 0444, 0445, 0446, 0447, 0448, 0449, 0450, 0451, 0452, 0453, 0454, 0455, 0456, 0457, 0458, 0459, 0460, 0461, 0462, 0463, 0464, 0465, 0466, 0467, 0468, 0469, 0470, 0471, 0472, 0473, 0474, 0475, 0476, 0477, 0478
+:excerpt: Unites forest and city life-cycles with stellar evolution, conical pressure magnets (Figs. 158–161), and spherical light-lenses forming planetary rings and systems (Figs. 170–172).
 
 .. _hsc-lesson-46:
 
-Lesson 46: As on Earth So Is It in Heaven
-=========================================
+Lesson 46 — As on Earth So Is It in Heaven
+==========================================
 
 .. admonition:: GEOMETOR Revamped Cosmogony Plates
    :class: note
@@ -647,3 +649,7 @@ One of the great unanswered questions of all time is the question of how the see
 The answer lies in this lesson just closed. God's bookkeeping and recording system lies within the inert gases. They are the libraries of all Cosmic records. The mechanics of making those records is the electric wave system of light projected through light-pressure lenses to make micro-cosmic film negatives which are Nature's prototypes of micro-film negatives made by man for recording his actions.
 
 The spherical and radial systems of curvature control the shape and form of every particle of growth which unfolds into any species of body into its proper pattern. Bear in mind, however, as we have before stated--that every creating thing which unfolds from its seed refolds back into its seed simultaneously. THUS IS GOD'S LAW ENDLESSLY FULFILLED.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0443``–``0478`` (pp. 443–478) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_12>`_.

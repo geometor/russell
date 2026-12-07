@@ -1,14 +1,16 @@
 :layout: book
 :order: 47
+:title: Lesson 47 — We Now Consider the Making of Matter
 :canonical_id: Lesson 47
 :breadcrumb_title: Lesson 47
 :folio: 0479
 :folios: 0479, 0480, 0481, 0482, 0483, 0484, 0485, 0486, 0487, 0488, 0489, 0490, 0491, 0492, 0493, 0494, 0495, 0496, 0497, 0498, 0499, 0500, 0501, 0502, 0503, 0504, 0505
+:excerpt: Climaxing synthesis of the nine-octave periodic table of elements (Figs. 177, 179–180), showing matter rising 90° from inert-gas rest planes through four tone-pairs and returning.
 
 .. _hsc-lesson-47:
 
-Lesson 47: We Now Consider the Making of Matter
-===============================================
+Lesson 47 — We Now Consider the Making of Matter
+================================================
 
 .. admonition:: GEOMETOR Revamped Cosmogony Plates
    :class: note
@@ -536,3 +538,7 @@ With this simple explanation of the greatest mystery of all mysteries which unti
 Where did that initial impulse come from and what is it?
 
 We shall answer that supreme question in the last lesson which has always been reserved in each unit of four as the answer to mystifying questions.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0479``–``0505`` (pp. 479–505) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_12>`_.

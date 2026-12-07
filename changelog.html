@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/russell/changelog.html" />
-  <meta name="description" content="Standardized the complete 519-scan Home Study Course archive (resources/home_study_course/folios/0001–0519) into the canonical flat Digital Scriptorium folio layer (519 Docutils-clean .rst, 519…" />
+  <meta name="description" content="Enforced 100% primary-source title parity across the 1950–1952 Swannanoa Home Study Course (book root, Prelude, all 12 Unit title leaves Unit 1 — Lessons 1, 2, 3, 4 through Unit 12 — Lessons…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="changelog — Walter &amp; Lao Russell • GEOMETOR" />
-  <meta property="og:description" content="Standardized the complete 519-scan Home Study Course archive (resources/home_study_course/folios/0001–0519) into the canonical flat Digital Scriptorium folio layer (519 Docutils-clean .rst, 519…" />
+  <meta property="og:description" content="Enforced 100% primary-source title parity across the 1950–1952 Swannanoa Home Study Course (book root, Prelude, all 12 Unit title leaves Unit 1 — Lessons 1, 2, 3, 4 through Unit 12 — Lessons…" />
   <meta property="og:url" content="https://geometor.github.io/russell/changelog.html" />
   <meta property="og:image" content="https://geometor.github.io/russell/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Walter &amp; Lao Russell — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="changelog — Walter &amp; Lao Russell • GEOMETOR" />
-  <meta name="twitter:description" content="Standardized the complete 519-scan Home Study Course archive (resources/home_study_course/folios/0001–0519) into the canonical flat Digital Scriptorium folio layer (519 Docutils-clean .rst, 519…" />
+  <meta name="twitter:description" content="Enforced 100% primary-source title parity across the 1950–1952 Swannanoa Home Study Course (book root, Prelude, all 12 Unit title leaves Unit 1 — Lessons 1, 2, 3, 4 through Unit 12 — Lessons…" />
   <meta name="twitter:image" content="https://geometor.github.io/russell/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Walter &amp; Lao Russell — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -102,7 +102,15 @@
         <section class="level-1" id="changelog">
         <h1>changelog<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
         <section class="level-2" id="id1">
-        <h2>0.3.0 (2026-12-05)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <h2>0.3.1 (2026-12-06)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p>Enforced 100% primary-source title parity across the 1950–1952 Swannanoa <em>Home Study Course</em> (book root, Prelude, all 12 Unit title leaves <code class="docutils literal notranslate"><span class="pre">Unit</span> <span class="pre">1</span> <span class="pre">—</span> <span class="pre">Lessons</span> <span class="pre">1,</span> <span class="pre">2,</span> <span class="pre">3,</span> <span class="pre">4</span></code> through <code class="docutils literal notranslate"><span class="pre">Unit</span> <span class="pre">12</span> <span class="pre">—</span> <span class="pre">Lessons</span> <span class="pre">45,</span> <span class="pre">46,</span> <span class="pre">47,</span> <span class="pre">48</span></code>, and all 48 Lessons including restoring unsubtitled <code class="docutils literal notranslate"><span class="pre">Lesson</span> <span class="pre">14</span></code> and <code class="docutils literal notranslate"><span class="pre">Lesson</span> <span class="pre">22</span></code> and stripping invented editorial subtitles and <code class="docutils literal notranslate"><span class="pre">(Part</span> <span class="pre">III)</span></code>–<code class="docutils literal notranslate"><span class="pre">(Part</span> <span class="pre">XI)</span></code> parentheticals), syncing all 517 content folios and <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>.</p></li>
+        <li><p>Added rich scannable <code class="docutils literal notranslate"><span class="pre">:excerpt:</span></code> cards across all 12 Units, Prelude, and 48 Lessons; authored all 13 bibliographic <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> files; upgraded <code class="docutils literal notranslate"><span class="pre">geometor.russell.assemble</span></code> to emit compact <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">container::</span> <span class="pre">provenance-colophon</span></code> via <code class="docutils literal notranslate"><span class="pre">render_provenance_colophon</span></code> across every container and leaf unit while preserving clean <code class="docutils literal notranslate"><span class="pre">docsrc/sources/</span></code> without legacy <code class="docutils literal notranslate"><span class="pre">_stats.rst.inc</span></code>.</p></li>
+        <li><p>Added <code class="docutils literal notranslate"><span class="pre">tests/test_title_parity.py</span></code> regression coverage verifying verbatim Swannanoa headings, colophons, and heading underline lengths.</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="id2">
+        <h2>0.3.0 (2026-12-05)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Standardized the complete 519-scan <em>Home Study Course</em> archive (<code class="docutils literal notranslate"><span class="pre">resources/home_study_course/folios/0001</span></code>–<code class="docutils literal notranslate"><span class="pre">0519</span></code>) into the canonical flat Digital Scriptorium folio layer (519 Docutils-clean <code class="docutils literal notranslate"><span class="pre">.rst</span></code>, 519 <code class="docutils literal notranslate"><span class="pre">.notes.rst</span></code>, 519 <code class="docutils literal notranslate"><span class="pre">.json</span></code> manifests, 33 NCC-calibrated <code class="docutils literal notranslate"><span class="pre">[x,</span> <span class="pre">y,</span> <span class="pre">w,</span> <span class="pre">h]</span></code> graphics including 28 <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs and 5 dark-mode archival plates), complete <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code> (13 collections, 49 units), and full <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">folio</span></code> side-by-side reviewability.</p></li>
         <li><p>Implemented deterministic Book Codex assembler (<code class="docutils literal notranslate"><span class="pre">geometor.russell.assemble</span></code>) compiling all 108 files of <code class="docutils literal notranslate"><span class="pre">docsrc/home_study_course/</span></code> strictly from <code class="docutils literal notranslate"><span class="pre">resources/home_study_course/</span></code> (leaving <code class="docutils literal notranslate"><span class="pre">docsrc/cosmogony/</span></code> and <code class="docutils literal notranslate"><span class="pre">docsrc/sources/</span></code> untouched) with cold-rebuild byte-for-byte parity tests (<code class="docutils literal notranslate"><span class="pre">tests/test_assemble.py</span></code>).</p></li>
@@ -110,26 +118,26 @@
         <li><p>Verified with <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span> <span class="pre">--check</span></code> (<code class="docutils literal notranslate"><span class="pre">diffs=[]</span></code>), <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">audit-book</span> <span class="pre">--strict</span></code> (<code class="docutils literal notranslate"><span class="pre">0</span></code> issues, <code class="docutils literal notranslate"><span class="pre">0</span></code> advisories), <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">folio-links</span></code> (<code class="docutils literal notranslate"><span class="pre">566/566</span></code> badges), <code class="docutils literal notranslate"><span class="pre">pytest</span></code> (15 passed), <code class="docutils literal notranslate"><span class="pre">ruff</span></code> (0 issues), and clean Sphinx build (0 warnings).</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id2">
-        <h2>0.2.4 (2026-12-01)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id3">
+        <h2>0.2.4 (2026-12-01)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Collections, Folio Badges &amp; Summaries</strong>: Migrated all 559 inline <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> directives to frontmatter <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> for bottom-bar folio badges, replaced contrived manual tables of contents on <code class="docutils literal notranslate"><span class="pre">home_study_course/index.rst</span></code> and <code class="docutils literal notranslate"><span class="pre">cosmogony/index.rst</span></code> with clean <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> navigation, removed duplicated <code class="docutils literal notranslate"><span class="pre">cosmogony/people/</span></code> and <code class="docutils literal notranslate"><span class="pre">cosmogony/bibliography.rst</span></code> apparatus, enriched chapter cards with curated <code class="docutils literal notranslate"><span class="pre">:excerpt:</span></code> and vector <code class="docutils literal notranslate"><span class="pre">:card_image:</span></code> metadata, and added analytical <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> pages across both books and all twelve parts.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id3">
-        <h2>0.2.3 (2026-11-15)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id4">
+        <h2>0.2.3 (2026-11-15)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Ensure canonical GEOMETOR <code class="docutils literal notranslate"><span class="pre">logo.png</span></code> and <code class="docutils literal notranslate"><span class="pre">favicon.ico</span></code> brand assets are provisioned in <code class="docutils literal notranslate"><span class="pre">docsrc/_static/</span></code> and rendered in site headers and browser tabs.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id4">
-        <h2>0.2.2 (2026-11-14)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id5">
+        <h2>0.2.2 (2026-11-14)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Standardized top-level <code class="docutils literal notranslate"><span class="pre">About</span></code> page (<code class="docutils literal notranslate"><span class="pre">docsrc/about/index.rst</span></code> promoted to top header <code class="docutils literal notranslate"><span class="pre">:order:</span> <span class="pre">10</span></code>) with the three-pillar GEOMETOR semantic-extraction mission and archival provenance; retired <code class="docutils literal notranslate"><span class="pre">docsrc/mission/</span></code> stubs cleanly into Home and <code class="docutils literal notranslate"><span class="pre">About</span></code>.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id5">
-        <h2>0.2.1 (2026-11-14)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id6">
+        <h2>0.2.1 (2026-11-14)<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Standardized Book Title Page with publication metadata, reading instructions, and structured navigation.</p></li>
         <li><p>Added top-level Header Navigation (<code class="docutils literal notranslate"><span class="pre">Book</span></code>, <code class="docutils literal notranslate"><span class="pre">People</span></code>, <code class="docutils literal notranslate"><span class="pre">Bibliography</span></code>, <code class="docutils literal notranslate"><span class="pre">Usage</span></code>) and dedicated Reader’s Guide (<code class="docutils literal notranslate"><span class="pre">docsrc/usage/</span></code>).</p></li>
@@ -137,14 +145,14 @@
         <li><p>Standardized structural section headings and terminology in English across codex indices.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id6">
-        <h2>0.2.0 (2026-11-11)<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id7">
+        <h2>0.2.0 (2026-11-11)<a class="headerlink" href="#id7" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Parametric 3D Cosmogony models, interactive codex viewer, and exporters.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id7">
-        <h2>0.1.0 (2026-10-31)<a class="headerlink" href="#id7" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id8">
+        <h2>0.1.0 (2026-10-31)<a class="headerlink" href="#id8" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Initialized <code class="docutils literal notranslate"><span class="pre">geometor/russell</span></code> repository and consolidated archival sources in <code class="docutils literal notranslate"><span class="pre">resources/home_study_course/</span></code> (48 structured XHTML lessons, 12 unit PDFs, 179 high-resolution extracted diagram plates, and compiled EPUB/PDF editions).</p></li>
         </ul>
@@ -191,6 +199,7 @@
       <h3>Types</h3>
       <ul>
         <li><a href="types/book.html">book</a></li>
+        <li><a href="types/notes.html">notes</a></li>
         <li><a href="types/person.html">person</a></li>
         <li><a href="types/reference.html">reference</a></li>
         <li><a href="types/source_record.html">source_record</a></li>
@@ -218,7 +227,7 @@
 
   <script src="_static/jquery.js?v=5d32c60e"></script>
   <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="_static/documentation_options.js?v=e259d695"></script>
+  <script src="_static/documentation_options.js?v=4621528c"></script>
   <script src="_static/doctools.js?v=fd6eb6e6"></script>
   <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="_static/js/collection_controls.js?v=aec22690"></script>

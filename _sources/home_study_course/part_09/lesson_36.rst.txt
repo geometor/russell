@@ -1,14 +1,16 @@
 :layout: book
 :order: 36
+:title: Lesson 36 — The Remedy for World Destruction and the Dawn of a New Day in Human Relations
 :canonical_id: Lesson 36
 :breadcrumb_title: Lesson 36
 :folio: 0320
 :folios: 0320, 0321, 0322, 0323, 0324, 0325, 0326, 0327, 0328, 0329, 0330, 0331, 0332, 0333, 0334, 0335, 0336, 0337, 0338, 0339, 0340
+:excerpt: Articulates the practical remedy for world crisis by replacing unethical taking with the inviolate Law of Unity and Brotherhood of Man in every human relation.
 
 .. _hsc-lesson-36:
 
-Lesson 36: Remedy for World Destruction & Dawn of a New Day
-===========================================================
+Lesson 36 — The Remedy for World Destruction and the Dawn of a New Day in Human Relations
+=========================================================================================
 
 "Despair is not thy lot, O man. Thy lot is happiness, which is even now in thee when thou knowest Me.
 
@@ -578,3 +580,7 @@ Walter and Lao Russell
 P. S. In our next unit of lessons we will continue the subject of Unit [8] but we know you will realize the urgent need for this special unit at this time.
 
 W. & L. R.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0320``–``0340`` (pp. 320–340) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_09>`_.

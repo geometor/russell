@@ -1,14 +1,16 @@
 :layout: book
 :order: 41
+:title: Lesson 41 — Prelude
 :canonical_id: Lesson 41
 :breadcrumb_title: Lesson 41
 :folio: 0374
 :folios: 0374, 0375, 0376, 0377, 0378, 0379, 0380, 0381, 0382, 0383, 0384, 0385
+:excerpt: Prelude to the cube-sphere wave-field: prepares students to comprehend the wave that manufactures spheres of matter within cubic wave-fields via simultaneous action-reaction.
 
 .. _hsc-lesson-41:
 
-Lesson 41: Prelude to the Cube-Sphere Wave-Field
-================================================
+Lesson 41 — Prelude
+===================
 
 The goal of man is Cosmic Conscious Self-awareness--which is God-awareness.
 
@@ -234,3 +236,7 @@ This means that with any mismatings there is always a residue of unbalance--alwa
 With the knowledge herein set down one may be enabled to use better judgment in the choosing of a mate by letting his heart influence his decision rather than any one of the many motives people have for choosing mates.
 
 The more you can find in a mate which is like yourself the more each of you will find balance in each other, for the saying that one should seek his opposite in mating is not true to Natural law. In Nature like seels like everywhere--NOT opposites.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0374``–``0385`` (pp. 374–385) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_11>`_.

@@ -1,14 +1,16 @@
 :layout: book
 :order: 32
+:title: Lesson 32 — Answers to Students' Questions
 :canonical_id: Lesson 32
 :breadcrumb_title: Lesson 32
 :folio: 0290
 :folios: 0290, 0291, 0292, 0293, 0294, 0295
+:excerpt: Answers Unit 8 student questions on life, death, why past-life non-essentials are not recalled, and how God's seed-recording system preserves essential body memory.
 
 .. _hsc-lesson-32:
 
-Lesson 32: Answers to Students' Questions (Part VIII)
-=====================================================
+Lesson 32 — Answers to Students' Questions
+==========================================
 
 At long last we are now enabled to answer the heretofore unanswerable questions concerning life, death, and what happens after, both as to body and person. Many such questions have been in our files for a long time--not because they could not be answered, but because the answers could not be understood.
 
@@ -161,3 +163,7 @@ Every moment of our lives is given to our work and your joy is our joy for witho
 Always beloved friends,
 
 Devotedly your Lao Russell
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0290``–``0295`` (pp. 290–295) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_08>`_.

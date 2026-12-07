@@ -95,12 +95,16 @@
         <p>Compiles 100% of the <em>Home Study Course</em> Book Codex under <code class="docutils literal notranslate"><span class="pre">docsrc/home_study_course/</span></code>
         directly from <code class="docutils literal notranslate"><span class="pre">resources/home_study_course/</span></code> on every <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> invocation:</p>
         <ul class="simple">
-        <li><p>Book Root and all 12 Part <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> containers compiled declaratively from
+        <li><p>Book Root and all 12 Unit <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> containers compiled declaratively from
         <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code> via <code class="docutils literal notranslate"><span class="pre">sync_collection_containers</span></code></p></li>
-        <li><p>All 13 curated analytical summaries (Book Root + Parts I–XII) compiled deterministically
+        <li><p>All 13 curated analytical summaries (Book Root + Units 1–12) compiled deterministically
         from <code class="docutils literal notranslate"><span class="pre">resources/home_study_course/summaries/</span></code></p></li>
+        <li><p>All 13 scholarly notes &amp; archival provenance files (Book Root + Units 1–12) compiled
+        deterministically from <code class="docutils literal notranslate"><span class="pre">resources/home_study_course/notes/</span></code> with compact zero-table
+        GitHub provenance colophons rendered via <code class="docutils literal notranslate"><span class="pre">render_provenance_colophon</span></code></p></li>
         <li><p>Prelude and all 48 Lessons compiled directly from the 519-folio flat witness layer under
         <code class="docutils literal notranslate"><span class="pre">resources/home_study_course/folios/</span></code>, healing cross-folio paragraph continuations cleanly,
+        appending compact <code class="docutils literal notranslate"><span class="pre">render_provenance_colophon</span></code> archival attribution across every unit,
         syncing all 28 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs and 5 archival halftone/chalkboard plates
         (inverting monochrome white-ground plates cleanly for dark mode), and pruning superseded
         routine diagram <code class="docutils literal notranslate"><span class="pre">.g*.png</span></code> copies from <code class="docutils literal notranslate"><span class="pre">docsrc/home_study_course/</span></code> while preserving them
@@ -265,6 +269,7 @@
       <h3>Types</h3>
       <ul>
         <li><a href="../../../../../types/book.html">book</a></li>
+        <li><a href="../../../../../types/notes.html">notes</a></li>
         <li><a href="../../../../../types/person.html">person</a></li>
         <li><a href="../../../../../types/reference.html">reference</a></li>
         <li><a href="../../../../../types/source_record.html">source_record</a></li>
@@ -292,7 +297,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=e259d695"></script>
+  <script src="../../../../../_static/documentation_options.js?v=4621528c"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
