@@ -4,7 +4,7 @@
 :language: en
 :kind: plate
 :status: ok
-:title: Lesson 43: The Four-Dimensional Cube-Sphere of Curved Motion — Folio 0411
+:title: Lesson 43 — We Continue the Cube-Sphere of the Four Dimensional Universe of Time and Curved Motion — Folio 0411
 
 .. figure:: /_static/plates/image073.gif
    :align: center

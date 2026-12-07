@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0481
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0481
 :continues_prev: true
 
 vibrating light-waves extended to the atom, planet or butterfly in the same manner as they are extended to man.

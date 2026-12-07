@@ -7,7 +7,7 @@ Folio 0434 Editorial Notes
 :kind: body
 :unit: part_12/lesson_45
 
-Transcribed text folio for Lesson 45: Prelude to the Last Four Lessons.
+Transcribed text folio for Lesson 45 — Prelude to Last Four Lessons.
 
 - Mapped unit: ``part_12/lesson_45``
 - Calibrated vector graphic: ``0434.g1.svg`` (archival crop ``0434.g1.png``, bbox ``[520, 332, 1412, 1872]``, ``publish_png: false``).

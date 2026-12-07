@@ -7,7 +7,7 @@ Folio 0249 Editorial Notes
 :kind: body
 :unit: part_07/lesson_27
 
-Transcribed text folio for Lesson 27: Preface to Vibration, Nebulae & Faith.
+Transcribed text folio for Lesson 27 — Preface.
 
 - Mapped unit: ``part_07/lesson_27``
 - Calibrated vector graphic: ``0249.g1.svg`` (archival crop ``0249.g1.png``, bbox ``[568, 320, 728, 971]``, ``publish_png: false``).

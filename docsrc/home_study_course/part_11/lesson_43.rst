@@ -1,14 +1,16 @@
 :layout: book
 :order: 43
+:title: Lesson 43 — We Continue the Cube-Sphere of the Four Dimensional Universe of Time and Curved Motion
 :canonical_id: Lesson 43
 :breadcrumb_title: Lesson 43
 :folio: 0404
 :folios: 0404, 0405, 0406, 0407, 0408, 0409, 0410, 0411, 0412, 0413, 0414, 0415, 0416, 0417
+:excerpt: Reveals substance, time, and dimension as cinematic projections of vibrating two-way wave motion within the nine-equator cube-sphere octave formula.
 
 .. _hsc-lesson-43:
 
-Lesson 43: The Four-Dimensional Cube-Sphere of Curved Motion
-============================================================
+Lesson 43 — We Continue the Cube-Sphere of the Four Dimensional Universe of Time and Curved Motion
+==================================================================================================
 
 .. admonition:: GEOMETOR Revamped Cosmogony Plates
    :class: note
@@ -286,3 +288,7 @@ When earth gives vapors to the heavens, the heavens multiply the vapors into rai
 THE TREASURY OF HIM WHO GIVES FOR THE GOOD OF THE PEOPLE OF EARTH
 
 WILL ALWAYS BE FILLED TO OVERFLOWING BY THE PEOPLE OF EARTH TO WHOM IT IS GIVEN. BUT HE WHO LOCKETH THE DOOR OF HIS TREASURY FOR HIS OWN USE ALONE SHALL SOON FIND IT EMPTY. THIS IS LAW, UNFAILING AND INEXORABLE LAW--THE UNIVERSAL LAW OF LOVE.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0404``–``0417`` (pp. 404–417) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_11>`_.

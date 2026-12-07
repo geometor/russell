@@ -1,14 +1,16 @@
 :layout: book
 :order: 26
+:title: Lesson 26 — Sound, Silence and Wave-Vibrations
 :canonical_id: Lesson 26
 :breadcrumb_title: Lesson 26
 :folio: 0238
 :folios: 0238, 0239, 0240, 0241, 0242
+:excerpt: Illustrates thought-wave vibrations through a vibrating harp string emerging from and returning to silence, paralleling centripetal life and centrifugal death.
 
 .. _hsc-lesson-26:
 
-Lesson 26: Sound, Silence and Wave-Vibrations
-=============================================
+Lesson 26 — Sound, Silence and Wave-Vibrations
+==============================================
 
 We will again consider the making of bodies which appear and disappear to LIVE and DIE from another point of view. Let me recall, as heretofore stated, that all that God does is to make bodies to manifest His all-knowing. Also I stated that that is all you likewise do.
 
@@ -93,3 +95,7 @@ That is the way Cosmic Man of tomorrow will think of himself. That is the way I 
 When your desires are for the WHOLE--and when you know that you are the WHOLE--then only are you STRONG.
 
 A new race of men are coming into Being--a race of men who will be STRONG through having learned how to lose their bodies to find their Soul in the Universal Soul.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0238``–``0242`` (pp. 238–242) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_07>`_.

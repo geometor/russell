@@ -1,14 +1,16 @@
 :layout: book
 :order: 29
+:title: Lesson 29 — The Spiritual Significance of Electric Polarity
 :canonical_id: Lesson 29
 :breadcrumb_title: Lesson 29
 :folio: 0265
 :folios: 0265, 0266, 0267, 0268, 0269, 0270, 0271, 0272, 0273, 0274, 0275
+:excerpt: Explains why God divides thinking into oppositely polarized mates—to manifest Oneness, Unity, and Balance through universal giving and regiving under the Law of Love.
 
 .. _hsc-lesson-29:
 
-Lesson 29: The Spiritual Significance of Electric Polarity
-==========================================================
+Lesson 29 — The Spiritual Significance of Electric Polarity
+===========================================================
 
 We have progressed to a point where you can now comprehend why God divided His thinking into pairs of opposite electrical mates to make two polarized units of every creating thing, whether mineral, vegetable or animal. What was God's purpose in creating your polarized body?
 
@@ -218,3 +220,7 @@ CONCLUSION
 When we give anything to anybody, we are prone to think that we are that much poorer because we have less than we had. That which we have given leaves us minus just so much. Just so long as we think that way we have not learned the great lesson of Nature which enriches itself ONLY by giving.
 
 When the heavens withhold rains from Earth to give it life the resultant desert has naught to give to the heavens, so both are impoverished. But when a man gives to mankind of his Self, asking naught, nor having an expectant motive for giving, such a man is enriched by that which he has given, for the law of love, as manifested in balanced interchange, is as absolute as that light shone into a mirror will regive equally of that which has been extended to it.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0265``–``0275`` (pp. 265–275) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_08>`_.

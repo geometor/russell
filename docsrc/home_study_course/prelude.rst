@@ -1,17 +1,18 @@
 :layout: book
 :order: 0
+:title: Prelude to Intimate Home Study Course of Universal Law, Natural Science and Philosophy
 :canonical_id: Prelude
 :breadcrumb_title: Prelude
 :folio: 0003
 :folios: 0003, 0004, 0005, 0006
-:excerpt: Opening address of Walter and Lao Russell introducing the twelve-unit Intimate Home Study Course on universal law and natural science.
+:excerpt: Opening address of Walter Russell introducing his 1921 illumination, critique of one-way thermodynamics, and the twofold purpose of the twelve-unit Home Study Course.
 :card_image: 0002.g1.svg
 :media_style: vector
 
 .. _hsc-prelude:
 
-Prelude: Intimate Home Study Course
-===================================
+Prelude to Intimate Home Study Course of Universal Law, Natural Science and Philosophy
+======================================================================================
 
 These lessons are for the purpose of revealing the nature of God and verifying His Presence as the One Universal Being, through the gradual unfolding of the secret processes of Creation which have until now been unknown to man.
 
@@ -64,3 +65,7 @@ This solution of the seemingly unfathomable mystery of Creator and Creation fulf
 It is my hope that each reader will so clearly comprehend each part of this whole picture of God's cosmic plan that each one can so put them together in his comprehension that he too may vision the many parts as One Whole. He who can so strongly see the Oneness of all the seeming many parts of God's plan may make of his own life a divine extension of that One and thus become master Creator of his own creating universe.
 
 Walter Russell, Sc. D.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0003``–``0006`` (pp. 3–6) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course>`_.

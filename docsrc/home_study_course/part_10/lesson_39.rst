@@ -1,14 +1,16 @@
 :layout: book
 :order: 39
+:title: Lesson 39 — Reincarnation Continued: Through Cosmic Knowing We Multiply Ourselves into Transcendent Beings
 :canonical_id: Lesson 39
 :breadcrumb_title: Lesson 39
 :folio: 0354
 :folios: 0354, 0355, 0356, 0357, 0358, 0359, 0360, 0361, 0362, 0363, 0364, 0365, 0366, 0367
+:excerpt: Details four avenues by which humanity multiplies perception, balances concentration with decentration, harmonizes mating, and awakens direct causal knowing.
 
 .. _hsc-lesson-39:
 
-Lesson 39: Multiplication into Transcendent Beings
-==================================================
+Lesson 39 — Reincarnation Continued: Through Cosmic Knowing We Multiply Ourselves into Transcendent Beings
+==========================================================================================================
 
 The human race is slowly unfolding from a primitive, physical existence to a divine spiritual one. The stages of our unfolding begin with a limited range of body sensing, and end with an unlimited range of Mind-knowing.
 
@@ -239,3 +241,7 @@ The next lesson will expand this idea more fully, but we can go no further now u
 This mystery will be unfolded in lessons 41, 42, and 43, together with the secret of how positive and negative light turn inside-out and outside-in to radiate and gravitate light from zero to incandescence and back to zero.
 
 In the meantime study these six pages of drawings carefully, for in them is the basis of all the arts and sciences of man.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0354``–``0367`` (pp. 354–367) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_10>`_.

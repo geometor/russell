@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.3.1 (2026-12-06)
+------------------
+
+- Enforced 100% primary-source title parity across the 1950–1952 Swannanoa *Home Study Course* (book root, Prelude, all 12 Unit title leaves ``Unit 1 — Lessons 1, 2, 3, 4`` through ``Unit 12 — Lessons 45, 46, 47, 48``, and all 48 Lessons including restoring unsubtitled ``Lesson 14`` and ``Lesson 22`` and stripping invented editorial subtitles and ``(Part III)``–``(Part XI)`` parentheticals), syncing all 517 content folios and ``structure_map.json``.
+- Added rich scannable ``:excerpt:`` cards across all 12 Units, Prelude, and 48 Lessons; authored all 13 bibliographic ``notes.rst`` files; upgraded ``geometor.russell.assemble`` to emit compact ``.. container:: provenance-colophon`` via ``render_provenance_colophon`` across every container and leaf unit while preserving clean ``docsrc/sources/`` without legacy ``_stats.rst.inc``.
+- Added ``tests/test_title_parity.py`` regression coverage verifying verbatim Swannanoa headings, colophons, and heading underline lengths.
+
 0.3.0 (2026-12-05)
 ------------------
 

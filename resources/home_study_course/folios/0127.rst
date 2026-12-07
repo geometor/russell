@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 14: How Bodies Are Made and Balanced — Folio 0127
+:title: Lesson 14 — Folio 0127
 
 Once again I must talk to you as simply as though you were small children, for any thinking which is new MUST be presented simply.
 

@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 7: The Story of My Illumining — Folio 0066
+:title: Lesson 7 — The Story of My Illumining — Folio 0066
 :continues_prev: true
 
 from the sensations induced by the electric thinking of Mind from which bodies appear, disappear and reappear in endless sequence.

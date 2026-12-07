@@ -1,14 +1,16 @@
 :layout: book
 :order: 28
+:title: Lesson 28 — Questions Concerning Faith, Belief and Faith Healing
 :canonical_id: Lesson 28
 :breadcrumb_title: Lesson 28
 :folio: 0252
 :folios: 0252, 0253, 0254, 0255, 0256, 0257, 0258, 0259, 0260, 0261, 0262, 0263, 0264
+:excerpt: Distinguishes blind belief and miraculous intercession from scientific knowledge of Natural Law, showing how joyous polarizing thought heals depolarizing bodily conditions.
 
 .. _hsc-lesson-28:
 
-Lesson 28: Questions on Faith, Belief and Faith Healing
-=======================================================
+Lesson 28 — Questions Concerning Faith, Belief and Faith Healing
+================================================================
 
 So many questions have come to us from various sources which are so unlike the workings of Natural Law and God's ways of working that they might appropriately belong to the Middle Ages.
 
@@ -325,3 +327,7 @@ With our deepest love to you,
 I am Sincerely yours,
 
 Walter Russell, Sc. D.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0252``–``0264`` (pp. 252–264) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_07>`_.

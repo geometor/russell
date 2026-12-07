@@ -1,14 +1,16 @@
 :layout: book
 :order: 24
+:title: Lesson 24 — Questions from Students
 :canonical_id: Lesson 24
 :breadcrumb_title: Lesson 24
 :folio: 0223
 :folios: 0223, 0224, 0225, 0226, 0227, 0228, 0229, 0230, 0231, 0232
+:excerpt: Addresses Unit 6 student questions centered on personal frustration and achievement, illustrating how living the Law of Love brings unforced abundance and fulfillment.
 
 .. _hsc-lesson-24:
 
-Lesson 24: Questions from Students (Part VI)
-============================================
+Lesson 24 — Questions from Students
+===================================
 
 The few questions that filter in from the many students are proof that so many of you are finding that "All questions are answerable in the Light". Further proof that substantiates this is to be found in quotations from glorious letters from students who write in effect: "There was a question I planned sending in but I did as you suggest and meditated upon it within myself. The next day I discovered I KNEW the answer and now it is as clear as crystal". Over and over again we read in your letters HOW questions were answered from WITHIN, and we are made happy--very happy--for we know that this means our beloved students are unfolding in the Light of all-knowing.
 
@@ -257,3 +259,7 @@ Do know that our love is with you, step by step. Go forward with courage, knowin
 My love always,
 
 Lao Russell
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0223``–``0232`` (pp. 223–232) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_06>`_.

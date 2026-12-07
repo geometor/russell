@@ -1,14 +1,16 @@
 :layout: book
 :order: 44
+:title: Lesson 44 — Answers to Students' Questions
 :canonical_id: Lesson 44
 :breadcrumb_title: Lesson 44
 :folio: 0418
 :folios: 0418, 0419, 0420, 0421, 0422, 0423, 0424, 0425, 0426, 0427
+:excerpt: Answers scientific Unit 11 student questions on how electric poles repel rather than attract during both polarization and depolarization cycles.
 
 .. _hsc-lesson-44:
 
-Lesson 44: Answers to Students' Questions (Part XI)
-===================================================
+Lesson 44 — Answers to Students' Questions
+==========================================
 
 We find it very surprising, as well as gratifying, to find that the questions which students are asking are becoming fewer as their knowledge increases, and are becoming more and more scientific and philosophical rather than metaphysical as they were in the beginning.
 
@@ -186,3 +188,7 @@ If what is herein written will help you to increase your own Cosmic awareness fo
 Our loving thoughts to you always, especially now because of having reached the last lesson of this Course.
 
 Sincerely yours, Walter Russell
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0418``–``0427`` (pp. 418–427) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_11>`_.

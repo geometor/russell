@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 22: Knowledge Makes You the Master of Matter — Folio 0214
+:title: Lesson 22 — Folio 0214
 
 TO CONTROL MATTER--FIRST CONTROL SELF
 -------------------------------------

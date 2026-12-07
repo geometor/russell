@@ -1,14 +1,16 @@
 :layout: book
 :order: 42
+:title: Lesson 42 — One More Step Toward Building the Cube-Sphere Wave-Field
 :canonical_id: Lesson 42
 :breadcrumb_title: Lesson 42
 :folio: 0386
 :folios: 0386, 0387, 0388, 0389, 0390, 0391, 0392, 0393, 0394, 0395, 0396, 0397, 0398, 0399, 0400, 0401, 0402, 0403
+:excerpt: Clarifies curved motion versus still zero-curvature space through six bounding cube mirrors and three inner orthogonal mirrors, plus gyroscopic winding to true spheres.
 
 .. _hsc-lesson-42:
 
-Lesson 42: Building the Cube-Sphere Wave-Field
-==============================================
+Lesson 42 — One More Step Toward Building the Cube-Sphere Wave-Field
+====================================================================
 
 .. admonition:: GEOMETOR Revamped Cosmogony Plates
    :class: note
@@ -384,3 +386,7 @@ Therefore, we again say to you that the measure of your power to find happiness,
 .. picture:: 0403.g1.svg
    :alt: Figure 104 — Centripetal and Centrifugal Spiral Cones
    :caption: Figure 104 — Centripetal and Centrifugal Spiral Cones (Folio 0403) — Interactive Vector
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0386``–``0403`` (pp. 386–403) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_11>`_.

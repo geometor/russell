@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 24: Questions from Students (Part VI) — Folio 0226
+:title: Lesson 24 — Questions from Students — Folio 0226
 
 Everyone knows that story of my bellboy career, told by Glenn Clark in his marvellous little biography of my life, the story of my desire to be the best bellboy ever known, the only bellboy who never accepted a tip and joyfully gave much more service than was expected.
 

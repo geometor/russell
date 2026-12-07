@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 7: The Story of My Illumining — Folio 0070
+:title: Lesson 7 — The Story of My Illumining — Folio 0070
 
 "Love thy brother as thyself. Serve thy brother before thyself. Lift high thy brother, lift him to high pinnacles, for thy brother is thyself.
 

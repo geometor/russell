@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 12: Answers to Students' Questions (Part III) — Folio 0119
+:title: Lesson 12 — Answers to Students' Questions — Folio 0119
 :continues_prev: true
 
 been made because of motives other than need for mutual balance in all things, have crept in.

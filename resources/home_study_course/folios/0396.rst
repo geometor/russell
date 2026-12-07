@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 42: Building the Cube-Sphere Wave-Field — Folio 0396
+:title: Lesson 42 — One More Step Toward Building the Cube-Sphere Wave-Field — Folio 0396
 
 Constantly remind yourself of the fact that the continuance of every body, both visible and invisible--gravitative or radiative--positive or negative--is dependent upon receiving a continuous supply of that half of itself which is on the other side of a dividing equator.
 

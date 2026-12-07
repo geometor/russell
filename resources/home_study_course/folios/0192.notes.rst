@@ -7,7 +7,7 @@ Folio 0192 Editorial Notes
 :kind: body
 :unit: part_05/lesson_20
 
-Transcribed text folio for Lesson 20: Students' Deeper Questions Answered.
+Transcribed text folio for Lesson 20 — Students' Deeper Questions Answered.
 
 - Mapped unit: ``part_05/lesson_20``
 - Continuity: opening paragraph continues from previous folio.

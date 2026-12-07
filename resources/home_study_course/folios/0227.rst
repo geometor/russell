@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 24: Questions from Students (Part VI) — Folio 0227
+:title: Lesson 24 — Questions from Students — Folio 0227
 :continues_prev: true
 
 Mark Twain, and visiting literateurs of note, such as Yeats, Sir Conan Doyle, Kipling, Rabindranath Tagore, Sir Oliver Lodge and hosts of others.

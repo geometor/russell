@@ -1,14 +1,16 @@
 :layout: book
 :order: 2
+:title: Lesson 2 — Continuation of Meditation Scientifically Explained: Further Considering Technique
 :canonical_id: Lesson 2
 :breadcrumb_title: Lesson 2
 :folio: 0015
 :folios: 0015, 0016, 0017, 0018, 0019, 0020
+:excerpt: Meditation technique and creative consciousness: distinguishes mechanical skill from Soul-inspired artistry, continuous communion, and rhythmic balanced interchange.
 
 .. _hsc-lesson-02:
 
-Lesson 2: Meditation Technique & Creative Consciousness
-=======================================================
+Lesson 2 — Continuation of Meditation Scientifically Explained: Further Considering Technique
+=============================================================================================
 
 There is much confusion regarding the relation of an inspired idea to the technique of its expression. Thousands of times I have heard people say, "I could never be an artist for I could not even draw a straight line". For this reason I would like to expand what I said in our first lesson regarding this relationship.
 
@@ -145,3 +147,7 @@ The most wonderful thing about it is that God will give you whatever you ask, fu
 Balance your desires, therefore, and their fulfillment will, likewise, be balanced.
 
 Communion with God in meditation will not only mould your desires in harmony with divine law but will give you knowledge of the nature of God which will become your nature. To the extent that you reflect God's nature your desires will also reflect God's nature.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0015``–``0020`` (pp. 15–20) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_01>`_.

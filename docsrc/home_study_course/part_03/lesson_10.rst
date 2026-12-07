@@ -1,14 +1,16 @@
 :layout: book
 :order: 10
+:title: Lesson 10 — This Sexed Electric Universe
 :canonical_id: Lesson 10
 :breadcrumb_title: Lesson 10
 :folio: 0090
 :folios: 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099
+:excerpt: Frames sex universally as rhythmic interchange between pairs of oppositely polarized conditions across matter, energy, growth, electricity, and human relations.
 
 .. _hsc-lesson-10:
 
-Lesson 10: This Sexed Electric Universe
-=======================================
+Lesson 10 — This Sexed Electric Universe
+========================================
 
 The time has now come when we must utterly transform our primitive world thinking in respect to practically every one of the great elements which constitute the basis of our human relations, our sciences, philosophies and religions.
 
@@ -183,3 +185,7 @@ Figures 12 & 13 are examples of orderly balanced concentration and decentration 
 Fig. 14
 
 Excellent example of vagueness and indecision recorded in Nature. Everywhere in Nature the vagueness and weakness of nebulous, negative thinking and unbalanced interchange between unbalanced mates is recorded in every cell of matter which composes every body or any mass. This record of nebulous interchange between opposite conditions of concentration and decentration is as evident in the unstable chemical elements and compounds, as it is in the masses of weak, unstable humans who follow leaders and have no ability to make decisions of their own.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0090``–``0099`` (pp. 90–99) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_03>`_.

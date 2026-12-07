@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 25: We Still Search for Simplicity — Folio 0234
+:title: Lesson 25 — We Still Search for Simplicity — Folio 0234
 
 No matter how simple your words are you would find it very difficult to make that thing which is so simple to you seem simple to him. You would find yourself using the simplest kind of words as though you were talking to a child.
 

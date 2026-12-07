@@ -4,7 +4,7 @@
 :language: en
 :kind: plate
 :status: ok
-:title: Lesson 29: The Spiritual Significance of Electric Polarity — Folio 0272
+:title: Lesson 29 — The Spiritual Significance of Electric Polarity — Folio 0272
 
 .. figure:: /_static/plates/image054.gif
    :align: center

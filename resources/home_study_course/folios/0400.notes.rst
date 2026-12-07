@@ -7,7 +7,7 @@ Folio 0400 Editorial Notes
 :kind: body
 :unit: part_11/lesson_42
 
-Transcribed text folio for Lesson 42: Building the Cube-Sphere Wave-Field.
+Transcribed text folio for Lesson 42 — One More Step Toward Building the Cube-Sphere Wave-Field.
 
 - Mapped unit: ``part_11/lesson_42``
 - Calibrated vector graphic: ``0400.g1.svg`` (archival crop ``0400.g1.png``, bbox ``[528, 344, 1504, 2096]``, ``publish_png: false``).

@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 15: Man Must Know Man — Folio 0142
+:title: Lesson 15 — Man Must Know Man — Folio 0142
 
 The energy which motivates the universal pump is neither heat, cold, compression, expansion, gravitation of radiation, for these are all effects of energy,--but they are not energy.
 

@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 12: Answers to Students' Questions (Part III) — Folio 0112
+:title: Lesson 12 — Answers to Students' Questions — Folio 0112
 :continues_prev: true
 
 The compressive direction concentrates to form bodies, while the expansive direction dissolves them.

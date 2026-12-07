@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 44: Answers to Students' Questions (Part XI) — Folio 0420
+:title: Lesson 44 — Answers to Students' Questions — Folio 0420
 
 .. figure:: /_static/plates/image076.gif
    :align: center

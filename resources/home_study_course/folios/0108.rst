@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 11: How to Think — Thinking Scientifically Explained — Folio 0108
+:title: Lesson 11 — How to Think: Thinking Scientifically Explained — Folio 0108
 
 The truth is that the reaction to every action takes place simultaneously--then both are simultaneously repeated afterward.
 

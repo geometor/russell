@@ -7,7 +7,7 @@ Folio 0097 Editorial Notes
 :kind: plate
 :unit: part_03/lesson_10
 
-Standalone archival plate scan for Lesson 10: This Sexed Electric Universe.
+Standalone archival plate scan for Lesson 10 — This Sexed Electric Universe.
 
 - Mapped unit: ``part_03/lesson_10``
 - Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

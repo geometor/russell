@@ -1,14 +1,16 @@
 :layout: book
 :order: 12
+:title: Lesson 12 — Answers to Students' Questions
 :canonical_id: Lesson 12
 :breadcrumb_title: Lesson 12
 :folio: 0109
 :folios: 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0118, 0119, 0120
+:excerpt: Applies the principle of balance in cause rather than effect to answer Unit 3 student questions on individual Soul, Universal Soul, and cosmic bookkeeping.
 
 .. _hsc-lesson-12:
 
-Lesson 12: Answers to Students' Questions (Part III)
-====================================================
+Lesson 12 — Answers to Students' Questions
+==========================================
 
 "ALL QUESTIONS ARE ANSWERABLE IN LIGHT. THOU ART LIGHT, THOU CAN'ST ANSWER THEM."
 
@@ -305,3 +307,7 @@ Walter Russell
 P.S. Please remember that BALANCE is the very foundation of Creation, as it is also Y O U R foundation. The next group of lessons will fully explain how the thought bodies of all your ideas are founded upon that fulcrum of the universe.
 
 W.R.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0109``–``0120`` (pp. 109–120) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_03>`_.

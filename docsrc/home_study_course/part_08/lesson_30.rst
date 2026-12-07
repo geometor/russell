@@ -1,14 +1,16 @@
 :layout: book
 :order: 30
+:title: Lesson 30 — Reincarnation
 :canonical_id: Lesson 30
 :breadcrumb_title: Lesson 30
 :folio: 0276
 :folios: 0276, 0277, 0278, 0279, 0280, 0281
+:excerpt: Introduces reincarnation scientifically through the evaporation and condensation of water, demonstrating that disappearing visible bodies persist in invisible wave counterparts.
 
 .. _hsc-lesson-30:
 
-Lesson 30: Reincarnation
-========================
+Lesson 30 — Reincarnation
+=========================
 
 We now approach the most difficult of all subjects, the idea of reincarnation. Reincarnation is difficult to explain to people of this age because the concepts of this age in the unfolding of man are still too primitive for anyone to comprehend many facts of Nature which are beyond their limited range of sensing. That extremely limited range of sensing of this early stage of man's unfolding is his great handicap to comprehension of this principle.
 
@@ -168,3 +170,7 @@ Let me recall God's words, in reference to this thought, as written in His Messa
 As these following lessons unfold you will more and more comprehend the portentous meanings of those lines of His Message.
 
 Walter Russell, Sc. D.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0276``–``0281`` (pp. 276–281) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_08>`_.

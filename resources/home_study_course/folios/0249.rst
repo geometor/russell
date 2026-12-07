@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 27: Preface to Vibration, Nebulae & Faith — Folio 0249
+:title: Lesson 27 — Preface — Folio 0249
 
 .. figure:: /_static/plates/image051.gif
    :align: center

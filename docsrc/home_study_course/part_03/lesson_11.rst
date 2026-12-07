@@ -1,13 +1,15 @@
 :layout: book
 :order: 11
+:title: Lesson 11 — How to Think: Thinking Scientifically Explained
 :canonical_id: Lesson 11
 :breadcrumb_title: Lesson 11
 :folio: 0100
 :folios: 0100, 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108
+:excerpt: Explains thought-wave mechanics—how knowing translates through concentrative and decentrative thinking into balanced thought-bodies and physical effects.
 
 .. _hsc-lesson-11:
 
-Lesson 11: How to Think — Thinking Scientifically Explained
+Lesson 11 — How to Think: Thinking Scientifically Explained
 ===========================================================
 
 As a prelude to the following lessons I would like to impress upon you the fact that this is a thought-wave universe. All matter and masses of matter are the bodies of thought.
@@ -244,3 +246,7 @@ You cannot add one milligram to this universe, nor to yourself, although you can
 THIS IS A ZERO UNIVERSE OF LIGHT AT HEST WHICH CANNOT BE DIVIDED, NOR CAN ITS ZERO BE EXCEEDED.
 
 THAT ZERO IS THE LIGHT OF YOUR MIND--WHICH IS GOD'S MIND. BEYOND IT THERE IS NOTHING. THE LIGHT OF LOVE IS ALL THAT IS.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0100``–``0108`` (pp. 100–108) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_03>`_.

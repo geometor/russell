@@ -1,14 +1,16 @@
 :layout: book
 :order: 8
+:title: Lesson 8 — Questions and Answers Concerning Meditation, Prayer and Cosmic Consciousness
 :canonical_id: Lesson 8
 :breadcrumb_title: Lesson 8
 :folio: 0072
 :folios: 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080
+:excerpt: Student questions and answers addressing practical obstacles in achieving mental stillness, sustaining communion in daily life, and unfolding cosmic consciousness.
 
 .. _hsc-lesson-08:
 
-Lesson 8: Questions on Meditation, Prayer & Cosmic Consciousness
-================================================================
+Lesson 8 — Questions and Answers Concerning Meditation, Prayer and Cosmic Consciousness
+=======================================================================================
 
 How often I have told you that the greatest miracle which can happen to you is the discovery of your immortal Self. I would say that again and again for a thousand times.
 
@@ -231,3 +233,7 @@ Our love to you,
 Sincerely yours,
 
 Lao Russell
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0072``–``0080`` (pp. 72–80) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_02>`_.

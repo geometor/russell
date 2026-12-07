@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 34: The Rise and Fall of Man — Folio 0309
+:title: Lesson 34 — The Rise and Fall of Man — Folio 0309
 
 THE GREAT UNLEARNED LESSON
 --------------------------

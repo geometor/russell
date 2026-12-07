@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 32: Answers to Students' Questions (Part VIII) — Folio 0290
+:title: Lesson 32 — Answers to Students' Questions — Folio 0290
 
 At long last we are now enabled to answer the heretofore unanswerable questions concerning life, death, and what happens after, both as to body and person. Many such questions have been in our files for a long time--not because they could not be answered, but because the answers could not be understood.
 

@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 41: Prelude to the Cube-Sphere Wave-Field — Folio 0376
+:title: Lesson 41 — Prelude — Folio 0376
 :continues_prev: true
 
 zero curvature is a curved universe--a curved radial universe of motion. Curvature ceases where motion ceases at every cube plane of zero curvature. All motion comes to rest at every plane of zero curvature to reverse its polarity and its direction of motion.

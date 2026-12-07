@@ -1,14 +1,16 @@
 :layout: book
 :order: 25
+:title: Lesson 25 — We Still Search for Simplicity
 :canonical_id: Lesson 25
 :breadcrumb_title: Lesson 25
 :folio: 0233
 :folios: 0233, 0234, 0235, 0236, 0237
+:excerpt: Compares humanity's puzzlement over matter and motion to examining a watch, urging simple causal understanding of polarizing and depolarizing wave-records.
 
 .. _hsc-lesson-25:
 
-Lesson 25: We Still Search for Simplicity
-=========================================
+Lesson 25 — We Still Search for Simplicity
+==========================================
 
 We live in a bewildering world which confuses us only because we do not know it. A primate would be similarly confused about a watch. To him its wheels would have no meaning because both the mechanics and purpose of the watch would be incomprehensible to him.
 
@@ -126,3 +128,7 @@ We shall, therefore, build thought-bodies and give them form in light-waves of o
 All things on earths and heavens of this divided universe of God's recorded thoughts are GOOD, because God's thoughts are GOOD. You may be perfectly willing to believe this statement as abstract truth but BELIEF in it without KNOWING will not make you strong.
 
 You must KNOW, for knowledge alone will make you strong.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0233``–``0237`` (pp. 233–237) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_07>`_.

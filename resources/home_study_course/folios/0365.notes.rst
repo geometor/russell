@@ -7,7 +7,7 @@ Folio 0365 Editorial Notes
 :kind: body
 :unit: part_10/lesson_39
 
-Transcribed text folio for Lesson 39: Multiplication into Transcendent Beings.
+Transcribed text folio for Lesson 39 — Reincarnation Continued: Through Cosmic Knowing We Multiply Ourselves into Transcendent Beings.
 
 - Mapped unit: ``part_10/lesson_39``
 - Calibrated vector graphic: ``0365.g1.svg`` (archival crop ``0365.g1.png``, bbox ``[504, 320, 1536, 1856]``, ``publish_png: false``).

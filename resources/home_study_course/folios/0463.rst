@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0463
+:title: Lesson 46 — As on Earth So Is It in Heaven — Folio 0463
 
 One more mystery of curvature must be clarified by explaining why the radii of suns and earths cannot be straight lines but must also curve until they reverse their curvature and why curved equators must lose their curvature in wave-field boundaries of zero curvature, beyond which nothing can pass without voidance and reversal.
 

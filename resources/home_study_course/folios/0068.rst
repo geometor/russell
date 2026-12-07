@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 7: The Story of My Illumining — Folio 0068
+:title: Lesson 7 — The Story of My Illumining — Folio 0068
 
 "Preach not thou, nor teach, beyond what thou hast written down, for thou art man and full of man's failings.
 

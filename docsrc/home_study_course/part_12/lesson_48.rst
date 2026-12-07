@@ -1,14 +1,16 @@
 :layout: book
 :order: 48
+:title: Lesson 48 — The Supreme Question and the Supreme Mystery of Creation
 :canonical_id: Lesson 48
 :breadcrumb_title: Lesson 48
 :folio: 0506
 :folios: 0506, 0507, 0508, 0509, 0510, 0511, 0512, 0513, 0514, 0515, 0516, 0517, 0518, 0519
+:excerpt: Poses and resolves the supreme question of initial energy, momentum, and the two speeds of light and sound in an eternal universe without beginning or end.
 
 .. _hsc-lesson-48:
 
-Lesson 48: The Supreme Question and Mystery of Creation
-=======================================================
+Lesson 48 — The Supreme Question and the Supreme Mystery of Creation
+====================================================================
 
 From whence and what cometh energy for the initial impulse of power and speed which is given to any creating body and multiplies it for a time before withdrawing all of it for another period between eternal cycles of beginnings and endings in an eternity which has no beginnings and endings?
 
@@ -335,3 +337,7 @@ And now just the last word of joyous anticipation in seeing you all here upon ou
 With our love always, I am
 
 Sincerely yours, Walter Russell
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0506``–``0519`` (pp. 506–519) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_12>`_.

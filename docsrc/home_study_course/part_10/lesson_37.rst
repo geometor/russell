@@ -1,14 +1,16 @@
 :layout: book
 :order: 37
+:title: Lesson 37 — Reincarnation Continued from Lesson 31: Unlawful Beliefs
 :canonical_id: Lesson 37
 :breadcrumb_title: Lesson 37
 :folio: 0341
 :folios: 0341, 0342, 0343, 0344, 0345, 0346, 0347
+:excerpt: Critiques static astral-body legends and mediumistic notions against Natural Law, showing that all bodies are dynamic wave-forms fitted to purposeful environments.
 
 .. _hsc-lesson-37:
 
-Lesson 37: Reincarnation Continued — Unlawful Beliefs
-=====================================================
+Lesson 37 — Reincarnation Continued from Lesson 31: Unlawful Beliefs
+====================================================================
 
 Legend tells us that we die and go up to heaven. There is an assumption, or vague understanding that our bodies take on some other body form, a more etheric, or spiritual condition of matter that is quite different from the matter of our visible bodies. Some religious cults call these spiritual after-death bodies, "astral bodies".
 
@@ -188,3 +190,7 @@ You must be able to KNOW the whole oak even though you see but its seed. No micr
 That is what we mean when we say that you must rise above your sensing. Be the whole universe in your KNOWING.
 
 The Divine Iliad Message tells us of the three steps of unfolding man in these six short words. "See Me. Know Me. Be Me." The more we KNOW God the more we realize that the Soul which centers us IS God. And the more we realize that the more we realize that our power is as unlimited as the universe is unlimited.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0341``–``0347`` (pp. 341–347) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_10>`_.

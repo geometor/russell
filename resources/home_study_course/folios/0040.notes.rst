@@ -7,7 +7,7 @@ Folio 0040 Editorial Notes
 :kind: body
 :unit: part_01/lesson_04
 
-Transcribed text folio for Lesson 4: How to Meditate — Questions & Answers.
+Transcribed text folio for Lesson 4 — How to Meditate and Questions Answered Concerning Meditation.
 
 - Mapped unit: ``part_01/lesson_04``
 - Calibrated vector graphic: ``0040.g1.svg`` (archival crop ``0040.g1.png``, bbox ``[560, 344, 1784, 1932]``, ``publish_png: false``).

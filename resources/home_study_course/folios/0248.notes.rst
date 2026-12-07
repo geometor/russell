@@ -7,7 +7,7 @@ Folio 0248 Editorial Notes
 :kind: plate
 :unit: part_07/lesson_27
 
-Standalone archival plate scan for Lesson 27: Preface to Vibration, Nebulae & Faith.
+Standalone archival plate scan for Lesson 27 — Preface.
 
 - Mapped unit: ``part_07/lesson_27``
 - Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

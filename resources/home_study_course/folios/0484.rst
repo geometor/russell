@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0484
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0484
 :continues_prev: true
 
 but if you expand the water until its density is such that it is equal to its environment it will float like a cloud and have no weight.

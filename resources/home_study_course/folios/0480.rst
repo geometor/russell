@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0480
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0480
 
 It has always been a fixed conception that the elements are permanent, that no particle of matter can ever be destroyed. Even though they be transmuted into other "substances" their basis still remains and even though complexed into many compounds their component parts still remain and will still find each other upon decay or disintegration of any organic or inorganic compound.
 

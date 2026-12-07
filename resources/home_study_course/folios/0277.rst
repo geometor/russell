@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 30: Reincarnation — Folio 0277
+:title: Lesson 30 — Reincarnation — Folio 0277
 :continues_prev: true
 
 could drink or wash your hands in--but still it has a body. It might even become visible as a cloud, and disappear again.

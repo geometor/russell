@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 7: The Story of My Illumining — Folio 0062
+:title: Lesson 7 — The Story of My Illumining — Folio 0062
 :continues_prev: true
 
 of God as a wrathful God of fear has created a world of fear, sin, evil, selfishness and greed which has led to countless killings in war after war.

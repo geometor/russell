@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 24: Questions from Students (Part VI) — Folio 0231
+:title: Lesson 24 — Questions from Students — Folio 0231
 :continues_prev: true
 
 varying only the words to fit different phases of the same thing. Lights flash from the many facets of a diamond, the lights being all one, likewise the facets of the diamond being one.

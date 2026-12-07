@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 10: This Sexed Electric Universe — Folio 0094
+:title: Lesson 10 — This Sexed Electric Universe — Folio 0094
 :continues_prev: true
 
 EXPANSION--and--MATTER and SPACE--and--HOT and COLD--and--SOLIDITY and VACUITY--and--LIGHT and DARK.

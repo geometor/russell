@@ -1,14 +1,16 @@
 :layout: book
 :order: 9
+:title: Lesson 9 — First Principles
 :canonical_id: Lesson 9
 :breadcrumb_title: Lesson 9
 :folio: 0081
 :folios: 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089
+:excerpt: Introduces the foundational simplicity of the Divine Trinity—one still magnetic fulcrum centering two extended electric opposites—as the prototype of all natural law.
 
 .. _hsc-lesson-09:
 
-Lesson 9: First Principles
-==========================
+Lesson 9 — First Principles
+===========================
 
 .. admonition:: GEOMETOR Revamped Cosmogony Plates
    :class: note
@@ -226,3 +228,7 @@ When my words to you seem inadequate I turn to the words of my divine Teacher fo
 "Know thou that the two extensions of My recorded thinking are divided by the One which centers the two, the One controlling the two.
 
 "For behold, I am within all things centering them, and I am without all things controlling them."
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0081``–``0089`` (pp. 81–89) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_03>`_.

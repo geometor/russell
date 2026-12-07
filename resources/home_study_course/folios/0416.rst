@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 43: The Four-Dimensional Cube-Sphere of Curved Motion — Folio 0416
+:title: Lesson 43 — We Continue the Cube-Sphere of the Four Dimensional Universe of Time and Curved Motion — Folio 0416
 :continues_prev: true
 
 the reverse of its opposite and acting in reverse. YOU NOW KNOW WHAT THE ELECTRIC CURRENT IS and that should tell

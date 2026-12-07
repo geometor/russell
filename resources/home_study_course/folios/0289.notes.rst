@@ -7,7 +7,7 @@ Folio 0289 Editorial Notes
 :kind: plate
 :unit: part_08/lesson_31
 
-Standalone archival plate scan for Lesson 31: The Supreme Mystery of the Ages (Reincarnation).
+Standalone archival plate scan for Lesson 31 — The Supreme Mystery of the Ages (Reincarnation Continued).
 
 - Mapped unit: ``part_08/lesson_31``
 - Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

@@ -7,7 +7,7 @@ Folio 0466 Editorial Notes
 :kind: body
 :unit: part_12/lesson_46
 
-Transcribed text folio for Lesson 46: As on Earth So Is It in Heaven.
+Transcribed text folio for Lesson 46 — As on Earth So Is It in Heaven.
 
 - Mapped unit: ``part_12/lesson_46``
 - Calibrated vector graphic: ``0466.g1.svg`` (archival crop ``0466.g1.png``, bbox ``[528, 340, 1488, 2069]``, ``publish_png: false``).

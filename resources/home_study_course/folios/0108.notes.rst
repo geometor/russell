@@ -7,7 +7,7 @@ Folio 0108 Editorial Notes
 :kind: body
 :unit: part_03/lesson_11
 
-Transcribed text folio for Lesson 11: How to Think — Thinking Scientifically Explained.
+Transcribed text folio for Lesson 11 — How to Think: Thinking Scientifically Explained.
 
 - Mapped unit: ``part_03/lesson_11``
 - Primary witness: Walter & Lao Russell, *Home Study Course in Universal Law, Natural Science and Philosophy* (Third Edition, 1950–1952, Walter Russell Foundation, Swannanoa).

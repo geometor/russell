@@ -7,7 +7,7 @@ Folio 0103 Editorial Notes
 :kind: body
 :unit: part_03/lesson_11
 
-Transcribed text folio for Lesson 11: How to Think — Thinking Scientifically Explained.
+Transcribed text folio for Lesson 11 — How to Think: Thinking Scientifically Explained.
 
 - Mapped unit: ``part_03/lesson_11``
 - Continuity: opening paragraph continues from previous folio.

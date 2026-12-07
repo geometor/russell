@@ -1,13 +1,15 @@
 :layout: book
 :order: 5
+:title: Lesson 5 — Prayer Scientifically Explained: The Power of Prayer
 :canonical_id: Lesson 5
 :breadcrumb_title: Lesson 5
 :folio: 0045
 :folios: 0045, 0046, 0047, 0048
+:excerpt: Explains prayer scientifically as Soul desire backed by balanced action and regiving, contrasting selfless communion with fruitless petitionary entreaties.
 
 .. _hsc-lesson-05:
 
-Lesson 5: Prayer Scientifically Explained & The Power of Prayer
+Lesson 5 — Prayer Scientifically Explained: The Power of Prayer
 ===============================================================
 
 Today I wish to supplement everything I have told you about meditation, or communion with God, and talk to you about prayer which is the basis of meditation and out of which meditation grew.
@@ -98,3 +100,7 @@ You rejoice when God gives birth to life, yet you deeply grieve when you give re
 It will be many decades before man as a mass comprehends this idea which is commonplace thinking to cosmic man, but you, in whom the seed of cosmic thinking is being sown, will go to your neighbor and sow it in his Consciousness, and he in turn will do likewise, until man in the mass will be transformed from Barbaric man who still crucifies love to cosmic man who is love.
 
 Tomorrow we will give thought to the deeper meaning of prayer.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0045``–``0048`` (pp. 45–48) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_02>`_.

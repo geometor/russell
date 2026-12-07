@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0476
+:title: Lesson 46 — As on Earth So Is It in Heaven — Folio 0476
 
 As these two opposing systems of curvature in Nature are not yet known to science we must carefully define them. We may as well give them names appropriate to their meanings. We will, therefore, give the name RADIAL SYSTEM to that system which is unequal in its gravitational and radiational measures from every point of its curvature to every other point.
 

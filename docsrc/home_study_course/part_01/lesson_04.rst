@@ -1,14 +1,16 @@
 :layout: book
 :order: 4
+:title: Lesson 4 — How to Meditate and Questions Answered Concerning Meditation
 :canonical_id: Lesson 4
 :breadcrumb_title: Lesson 4
 :folio: 0027
 :folios: 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044
+:excerpt: Practical instructions for decentrating into stillness and detailed student questions and answers on meditation, inspiration, and awakening cosmic awareness.
 
 .. _hsc-lesson-04:
 
-Lesson 4: How to Meditate — Questions & Answers
-===============================================
+Lesson 4 — How to Meditate and Questions Answered Concerning Meditation
+=======================================================================
 
 Meditation is the key that will open the door to your inner Self wherein lies all the true power for material manifestation for as sound springs from the silences so does positive action come from inner KNOWING.
 
@@ -369,3 +371,7 @@ Now as I told you to do at the end of the fourth lesson; study these four lesson
 With our love and blessings, I am Sincerely yours,
 
 Walter Russell
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0027``–``0044`` (pp. 27–44) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_01>`_.

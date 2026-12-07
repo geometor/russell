@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 14: How Bodies Are Made and Balanced — Folio 0133
+:title: Lesson 14 — Folio 0133
 :continues_prev: true
 
 examples as to the application of that law to every phase of your life, from business to matrimony--from frustration to glorification--or from health to friendships.

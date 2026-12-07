@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 34: The Rise and Fall of Man — Folio 0307
+:title: Lesson 34 — The Rise and Fall of Man — Folio 0307
 :continues_prev: true
 
 ethics. Since 1910 there has been a rapid growth toward moral degradation throughout the country which is increasing so rapidly in power that its contagion is affecting the morals of the entire nation. This insidious poison must either be wiped out or its spread would destroy us even if we had no wars.

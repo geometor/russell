@@ -1,18 +1,18 @@
 :layout: book
 :order: 9
-:breadcrumb_title: Part IX
-:title: Part IX (Lessons 33–36): Cosmic Knowledge & The Rise and Fall of Man
-:tracks: English: index | Summary: summary
+:breadcrumb_title: Unit 9 — Lessons 33, 34, 35, 36
+:title: Unit 9 — Lessons 33, 34, 35, 36
+:tracks: English: index | Summary: summary | Notes: notes
 :folios: 0296
 :folio: 0296
-:excerpt: Lessons 33–36: Cosmic Knowledge & The Rise and Fall of Man.
-:canonical_id: Part IX
+:excerpt: Cosmic knowledge as a science of human relations, the Law of Balance governing the rise and fall of civilizations, and rhythmic balanced interchange for world renewal.
+:canonical_id: Unit 9
 
 .. _hsc-part-09:
 .. _hsc-unit-09:
 
-Part IX (Lessons 33–36): Cosmic Knowledge & The Rise and Fall of Man
-====================================================================
+Unit 9 — Lessons 33, 34, 35, 36
+===============================
 
 .. collection::
    :sort: order
@@ -26,3 +26,4 @@ Part IX (Lessons 33–36): Cosmic Knowledge & The Rise and Fall of Man
    lesson_35
    lesson_36
    summary
+   notes

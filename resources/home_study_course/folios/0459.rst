@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0459
+:title: Lesson 46 — As on Earth So Is It in Heaven — Folio 0459
 :continues_prev: true
 
 sun is a miniature of the corona which you see the encircling the equator of the nebula in Andromeda Figure 154.

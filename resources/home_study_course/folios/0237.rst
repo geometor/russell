@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 25: We Still Search for Simplicity — Folio 0237
+:title: Lesson 25 — We Still Search for Simplicity — Folio 0237
 :continues_prev: true
 
 equally GOOD. The calm is lovelier after the storm just as the water is sweeter after the long drought.

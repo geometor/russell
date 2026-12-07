@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0501
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0501
 :continues_prev: true
 
 a structure which is thoroughly in accord with Nature's laws and with God's processes for making matter into many seemingly different "substances".

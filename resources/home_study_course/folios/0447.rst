@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 46: As on Earth So Is It in Heaven — Folio 0447
+:title: Lesson 46 — As on Earth So Is It in Heaven — Folio 0447
 :continues_prev: true
 
 throw off rings which will again condense into smaller suns until space has entirely swallowed all of the incandescence which it borrowed from the dark.

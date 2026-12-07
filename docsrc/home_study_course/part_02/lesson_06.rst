@@ -1,14 +1,16 @@
 :layout: book
 :order: 6
+:title: Lesson 6 — Continuation of Prayer Scientifically Explained: Relationship of Prayer to Meditation
 :canonical_id: Lesson 6
 :breadcrumb_title: Lesson 6
 :folio: 0049
 :folios: 0049, 0050, 0051, 0052, 0053, 0054, 0055, 0056
+:excerpt: Distinguishes heartfelt wordless prayer from habitual spoken formulas and clarifies how prayer and meditation operate together in Soul-to-Soul communion.
 
 .. _hsc-lesson-06:
 
-Lesson 6: Prayer and Its Relationship to Meditation
-===================================================
+Lesson 6 — Continuation of Prayer Scientifically Explained: Relationship of Prayer to Meditation
+================================================================================================
 
 "Let us unite in prayer." How familiar these words are on every religious occasion, and upon hearing them the congregation automatically bows its head, bends its knee and words come from the pulpit in earnest tones which may be superficially heard by some, hardly heard at all by others, while the very few who hear in their hearts are deeply stirred by the ardor of the supplication to God for forgiveness, or mercy, or blessings upon the congregation and various other human interests.
 
@@ -179,3 +181,7 @@ The most important thought is: The God of love is all there is in the kingdom of
    :align: center
 
    Example of Handwriting during my period of Illumination in 1921, referred to on page 100. (``image007.gif``)
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0049``–``0056`` (pp. 49–56) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_02>`_.

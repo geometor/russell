@@ -7,7 +7,7 @@ Folio 0227 Editorial Notes
 :kind: body
 :unit: part_06/lesson_24
 
-Transcribed text folio for Lesson 24: Questions from Students (Part VI).
+Transcribed text folio for Lesson 24 — Questions from Students.
 
 - Mapped unit: ``part_06/lesson_24``
 - Continuity: opening paragraph continues from previous folio.

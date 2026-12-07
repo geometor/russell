@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 19: Continuing the Mystery of Life and Death — Folio 0181
+:title: Lesson 19 — Continuing the Mystery of Life and Death — Folio 0181
 :continues_prev: true
 
 curvature which bound every balanced wave-field, but every distorted projection can, and does reflect its distortions into the distortions of other wave-fields.

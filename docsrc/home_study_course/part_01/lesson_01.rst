@@ -1,14 +1,16 @@
 :layout: book
 :order: 1
+:title: Lesson 1 — Meditation Scientifically Explained
 :canonical_id: Lesson 1
 :breadcrumb_title: Lesson 1
 :folio: 0007
 :folios: 0007, 0008, 0009, 0010, 0011, 0012, 0013, 0014
+:excerpt: Defines meditation as communing with God to work knowingly from the zero of stillness, distinguishing Mind-knowing from brain sensing and unfolding creative genius.
 
 .. _hsc-lesson-01:
 
-Lesson 1: Meditation Scientifically Explained
-=============================================
+Lesson 1 — Meditation Scientifically Explained
+==============================================
 
 Meditation is the most important of all the functions of human life which further human progress. So little is known of it, even by the greatest of the world's geniuses who constantly practice it knowingly but could not explain it, that it now seems necessary to so carefully define and explain that divine function that everyone can knowingly practice it and thus knowingly command his achievements to be masterly, or command his body to be perfect, or his life to be full to overflowing, for through meditation every man can become whatever he wishes to become.
 
@@ -187,3 +189,7 @@ Even of such a one it may not be said that he is without Soul, It may be said of
 The story is told that Diamond Jim Brady thus awakened his sleeping inner Self quite accidentally. He bought an automatic piano and many jazz and foxtrot records for his worldly friends and ordered many classic records for his "high-brow" friends, of whom he had many. While playing these classic records he "recognized" within him the glory of the universal heartbeat rhythms. It is said that he listened to those records alone for hours until he became completely transformed culturally.
 
 I am in no way suggesting to you that you should not listen to the music which excites body emotions, for they are good when properly divided between the rhythms of earth and the rhythms of heaven. We need to live gloriously on earth as well as in the high heavens but to live the rhythms of earth alone is to be but clay of earth, chained to earth as slave of earth, never soaring into the high heavens of the Light of your immortality. Mortality is a prison cell from which you can escape only upon the wings of your immortality.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0007``–``0014`` (pp. 7–14) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_01>`_.

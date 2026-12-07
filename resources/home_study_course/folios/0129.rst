@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 14: How Bodies Are Made and Balanced — Folio 0129
+:title: Lesson 14 — Folio 0129
 :continues_prev: true
 
 would not think of asking any other person on earth for advice upon anything whatsoever which you are planning to achieve or create.

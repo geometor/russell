@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 47: We Now Consider the Making of Matter — Folio 0488
+:title: Lesson 47 — We Now Consider the Making of Matter — Folio 0488
 :continues_prev: true
 
 recordings of every patterned growing thing--be it lion or mouse--rose or forest tree--man or mountain, or even be it mighty star or nebula of the high heavens.

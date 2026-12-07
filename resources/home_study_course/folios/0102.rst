@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 11: How to Think — Thinking Scientifically Explained — Folio 0102
+:title: Lesson 11 — How to Think: Thinking Scientifically Explained — Folio 0102
 :continues_prev: true
 
 will find it more and more simple as we proceed, you will feel its might behind your every thought and action as it continually transforms you as inevitably as it has transformed medieval man to modern man.

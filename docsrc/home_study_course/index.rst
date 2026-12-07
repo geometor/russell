@@ -6,12 +6,12 @@
 :breadcrumb_title: Home Study Course
 :title: Home Study Course
 :book_title: Home Study Course
-:book_subtitle: Universal Law, Natural Science and Philosophy (Lessons 1–48)
+:book_subtitle: Universal Law, Natural Science and Philosophy (Lessons 1 to 48)
 :author: Walter and Lao Russell
 :publisher: Walter Russell Foundation • Swannanoa, Waynesboro, Virginia
 :year: 1950
 :year_label: 1950–1952
-:tracks: English: index | Summary: summary
+:tracks: English: index | Summary: summary | Notes: notes
 :folios: 0001, 0002
 :kicker: Primary Edition · 1950–1952 · 12 Units · 48 Lessons · 519 Folios
 :description: The complete twelve-unit correspondence course from the Walter Russell Foundation at Swannanoa, faithfully transcribed across 519 page-linked archival folios.
@@ -24,7 +24,7 @@
 Home Study Course
 =================
 
-.. rubric:: Universal Law, Natural Science and Philosophy — Third Edition (1950–1952) by Walter and Lao Russell
+.. rubric:: Universal Law, Natural Science and Philosophy — Lessons 1 to 48 (1950–1952) by Walter and Lao Russell
 
 .. container:: title-page
 
@@ -38,7 +38,7 @@ Home Study Course
 
 ----
 
-Parts & Lessons
+Units & Lessons
 ---------------
 
 .. collection::
@@ -48,3 +48,4 @@ Parts & Lessons
    :hidden:
 
    summary
+   notes

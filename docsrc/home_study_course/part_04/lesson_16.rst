@@ -1,14 +1,16 @@
 :layout: book
 :order: 16
+:title: Lesson 16 — Answers to Students' Questions Who Want to "Know What to Do About It"
 :canonical_id: Lesson 16
 :breadcrumb_title: Lesson 16
 :folio: 0149
 :folios: 0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158
+:excerpt: Guides students to think inwardly toward the zero of Consciousness to locate and rebalance causal unbalances in personal, social, and business challenges.
 
 .. _hsc-lesson-16:
 
-Lesson 16: Answers to Students' Questions (Part IV)
-===================================================
+Lesson 16 — Answers to Students' Questions Who Want to "Know What to Do About It"
+=================================================================================
 
 Lesson No. 12 began with these words from The Divine Iliad: "All questions are answerable in Light. Thou art Light. Thou canst answer them."
 
@@ -218,3 +220,7 @@ With love and gratitude for your companionship in this world,
 I am Sincerely,
 
 Lao Russell
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0149``–``0158`` (pp. 149–158) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/russell/tree/main/resources/home_study_course/folios>`_ · `Edit this unit <https://github.com/geometor/russell/tree/main/docsrc/home_study_course/part_04>`_.

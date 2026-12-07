@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 45: Prelude to the Last Four Lessons — Folio 0438
+:title: Lesson 45 — Prelude to Last Four Lessons — Folio 0438
 :continues_prev: true
 
 centered by one doubly charged polarized mass, which marks the point of highest potential in its system, and is surrounded by lesser masses of lowering potentials whose orbits are elliptical because all are in planes which are conic sections cut at angles to conic bases.

@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 30: Reincarnation — Folio 0281
+:title: Lesson 30 — Reincarnation — Folio 0281
 
 FACTS OF NATURE WHICH ESCAPE US
 -------------------------------

@@ -4,7 +4,7 @@
 :language: en
 :kind: body
 :status: ok
-:title: Lesson 19: Continuing the Mystery of Life and Death — Folio 0184
+:title: Lesson 19 — Continuing the Mystery of Life and Death — Folio 0184
 :continues_prev: true
 
 culture, morals and the God qualities which man eventually recognizes as the Source of him.
