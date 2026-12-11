@@ -465,7 +465,9 @@
       "description": "Cube-Sphere Wave-Field: The fundamental geometric unit of creation consisting of an outer bounding Cube of Still Magnetic Light (zero curvature) and an inscribed Sphere of curved electric motion divided into eight octants by nine planes…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Technical Glossary of Russell’s Wave-Field Cosmogony",
+      "image": "https://geometor.github.io/russell/_static/svg/04_cube_sphere_nine_equators.svg",
+      "image_alt": "The Wave-Field Cosmogony of Walter Russell",
+      "media_style": "vector",
       "labels": [
         "glossary"
       ]
@@ -601,7 +603,8 @@
       "description": "Defines meditation as communing with God to work knowingly from the zero of stillness, distinguishing Mind-knowing from brain sensing and unfolding creative genius.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 1 — Meditation Scientifically Explained",
+      "image": "https://geometor.github.io/russell/home_study_course/part_01/0040.g1.svg",
+      "image_alt": "Figure 5 — Concentration and Decentration",
       "facets": {
         "languages": [
           "English"
@@ -621,7 +624,8 @@
       "description": "Meditation technique and creative consciousness: distinguishes mechanical skill from Soul-inspired artistry, continuous communion, and rhythmic balanced interchange.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 2 — Continuation of Meditation Scientifically Explained: Further Considering Technique",
+      "image": "https://geometor.github.io/russell/home_study_course/part_01/0040.g1.svg",
+      "image_alt": "Figure 5 — Concentration and Decentration",
       "facets": {
         "languages": [
           "English"
@@ -641,7 +645,8 @@
       "description": "Contrasts the undivided still magnetic Light of Mind-knowing with the divided two-way electric lights of thinking across concentrative and decentrative cycles.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 3 — Continuation of Meditation Scientifically Explained",
+      "image": "https://geometor.github.io/russell/home_study_course/part_01/0040.g1.svg",
+      "image_alt": "Figure 5 — Concentration and Decentration",
       "facets": {
         "languages": [
           "English"
@@ -738,7 +743,8 @@
       "description": "Explains prayer scientifically as Soul desire backed by balanced action and regiving, contrasting selfless communion with fruitless petitionary entreaties.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 5 — Prayer Scientifically Explained: The Power of Prayer",
+      "image": "https://geometor.github.io/russell/_images/image007.gif",
+      "image_alt": "Unit 2 — Lessons 5, 6, 7, 8",
       "facets": {
         "languages": [
           "English"
@@ -800,7 +806,8 @@
       "description": "Student questions and answers addressing practical obstacles in achieving mental stillness, sustaining communion in daily life, and unfolding cosmic consciousness.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 8 — Questions and Answers Concerning Meditation, Prayer and Cosmic Consciousness",
+      "image": "https://geometor.github.io/russell/_images/image007.gif",
+      "image_alt": "Unit 2 — Lessons 5, 6, 7, 8",
       "facets": {
         "languages": [
           "English"
@@ -945,7 +952,8 @@
       "description": "Applies the principle of balance in cause rather than effect to answer Unit 3 student questions on individual Soul, Universal Soul, and cosmic bookkeeping.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 12 — Answers to Students’ Questions",
+      "image": "https://geometor.github.io/russell/_static/svg/01_mind_fulcrum_lever.svg",
+      "image_alt": "Unit 3 — Lessons 9, 10, 11, 12",
       "facets": {
         "languages": [
           "English"
@@ -1027,7 +1035,14 @@
       "description": "Prelude to Mind, motion, and balance: depicts human existence as climbing a mountain of life where cosmic knowledge gives the compass to know what to do with every trial.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 13 — Prelude",
+      "image": "https://geometor.github.io/russell/home_study_course/part_04/0130.g1_300w_eee099d7.webp",
+      "image_thumb": "https://geometor.github.io/russell/_thumbs/0130_g1_300w_eee099d7_thumb_a6bbf76b44.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 222,
+      "image_hero": "https://geometor.github.io/russell/_thumbs/0130_g1_300w_eee099d7_hero_ce07a77dba.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 222,
+      "image_alt": "Figure 17 — Divided and Undivided Divine Trinity",
       "facets": {
         "languages": [
           "English"
@@ -1095,7 +1110,14 @@
       "description": "Guides students to think inwardly toward the zero of Consciousness to locate and rebalance causal unbalances in personal, social, and business challenges.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 16 — Answers to Students’ Questions Who Want to “Know What to Do About It”",
+      "image": "https://geometor.github.io/russell/home_study_course/part_04/0130.g1_300w_eee099d7.webp",
+      "image_thumb": "https://geometor.github.io/russell/_thumbs/0130_g1_300w_eee099d7_thumb_a6bbf76b44.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 222,
+      "image_hero": "https://geometor.github.io/russell/_thumbs/0130_g1_300w_eee099d7_hero_ce07a77dba.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 222,
+      "image_alt": "Figure 17 — Divided and Undivided Divine Trinity",
       "facets": {
         "languages": [
           "English"
@@ -1219,7 +1241,8 @@
       "description": "Demonstrates rhythmic balanced interchange across parallel growth-and-decay cycles of an oak tree, a human life, and a business enterprise through polarization and depolarization.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 19 — Continuing the Mystery of Life and Death",
+      "image": "https://geometor.github.io/russell/home_study_course/part_05/0162.g1.svg",
+      "image_alt": "Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity",
       "facets": {
         "languages": [
           "English"
@@ -1239,7 +1262,8 @@
       "description": "Answers deeper Unit 5 student inquiries by teaching how to visualize the still magnetic fulcrum centering the brain and draw directly from the unlimited source of knowing.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 20 — Students’ Deeper Questions Answered",
+      "image": "https://geometor.github.io/russell/home_study_course/part_05/0162.g1.svg",
+      "image_alt": "Figures 28–37 — Drawings Exemplifying the Principle of the Divine Trinity",
       "facets": {
         "languages": [
           "English"
@@ -1348,7 +1372,14 @@
       "description": "Knowledge makes you the master—not the servant—of matter: contrasts sensory bondage to physical environment with freedom attained through knowing Mind and Love.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 22",
+      "image": "https://geometor.github.io/russell/home_study_course/part_06/0204.g1_300w_70f0e38d.webp",
+      "image_thumb": "https://geometor.github.io/russell/_thumbs/0204_g1_300w_70f0e38d_thumb_c43eee2684.webp",
+      "image_thumb_width": 226,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/russell/_thumbs/0204_g1_300w_70f0e38d_hero_dfcbf7ba40.webp",
+      "image_hero_width": 226,
+      "image_hero_height": 300,
+      "image_alt": "Figures 48–51 — Polarization Multiplies Life and Growth",
       "facets": {
         "languages": [
           "English"
@@ -1368,7 +1399,14 @@
       "description": "Reviews the first six months of study and dismantles popular misconceptions of “unconsciousness” and “subconscious mind” by distinguishing Mind-knowing from electric sensing.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 23 — Confusion of Ideas Regarding Spiritual and Physical",
+      "image": "https://geometor.github.io/russell/home_study_course/part_06/0204.g1_300w_70f0e38d.webp",
+      "image_thumb": "https://geometor.github.io/russell/_thumbs/0204_g1_300w_70f0e38d_thumb_c43eee2684.webp",
+      "image_thumb_width": 226,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/russell/_thumbs/0204_g1_300w_70f0e38d_hero_dfcbf7ba40.webp",
+      "image_hero_width": 226,
+      "image_hero_height": 300,
+      "image_alt": "Figures 48–51 — Polarization Multiplies Life and Growth",
       "facets": {
         "languages": [
           "English"
@@ -1388,7 +1426,14 @@
       "description": "Addresses Unit 6 student questions centered on personal frustration and achievement, illustrating how living the Law of Love brings unforced abundance and fulfillment.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 24 — Questions from Students",
+      "image": "https://geometor.github.io/russell/home_study_course/part_06/0204.g1_300w_70f0e38d.webp",
+      "image_thumb": "https://geometor.github.io/russell/_thumbs/0204_g1_300w_70f0e38d_thumb_c43eee2684.webp",
+      "image_thumb_width": 226,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/russell/_thumbs/0204_g1_300w_70f0e38d_hero_dfcbf7ba40.webp",
+      "image_hero_width": 226,
+      "image_hero_height": 300,
+      "image_alt": "Figures 48–51 — Polarization Multiplies Life and Growth",
       "facets": {
         "languages": [
           "English"
@@ -1464,7 +1509,8 @@
       "description": "Compares humanity’s puzzlement over matter and motion to examining a watch, urging simple causal understanding of polarizing and depolarizing wave-records.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 25 — We Still Search for Simplicity",
+      "image": "https://geometor.github.io/russell/_images/image049.gif",
+      "image_alt": "Unit 7 — Lessons 25, 26, 27, 28",
       "facets": {
         "languages": [
           "English"
@@ -1526,7 +1572,8 @@
       "description": "Distinguishes blind belief and miraculous intercession from scientific knowledge of Natural Law, showing how joyous polarizing thought heals depolarizing bodily conditions.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 28 — Questions Concerning Faith, Belief and Faith Healing",
+      "image": "https://geometor.github.io/russell/_images/image049.gif",
+      "image_alt": "Unit 7 — Lessons 25, 26, 27, 28",
       "facets": {
         "languages": [
           "English"
@@ -1635,7 +1682,14 @@
       "description": "Introduces reincarnation scientifically through the evaporation and condensation of water, demonstrating that disappearing visible bodies persist in invisible wave counterparts.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 30 — Reincarnation",
+      "image": "https://geometor.github.io/russell/home_study_course/part_08/0272.g1_300w_7082469e.webp",
+      "image_thumb": "https://geometor.github.io/russell/_thumbs/0272_g1_300w_7082469e_thumb_24e6c30165.webp",
+      "image_thumb_width": 293,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/russell/_thumbs/0272_g1_300w_7082469e_hero_c5f189fbd9.webp",
+      "image_hero_width": 293,
+      "image_hero_height": 300,
+      "image_alt": "Figure 62 — The Universal Pulse",
       "facets": {
         "languages": [
           "English"
@@ -1676,7 +1730,14 @@
       "description": "Answers Unit 8 student questions on life, death, why past-life non-essentials are not recalled, and how God’s seed-recording system preserves essential body memory.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 32 — Answers to Students’ Questions",
+      "image": "https://geometor.github.io/russell/home_study_course/part_08/0272.g1_300w_7082469e.webp",
+      "image_thumb": "https://geometor.github.io/russell/_thumbs/0272_g1_300w_7082469e_thumb_24e6c30165.webp",
+      "image_thumb_width": 293,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/russell/_thumbs/0272_g1_300w_7082469e_hero_c5f189fbd9.webp",
+      "image_hero_width": 293,
+      "image_hero_height": 300,
+      "image_alt": "Figure 62 — The Universal Pulse",
       "facets": {
         "languages": [
           "English"
@@ -1887,7 +1948,8 @@
       "description": "Critiques static astral-body legends and mediumistic notions against Natural Law, showing that all bodies are dynamic wave-forms fitted to purposeful environments.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 37 — Reincarnation Continued from Lesson 31: Unlawful Beliefs",
+      "image": "https://geometor.github.io/russell/home_study_course/part_10/0361.g1.svg",
+      "image_alt": "Figures 79–83 — Wave-Field Division Between Two Suns",
       "facets": {
         "languages": [
           "English"
@@ -1907,7 +1969,8 @@
       "description": "Examines individual and mutual sources of power, balanced mating, and the ultimate spiritual purpose of men and women beyond purely sensory human relations.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 38 — Spiritual Relations and the Relation of Man and Woman to Nature and to Each Other",
+      "image": "https://geometor.github.io/russell/home_study_course/part_10/0361.g1.svg",
+      "image_alt": "Figures 79–83 — Wave-Field Division Between Two Suns",
       "facets": {
         "languages": [
           "English"
@@ -1948,7 +2011,8 @@
       "description": "Answers Unit 10 student questions on God’s unchanging omnipotence, radial gravitational compression versus radiative expansion, and the cosmic cinema of simulated motion.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Lesson 40 — Answers to Students’ Questions",
+      "image": "https://geometor.github.io/russell/home_study_course/part_10/0361.g1.svg",
+      "image_alt": "Figures 79–83 — Wave-Field Division Between Two Suns",
       "facets": {
         "languages": [
           "English"
@@ -2600,7 +2664,8 @@
       "description": "519-page compiled digital transcription (Parts 1–12) used for parametric wave-field modeling.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/russell/_static/medallion.svg",
-      "image_alt": "Universal Law, Natural Science and Philosophy — Home Study Course (1950–1952)",
+      "image": "https://geometor.github.io/russell/_static/svg/01_mind_fulcrum_lever.svg",
+      "image_alt": "Home Study Course — Sources & Build",
       "facets": {
         "author": "Walter Russell & Lao Russell",
         "year": "1950",
